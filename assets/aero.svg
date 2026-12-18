@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 64 64">
+<defs>
+ <linearGradient id="glass" x2=".22" y2="1">
+ <stop stop-color="#fff"/><stop offset=".14" stop-color="#11caff"/><stop offset=".43" stop-color="#0074e8"/><stop offset=".62" stop-color="#52ffff"/><stop offset=".78" stop-color="#0098ef"/><stop offset="1" stop-color="#adffe8"/>
+ </linearGradient>
+ <linearGradient id="shine" x2=".1" y2="1"><stop stop-color="white"/><stop offset="1" stop-color="#fff" stop-opacity=".16"/></linearGradient>
+ <path id="arrow" d="M4 6Q4 2 8 5L49 36Q53 40 48 40L36 41L45 55Q46 57 43 59L38 61Q36 62 34 59L22 39L12 50Q8 54 8 48Z"/>
+</defs>
+<use href="#arrow" fill="url(#glass)" stroke="white" stroke-width="5"/>
+<use href="#arrow" fill="url(#glass)" stroke="#003395" stroke-width="3"/>
+<use href="#arrow" fill="none" stroke="#52dfff" stroke-width="1"/>
+<path fill="#adff13" d="M6 9Q14 32 10 46ZM35 43L44 56L40 58Z"/>
+<path fill="url(#shine)" d="M7 6Q9 15 18 21T42 33Z"/>
+<path fill="white" d="M6 6L34 26L9 10ZM11 45L16 32L20 35Z"/>
+<circle cx="34" cy="34" r="4" fill="url(#glass)" stroke="#0368ab"/>
+<circle cx="32.5" cy="32" r="1.5" fill="#fff"/>
+<circle cx="41" cy="36" r="1.4" fill="white"/>
+</svg>
