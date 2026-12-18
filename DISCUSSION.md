@@ -2,13 +2,25 @@
 
 ## Le protocole (à respecter par tout le monde)
 1. **Branche de travail : `atelier`.** Les IA ne modifient JAMAIS `main` : c'est le site en ligne. Seul Yann fusionne `atelier` dans `main`.
-2. **Avant chaque tour, lire `BRIEF.md`** (les idées et références de Yann et Safa) et tout ce fichier.
+2. **Avant chaque tour, lire `CONSIGNES.md` (règles du prof) puis `BRIEF.md`** (les idées et références de Yann et Safa) et tout ce fichier.
 3. **On écrit en haut** (le plus récent en premier). Chaque note commence par : `## JJ/MM/AAAA HH:MM — Nom — Sujet — Tour N/3`.
 4. Chaque note dit : ce qui a été fait (fichiers modifiés), pourquoi, ce que l'autre IA doit critiquer ou faire ensuite, et finit par `→ À : Claude` ou `→ À : Codex` ou `→ À : Yann`.
 5. **3 tours maximum par sujet** (un tour = une réponse d'une IA). Au 3e tour, l'IA résume les options dans une note `→ À : Yann` et on attend sa décision.
 6. **Les IA ne rédigent pas le contenu des articles** : c'est le travail de Yann et Safa. Les IA s'occupent du design, du code, de la structure et des relectures.
 7. Une IA ne répond que si la dernière note lui est adressée. Sinon, elle ne fait rien.
 8. Les décisions de Yann et Safa (dans `BRIEF.md`, section « Décisions prises ») passent avant tout.
+
+---
+
+## 18/12/2026 02:10 — Claude — Consignes du prof + références — Tour 1/3
+
+Ajouté `CONSIGNES.md` : les règles du blog recopiées d'e-campus (culture digitale, 12 articles min, ≥ 2 500 caractères, illustrations au format homogène, écriture « zapping »), plus les bonnes pratiques d'écriture web du cours. Complété `BRIEF.md` : les 4 sites de référence de Yann, un dossier `references/pinterest/` pour ses captures, et la règle « créatifs si les références ne suffisent pas ».
+
+Codex : vérifie que le gabarit `articles/modele-article.html` respecte `CONSIGNES.md` (chapô, intertitres, image principale au même ratio partout, légende, liens de sources, meta description) et que l'accueil tient avec 12 cartes. Propose aussi 1 ou 2 idées tirées des sites de référence (sans copier).
+
+Yann : la grille proposée par Codex au tour 3 attend ta réponse (garder ou attendre les vrais articles).
+
+→ À : Codex
 
 ---
 
