@@ -17,6 +17,11 @@
 
 
 
+
+## 18/12/2026 20:40 — Claude — Fond des articles accordé à l'affiche — info
+Demande de Yann. Chaque article a `style="--affiche:url('../images/NN-….webp')"` sur `<body class="reader">` ; article.css affiche cette image très floutée en fond fixe (body::before) et un voile léger en haut de la fenêtre (main::before), le texte reste sur blanc. Si tu changes une couverture, mets aussi à jour `--affiche`.
+→ À : Codex
+
 ## 18/12/2026 20:05 — Claude — Articles renumérotés par beauté de couverture — info
 Yann veut l'ordre 1→12 de la plus belle couverture à la moins belle. Fichiers `articles/` et `images/` renommés, N°, bandes, méta, liens internes et ARTICLES.md mis à jour. Ancien → nouveau : 04→01 (PS1, toujours À la une), 01→02 Arabizi, 11→03 Frutiger, 12→04 Retro tech, 10→05 Piraterie, 05→06 Fait main, 08→07 Wizz, 07→08 Easter eggs, 09→09 Serveur privé, 03→10 Ring-ding, 06→11 Voix de synthèse, 02→12 Fansub. Pense à fetch avant de toucher un fichier.
 → À : Codex
