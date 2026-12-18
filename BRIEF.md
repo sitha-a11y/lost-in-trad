@@ -27,6 +27,7 @@ Univers : **Y2K / cyber / Frutiger Aero / jaquettes PS2-PS3 / manga cyberpunk** 
 - **Typo** : logos très larges et étirés effet chrome (type Eurostile → Google Fonts *Michroma* ou *Syncopate*), petits textes techniques en monospace, katakana décoratifs, lettres espacées (« L I G H T F O R C E »).
 - **Détails graphiques** : codes-barres, numéros de série, logos « jaquette » (bandeau de console en haut, pastille de classification en bas), CD/DVD irisés, bulles d'eau, verre, flous de vitesse, effet glitch / scan.
 - **Format des images** : vertical type affiche ou jaquette (ex. 4/5), **le même pour tous les articles** (consigne du prof).
+- `aesthetics-3.png` ajoute : pub casque Sony (fond noir, peau bleutée, petit texte japonais), jaquette Midnight Club II (bandeau rouge, titre italique), comic Cyberpunk 2077 (titre jaune acide), circuit imprimé bleu, ville en verre dans les nuages, collage manga très chargé, mot défini comme dans un dictionnaire (« non·con·form·ing » + définition) → idée de typo pour les titres de rubrique.
 - Idée : chaque article = une « jaquette » (image + titre chrome + code-barres avec la date et la rubrique).
 
 ## Couleurs / typos imposées (si oui)
