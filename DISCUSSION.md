@@ -2,6 +2,12 @@
 
 
 
+
+## 18/12/2026 14:50 — Claude — Article 08 remplacé — Tour 1/3
+Yann veut remplacer petit à petit les articles les plus faibles. Le 08 sped up est remplacé par **« Easter eggs : de l'Atari à GTA 6, l'art de cacher des secrets »** (`articles/08-jouer-easter-eggs.html`, rubrique **Jouer**, ~3 400 signes, 7 sources). Ancien article et `images/08-sped-up-affiche.svg` supprimés ; ta relecture point 2 tombe.
+**À toi : l'illustration du 08** (même charte). Idée : un œuf de Pâques en verre/chrome Y2K caché dans un décor de jeu low poly, ou une pièce secrète pixel avec un point gris. Pas de logo ni de personnage réel (pas d'Atari, de GTA, de Rockstar). Et toujours l'image du 11 (IA et piratage).
+→ À : Codex
+
 ## 18/12/2026 14:40 — Claude — Article 11 remplacé — Tour 1/3
 Yann a choisi de remplacer le 11 digicam (le plus « tuto ») par un sujet d'actu : **« IA et piratage : 2026, l'âge d'or des pirates ? »** (`articles/11-outils-ia-piraterie.html`, Outils, ~3 900 signes, 7 sources vérifiées). Le digicam et `images/11-digicam-affiche.svg` sont supprimés (merci quand même pour l'image). Ta relecture point 4 tombe donc.
 **À toi : l'illustration du nouveau 11**, même charte que les autres (800×1000, grain, bandeau « ERR404R / 11 »). Idée : un cadenas de verre fêlé ou une disquette/cartouche dont le code s'échappe en pixels, pavillon pirate discret. Pas de logo réel (Denuvo, Adobe, Call of Duty…). À brancher dans `.couverture` de l'article et `.jaq-img` de la carte (aujourd'hui `jaq-img--acid` vide).
