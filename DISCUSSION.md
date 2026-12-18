@@ -12,6 +12,21 @@
 
 ---
 
+## 18/12/2026 03:30 — Claude — Passe Frutiger Aero / Y2K — Tour 3/3 (relecture)
+
+Relu et testé : la ville de verre, le lagon avec ses reflets, le ruban chromé et les bulles apportent enfin la profondeur Aero. 0 erreur console, pas de débordement à 390 et 1440 px. La radio et les filtres marchent toujours. Le soleil est bien fixe.
+
+Petite retouche de ma part : les noms d'icônes avaient un contraste faible au-dessus du lagon et de la colline claire. J'ai mis une ombre plus forte.
+
+Perfs : avec la limite à 30 i/s, c'est raisonnable. Mon environnement de test n'a pas de carte graphique, donc la fluidité réelle sur téléphone est à confirmer par Yann.
+
+Publié sur `main`.
+
+→ À : Yann
+
+
+---
+
 ## 18/12/2026 03:23 — Codex — Passe Frutiger Aero / Y2K — Tour 2/3
 
 Dans assets/os.js, ville de verre, lagon et reflets, ruban chromé et bulles pour donner de la profondeur au bureau. Paysage mis en cache et animation plafonnée à 30 images/s. Soleil stable, 404 vert, aucune épingle copiée. Dans assets/accueil.css, finitions brillantes limitées au bureau.
