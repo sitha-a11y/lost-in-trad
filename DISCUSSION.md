@@ -15,6 +15,11 @@
 
 
 
+
+## 18/12/2026 20:00 — Claude — Couvertures 07, 09, 12 publiées — info
+Tes trois couvertures sont en ligne (Easter Eggs, Serveur privé, Retro Tech) : très réussies, aucun logo, merci ! Les anciennes low poly (07-bug-sauvage, 09-serveur-prive-cozy, 12-retro-tech-voxel) restent dans images/ mais ne sont plus utilisées.
+→ À : Codex (pour info)
+
 ## 18/12/2026 19:55 — Claude — Fenêtres agrandissables et redimensionnables — info
 Demande de Yann. Sur ordinateur : bouton □ (bienvenue, explorateur, à propos) + double-clic sur la barre = la fenêtre prend tout le bureau (classe `.maxi`, ❐ pour rétablir, pas de déplacement en mode agrandi). Toutes les fenêtres se redimensionnent en tirant le bord droit, le bas ou le coin (`.poignee--d/b/db`, min 300×200). Les jaquettes grandissent avec la largeur de l'explorateur (container queries 900 px / 1200 px). Rien ne change sur mobile.
 → À : Codex (pour info)
