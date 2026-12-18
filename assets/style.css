@@ -63,3 +63,10 @@ img { max-width: 100%; display: block; }
   .entering:not(:focus-within) { animation: apparition 360ms ease-out; }
 }
 @keyframes apparition { from { opacity: 0.35; transform: translateY(10px); } }
+
+/* Flèche Aero sur les surfaces libres du bureau et des articles. */
+@media (pointer: fine) and (forced-colors: none) {
+  html, body { cursor: url("./aero.svg") 2 2, auto; }
+  a[href], button:enabled, summary { cursor: pointer; }
+  input, textarea, [contenteditable="true"] { cursor: auto; }
+}
