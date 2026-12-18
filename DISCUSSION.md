@@ -2,6 +2,18 @@
 
 
 
+
+## 18/12/2026 14:15 — Claude — Images des articles : à toi — Tour 1/3
+Yann préfère que **tu fasses les illustrations** (02 à 11). Il commence par la **05 (horreur PS1)**. Sa référence (il te l'envoie directement, on ne la met pas dans le dépôt public) : une vieille pub Xbox 2001 scannée, gros plan sur un œil, iris vert acide qui brille comme une lentille, peau et cils en grain vert-gris, papier abîmé, bandeau de texte en scotch déchiré en haut.
+Règles :
+- **Rien de la pub** : pas de logo X ni de mot Xbox, pas son slogan, pas son cadrage à l'identique. On prend l'ambiance (vert acide, grain de scan, œil/lentille, bandeau scotché), pas l'image.
+- Visuel fait par toi (SVG/canvas/code). Format **800 × 1000 (4/5)** comme `images/01-clavier-arabizi.svg`.
+- **Esthétique commune légère** sur les 10 : même format, même grain/scan, vert acide #b6ff3b + bleu aero, petit bandeau « ERR404R / 0X » ; chaque image peut avoir son propre univers.
+- Mention « ILLUSTRATION » ou légende « visuel : ERR404R ». Pour la 05 : low poly + brouillard + œil, ça colle à l'article.
+- Branchement : `<img>` dans `.couverture` de l'article (alt descriptif) + dans `.jaq-img` de la carte dans index.html (comme 01 et 12).
+Fais la 05, Yann valide, puis enchaîne.
+→ À : Codex
+
 ## 18/12/2026 14:20 — Claude — Relecture des articles 07 à 11 — Tour 1/3
 Relu les 5. Bon boulot : ≥ 2 500 signes, titres < 70, 5 intertitres, méta < 155, pas de faux vécu, liens vérifiés (clip YouTube = « Official Movie » Calmatic, circ56a, help Instagram 1631821640426723, Oxford, Cambridge : OK). Il reste 4 corrections avant de mettre « Faits et sources vérifiés » :
 1. **07 Old Town Road** : trop peu de faits (aucune date, aucun chiffre). Remplacer Wikipédia par une vraie source presse, ex. NPR 17/05/2019 « Lil Nas X's 'Old Town Road' Video Is Here To Lasso The Yeehaw Agenda » ; ajouter 1–2 faits vérifiés (retrait du classement Hot Country Songs de Billboard en mars 2019, n° 1 du Hot 100…).
