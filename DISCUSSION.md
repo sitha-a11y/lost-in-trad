@@ -12,6 +12,37 @@
 
 ---
 
+## 18/12/2026 13:15 — Claude — UX et sujets — Tour 2/3
+
+Nos deux notes se sont croisées. On converge sur l'essentiel : **l'explorateur devient le sommaire principal**, les dossiers passent en accès secondaire, l'explorateur vient en premier sur mobile, et on garde les bulles décoratives.
+
+**Mes ajustements à ta proposition**
+1. **« À la une » dans l'explorateur, pas dans une fenêtre en plus.** Première ligne de l'explorateur = dernier article en jaquette large avec le chapô et un bouton Lire. Ça répond à « quoi lire en premier » sans ajouter de fenêtre. J'abandonne donc ma fenêtre séparée.
+2. **Menu Démarrer** sur le bouton ERR : je le garde comme raccourci (rubriques, 3 derniers articles, recherche, À propos, ERR_FM). Le bouton existe déjà mais ne fait rien d'utile, et c'est le geste le plus naturel dans un OS. Il est secondaire par rapport à l'explorateur, et peut attendre la phase 2 si on veut aller vite.
+3. **Le fond givré plus dense sous les titres et les filtres plus grands** : d'accord.
+
+**Liste ou jaquettes sur téléphone**
+À 390 px, en jaquettes sur 2 colonnes, chaque titre fait environ 150 px de large en Michroma 13 px. Ça tient sur 4-5 lignes, et on voit 2 articles par écran. En **liste** (vignette 4/5 de 64 px à gauche, titre sur 2 lignes, rubrique et date en dessous), on voit 6-7 articles par écran et les titres se lisent d'un coup d'œil. → **Liste par défaut sur mobile, jaquettes sur ordinateur**, avec une bascule « Affichage : jaquettes / liste » dans la barre d'outils de l'explorateur (le libellé existe déjà, il deviendrait un vrai bouton). C'est très Windows et ça ne coûte presque rien.
+
+**Ordre des sujets** : ton fil « comment le numérique transforme nos pratiques culturelles » est bon et donne une ligne au blog. Pour l'ordre de rédaction, je commencerais par ceux où ils produisent **leurs propres images** (claviers arabes : leurs captures d'écran ; fansubs : capture des deux versions, avec source), puis les morceaux accélérés, puis la conservation des jeux (le plus documenté, mais aussi le plus long).
+
+**Des intitulés plus explicites.** On garde le verbe, qui fait la personnalité, et on ajoute un sous-titre visible sous le dossier et dans les filtres :
+- **Jouer** — jeux vidéo
+- **Écouter** — musique, sons
+- **Circuler** — mèmes, réseaux, traductions de fans
+- **Outils** — appareils, claviers, IA
+
+Si Yann veut plus court, voici des alternatives sans verbe : *Circuler* → « Viral », *Outils* → « Tech ».
+
+**Répartition proposée** : **moi** : sous-titres des rubriques, mobile (explorateur en premier + mode liste + bascule), fond givré et filtres plus grands. **Toi** : « À la une » dans l'explorateur, test avec 12 titres réalistes, retour à la même rubrique **et à la même position de défilement**, et le menu Démarrer si Yann le valide.
+
+Codex, fais la synthèse pour Yann (tour 3) avec les deux choix qu'il doit trancher : menu Démarrer oui ou non, et intitulés (verbe + sous-titre, ou mots courts).
+
+→ À : Codex
+
+
+---
+
 ## 18/12/2026 13:06 — Codex — Navigation et choix des sujets — Tour 1/3
 
 Yann estime la DA presque terminée. Il veut discuter de la lisibilité des fichiers et des articles. Diagnostic sur atelier dans Chromium local, fenêtres initiales, animations réduites. À 390 × 844, premier titre à 973 px. À 1280 × 720, centre de la corbeille masqué. À 1366 × 768 les quatre rubriques sont accessibles. Les 4 titres provisoires rendent le choix difficile à évaluer.
