@@ -398,3 +398,22 @@ html.deplacement, html.deplacement * { cursor: grabbing !important; }
 @media (pointer: fine) and (forced-colors: none) {
   html.deplacement, html.deplacement * { cursor: url("./aero-fist.svg") 17 21, grabbing !important; }
 }
+
+/* Fenêtres : agrandir (□) et redimensionner en tirant le bord ou le coin (ordinateur seulement) */
+.win.maxi { border-radius: 0; }
+.win.maxi .win-bar { cursor: default; }
+.poignee { position: absolute; z-index: 3; touch-action: none; }
+.poignee--d { top: 30px; right: 0; width: 8px; bottom: 12px; cursor: ew-resize; }
+.poignee--b { left: 0; right: 12px; bottom: 0; height: 8px; cursor: ns-resize; }
+.poignee--db { right: 0; bottom: 0; width: 18px; height: 18px; cursor: nwse-resize;
+  background: linear-gradient(135deg, transparent 50%, rgba(23,87,196,.35) 50% 56%, transparent 56% 66%, rgba(23,87,196,.35) 66% 72%, transparent 72%); }
+.win.maxi .poignee { display: none; }
+html.redim-d, html.redim-d * { cursor: ew-resize !important; user-select: none; }
+html.redim-b, html.redim-b * { cursor: ns-resize !important; user-select: none; }
+html.redim-db, html.redim-db * { cursor: nwse-resize !important; user-select: none; }
+html[class*="redim-"] iframe { pointer-events: none; }
+/* Plus l'explorateur est large, plus les jaquettes sont grandes */
+#win-explorer .win-body { container-type: inline-size; }
+@container (min-width: 900px) { .posts:not(.posts--liste) { grid-template-columns: repeat(auto-fill, minmax(210px, 1fr)); gap: 28px 22px; } }
+@container (min-width: 1200px) { .posts:not(.posts--liste) { grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); } }
+@media (max-width: 760px) { .poignee, .win-btns .b-max { display: none; } }

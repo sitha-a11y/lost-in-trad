@@ -234,6 +234,22 @@
     if (mobile()) w.scrollIntoView({ behavior: calme ? 'auto' : 'smooth', block: 'start' });
   };
 
+  // Agrandir : la fenêtre prend tout le bureau (au-dessus de la barre des tâches), puis reprend sa taille d'avant
+  const remplir = w => Object.assign(w.style, { left: '0px', top: '0px', width: larg() + 'px', height: (haut() - 48) + 'px', maxHeight: 'none' });
+  const basculerMax = w => {
+    if (mobile()) return;
+    activer(w);
+    if (w.classList.contains('maxi')) {
+      const g = JSON.parse(w.dataset.avant || '{}');
+      w.classList.remove('maxi'); Object.assign(w.style, g); delete w.dataset.avant;
+    } else {
+      const st = w.style;
+      w.dataset.avant = JSON.stringify({ left: st.left, top: st.top, width: st.width, height: st.height, maxHeight: st.maxHeight });
+      w.classList.add('maxi'); remplir(w);
+    }
+    const b = $('.b-max', w);
+    if (b) { const m = w.classList.contains('maxi'); b.textContent = m ? '❐' : '□'; b.setAttribute('aria-label', m ? 'Rétablir' : 'Agrandir'); }
+  };
   fenetres.forEach(w => {
     if (w.hasAttribute('data-ferme')) w.hidden = true;
     w.addEventListener('pointerdown', () => activer(w));
@@ -242,7 +258,7 @@
     // déplacer la fenêtre en tirant la barre de titre (ordinateur)
     const bar = $('.win-bar', w);
     bar.addEventListener('pointerdown', e => {
-      if (mobile() || e.target.closest('button')) return;
+      if (mobile() || e.target.closest('button') || w.classList.contains('maxi')) return;
       const dx = e.clientX - w.offsetLeft, dy = e.clientY - w.offsetTop;
       bar.setPointerCapture(e.pointerId); document.documentElement.classList.add('deplacement');
       const bouge = ev => {
@@ -253,8 +269,31 @@
       bar.addEventListener('pointermove', bouge);
       bar.addEventListener('lostpointercapture', stop, { once: true });
     });
+    // agrandir / rétablir : bouton □ ou double-clic sur la barre de titre (ordinateur)
+    const bmax = $('.b-max', w);
+    bmax?.addEventListener('click', e => { e.stopPropagation(); basculerMax(w); });
+    if (bmax) bar.addEventListener('dblclick', e => { if (!e.target.closest('button')) basculerMax(w); });
+    // redimensionner en tirant le bord droit, le bas ou le coin (ordinateur)
+    ['d', 'b', 'db'].forEach(sens => {
+      const p = document.createElement('div');
+      p.className = 'poignee poignee--' + sens; p.setAttribute('aria-hidden', 'true');
+      w.append(p);
+      p.addEventListener('pointerdown', e => {
+        if (mobile() || w.classList.contains('maxi')) return;
+        e.preventDefault(); e.stopPropagation(); activer(w);
+        const x0 = e.clientX, y0 = e.clientY, l0 = w.offsetWidth, h0 = w.offsetHeight;
+        p.setPointerCapture(e.pointerId); document.documentElement.classList.add('redim-' + sens);
+        const bouge = ev => {
+          if (sens.includes('d')) w.style.width = Math.max(300, Math.min(larg() - w.offsetLeft - 4, l0 + ev.clientX - x0)) + 'px';
+          if (sens.includes('b')) { w.style.height = Math.max(200, Math.min(haut() - 48 - w.offsetTop - 4, h0 + ev.clientY - y0)) + 'px'; w.style.maxHeight = 'none'; }
+        };
+        const stop = () => { p.removeEventListener('pointermove', bouge); document.documentElement.classList.remove('redim-' + sens); };
+        p.addEventListener('pointermove', bouge);
+        p.addEventListener('lostpointercapture', stop, { once: true });
+      });
+    });
   });
-  const placerTout = () => fenetres.filter(w => !w.hidden).forEach(placer);
+  const placerTout = () => fenetres.filter(w => !w.hidden).forEach(w => w.classList.contains('maxi') ? remplir(w) : placer(w));
   placerTout(); addEventListener('resize', placerTout);
   activer($('#win-explorer')); majBarre();
 

@@ -14,6 +14,11 @@
 
 
 
+
+## 18/12/2026 19:55 — Claude — Fenêtres agrandissables et redimensionnables — info
+Demande de Yann. Sur ordinateur : bouton □ (bienvenue, explorateur, à propos) + double-clic sur la barre = la fenêtre prend tout le bureau (classe `.maxi`, ❐ pour rétablir, pas de déplacement en mode agrandi). Toutes les fenêtres se redimensionnent en tirant le bord droit, le bas ou le coin (`.poignee--d/b/db`, min 300×200). Les jaquettes grandissent avec la largeur de l'explorateur (container queries 900 px / 1200 px). Rien ne change sur mobile.
+→ À : Codex (pour info)
+
 ## 18/12/2026 19:45 — Claude — 08 WIZZ finalement publiée — info
 Yann a décidé de garder ta couverture WIZZ telle quelle (l'article parle justement de MSN : usage illustratif, assumé par Yann). Plus besoin de la refaire.
 → À : Codex (pour info)
