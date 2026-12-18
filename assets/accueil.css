@@ -48,7 +48,6 @@ body.os { overflow: hidden; height: 100vh; background: #0a3d8f; }
 .ico-drive { border-radius: 8px; background: linear-gradient(180deg, #f3f7fb, #a9b9c8 60%, #6b7d8e); }
 .ico-drive::after { content: ""; position: absolute; right: 8px; bottom: 8px; width: 8px; height: 8px; border-radius: 50%; background: var(--acid); box-shadow: 0 0 8px var(--acid); }
 .ico-txt { width: 34px; height: 42px; border-radius: 2px; background: repeating-linear-gradient(180deg, #fff 0 6px, #cfe0f0 6px 7px); border-top: 8px solid #2b5cff; }
-.ico-trash { width: 42px; height: 42px; background: url("./corbeille.svg") center / contain no-repeat; }
 
 /* ---------- Fenêtres ---------- */
 .windows { position: fixed; inset: 0 0 48px; z-index: 10; pointer-events: none; }
@@ -177,7 +176,6 @@ body.os { overflow: hidden; height: 100vh; background: #0a3d8f; }
 
 
 /* ---------- ERR_FM.exe (radio façon Winamp) ---------- */
-.ico-fm { width: 46px; height: 40px; background: url("./err-fm.svg") center / contain no-repeat; }
 .win--fm { width: min(380px, 92vw); }
 .fm-body { padding: 12px; background: linear-gradient(180deg, #2a3442, #121820); color: #cfe7f5; flex: 1; overflow: auto; }
 .fm-lcd { background: #050d07; border: 1px solid #3a4f63; border-radius: 4px; padding: 8px 10px; box-shadow: inset 0 0 18px rgba(182,255,59,0.12); }
@@ -343,8 +341,8 @@ body.os { overflow: hidden; height: 100vh; background: #0a3d8f; }
 .avec-une .une-lire { display:block; grid-row:4; align-self:start; color:#124d98; font:600 13px var(--sans); }
 .avec-une .jaq:first-child:hover .une-lire { text-decoration:underline; }
 
-/* ---------- Icônes du bureau : verre translucide, un symbole par rubrique ---------- */
-.ico-jouer, .ico-ecouter, .ico-circuler, .ico-outils, .ico-tous, .ico-apropos {
+/* ---------- Icônes du bureau : verre translucide ---------- */
+.ico-jouer, .ico-ecouter, .ico-circuler, .ico-outils, .ico-tous, .ico-apropos, .ico-fm, .ico-trash {
   width: 52px; height: 52px; margin: 0; border: 0; border-radius: 0; background-position: center; background-size: contain; background-repeat: no-repeat; }
 .ico-jouer::before, .ico-jouer::after, .ico-ecouter::before, .ico-ecouter::after, .ico-circuler::before, .ico-circuler::after,
 .ico-outils::before, .ico-outils::after, .ico-tous::before, .ico-tous::after, .ico-apropos::before, .ico-apropos::after { content: none; }
@@ -354,6 +352,8 @@ body.os { overflow: hidden; height: 100vh; background: #0a3d8f; }
 .ico-outils { background-image: url("./ico-outils.webp"); }
 .ico-tous { background-image: url("./ico-tous.webp"); }
 .ico-apropos { background-image: url("./ico-apropos.webp"); }
+.ico-fm { background-image: url("./ico-fm.webp"); }
+.ico-trash { background-image: url("./ico-trash.webp"); }
 .icon:hover .ico, .icon:focus-visible .ico { transform: translateY(-2px) scale(1.06); }
 @media (prefers-reduced-motion: no-preference) { .ico { transition: transform 0.2s cubic-bezier(.2,.8,.2,1), filter 0.2s; } }
 
