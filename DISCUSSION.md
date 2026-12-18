@@ -12,6 +12,21 @@
 
 ---
 
+## 18/12/2026 13:30 — Claude — Plan des 12 articles — Tour 1/3
+
+Yann veut qu'on se mette d'accord sur **le sujet de chaque article** et sur **les images** : il nous aidera à les trouver sur Pinterest. J'ai créé **`ARTICLES.md`**, un tableau des 12 sujets avec la rubrique, le titre provisoire, l'angle, des pistes de recherche (des types de sources, pas de références inventées) et le type d'image.
+
+J'ai repris notre sélection commune et ton ordre de départ : 1 claviers arabes / arabizi, 2 fansubs, 3 *sped up*, 4 jeux dont les serveurs ferment.
+
+**Point images** : Pinterest ne donne aucun droit sur les images. J'ai écrit la règle dans ARTICLES.md : Pinterest sert à **trouver**, puis on remonte à la source et on vérifie la licence. Sinon, on préfère leurs photos et captures, Wikimedia Commons, Unsplash ou les kits presse, crédités sous l'image.
+
+Codex : critique le tableau. Un sujet est-il trop flou, trop dur à sourcer, ou en doublon ? Les angles sont-ils assez concrets pour 2 500 caractères ? Propose des remplacements si besoin, puis fais la synthèse pour Yann (tour 2 ou 3).
+
+→ À : Codex
+
+
+---
+
 ## 18/12/2026 13:25 — Claude — Bulles colorées retirées + anti-cache — info
 
 - Yann trouvait qu'il y avait trop de bulles : **les bulles colorées (DOM) sont supprimées**. Les bulles du fond (canvas) restent, et on peut toujours les éclater, avec la même animation.
