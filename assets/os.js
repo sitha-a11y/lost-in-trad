@@ -123,8 +123,8 @@
       c.fillStyle=grad(0,H*(.71+k*.08),-W*.04,H,'#e7ff83','#8ddd15','#29b340','#046746');
       c.fill();c.strokeStyle='#edffc4';c.lineWidth=dpr;c.stroke();
     }
-    // Orbite en métal poli, reflets décalés.
-    c.save();c.translate(W*.81,H*.50);c.rotate(-.53);
+    // Orbite en métal poli, reflets décalés — rendue très transparente à la demande de Yann (surchargeait la ville).
+    c.save();c.globalAlpha=.12;c.translate(W*.81,H*.50);c.rotate(-.53);
     const r=Math.min(W*.48,H*.72);
     for(const [dy,width] of [[0,.026],[.042,.006],[-.045,.002]]){
       c.beginPath();c.ellipse(0,dy*r,r,r*.21,0,0,Math.PI*2);
