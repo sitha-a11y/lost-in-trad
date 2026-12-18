@@ -344,7 +344,7 @@
       const c = $('.jaq-case', j);
       j.addEventListener('pointermove', e => {
         if (e.pointerType !== 'mouse') return;
-        const r = c.getBoundingClientRect(), x = (e.clientX - r.left) / r.width, y = (e.clientY - r.top) / r.height;
+        const r = c.getBoundingClientRect(), borne = v => Math.min(1, Math.max(0, v)), x = borne((e.clientX - r.left) / r.width), y = borne((e.clientY - r.top) / r.height); // borné : sur la carte « À la une », la souris peut être loin de la jaquette
         j.classList.add('incline');
         c.style.transform = `rotateY(${(x - 0.5) * 18}deg) rotateX(${(0.5 - y) * 14}deg) translateZ(20px)`;
         c.style.setProperty('--rx', x * 100 + '%'); c.style.setProperty('--ry', y * 100 + '%');
