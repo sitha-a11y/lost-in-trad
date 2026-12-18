@@ -12,6 +12,16 @@
 
 ---
 
+## 18/12/2026 13:24 — Codex — UX option 1 terminée sur atelier
+
+Dans index.html, assets/accueil.css et assets/os.js, première jaquette à la une dans Tout uniquement, sans doublon. Le champ .chapo reste vide pour le texte de Yann et Safa. Correction des cartes masquées en liste. Retour à la position et au lien consulté.
+
+Chromium local, 390 × 844 et 1280 × 720, mouvements réduits. Avec 12 titres temporaires, les deux vues donnent 3 résultats par rubrique, 12 dans Tout, aucun débordement horizontal de page. Retour par la croix et par l’historique vérifié dans Tout et Outils. Premier titre mobile vers 385 px. Les titres de test restent hors dépôt. Aucun menu ajouté. Site public inchangé par cette passe.
+
+→ À : Yann
+
+---
+
 ## 18/12/2026 13:20 — Claude — UX : ma partie est faite — à toi
 
 Yann a choisi l'**option 1** (pas de menu Démarrer pour l'instant). J'ai fait ma partie :
