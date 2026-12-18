@@ -6,6 +6,19 @@
   const $ = (s, r = document) => r.querySelector(s);
   const $$ = (s, r = document) => [...r.querySelectorAll(s)];
 
+  /* ---------- 0. Mouvement : outils communs ---------- */
+  const anim = (el, images, opts) => (calme || !el.animate) ? null : el.animate(images, { easing: 'cubic-bezier(.2,.8,.2,1)', fill: 'none', ...opts });
+  // Allumage façon écran cathodique, puis les fenêtres arrivent l'une après l'autre
+  const allumer = () => {
+    if (calme) return;
+    const flash = document.createElement('div');
+    flash.className = 'crt-flash'; document.body.append(flash);
+    anim(flash, [{ transform: 'scaleY(0.004)', opacity: 1 }, { transform: 'scaleY(0.004) scaleX(1)', opacity: 1, offset: 0.35 }, { transform: 'scaleY(1)', opacity: 0 }], { duration: 650 })
+      ?.finished.then(() => flash.remove());
+    $$('.win:not([hidden])').forEach((w, k) => anim(w, [{ opacity: 0, transform: 'translateY(30px) scale(0.94)' }, { opacity: 1, transform: 'none' }], { duration: 520, delay: 380 + k * 140, fill: 'backwards' }));
+    $$('.icon').forEach((ic, k) => anim(ic, [{ opacity: 0, transform: 'translateX(-14px)' }, { opacity: 1, transform: 'none' }], { duration: 400, delay: 300 + k * 50, fill: 'backwards' }));
+  };
+
   /* ---------- 1. Démarrage (une fois par visite) ---------- */
   const boot = $('#boot');
   let dejaVu = false;
@@ -14,9 +27,11 @@
     if (boot.classList.contains('fini')) return;
     boot.classList.add('fini');
     try { sessionStorage.setItem('err404r-boot', '1'); } catch (e) {}
+    allumer();
   };
   if (dejaVu || calme) {
     boot.classList.add('fini');
+    requestAnimationFrame(allumer);
   } else {
     const lignes = [
       'ERR404R BIOS v0.4.04  (c) L3 LEA CDNM',
@@ -122,26 +137,41 @@
     fenetres.filter(f => !f.hidden || f.dataset.reduite).forEach(f => {
       const b = document.createElement('button');
       b.textContent = titre(f); b.dataset.win = f.id;
-      b.addEventListener('click', () => { if (f.hidden) { f.hidden = false; delete f.dataset.reduite; } activer(f); majBarre(); });
+      b.addEventListener('click', () => { if (f.hidden) ouvrir(f.id.replace('win-', '')); else { activer(f); majBarre(); } });
       barre.append(b);
     });
     const a = fenetres.find(f => f.classList.contains('actif'));
     if (a) $$('button', barre).forEach(b => b.classList.toggle('actif', b.dataset.win === a.id));
   };
-  const ouvrir = id => {
+  // Effet « génie » : la fenêtre sort de l'icône cliquée, ou y retourne
+  const depuis = (w, src) => {
+    if (!src) return 'translateY(24px) scale(0.92)';
+    const a = src.getBoundingClientRect(), b = w.getBoundingClientRect();
+    return `translate(${a.left + a.width / 2 - (b.left + b.width / 2)}px, ${a.top + a.height / 2 - (b.top + b.height / 2)}px) scale(${Math.max(0.08, a.width / b.width)})`;
+  };
+  const versBarre = w => $(`#tasks button[data-win="${w.id}"]`) || $('.start');
+  const fermer = (w, reduire) => {
+    const fin = () => { w.hidden = true; if (reduire) w.dataset.reduite = '1'; else delete w.dataset.reduite; majBarre(); };
+    if (mobile()) return fin();
+    const a = anim(w, [{ transform: 'none', opacity: 1 }, { transform: depuis(w, reduire ? versBarre(w) : null), opacity: 0 }], { duration: reduire ? 380 : 220, easing: 'cubic-bezier(.6,0,.8,.4)' });
+    a ? a.finished.then(fin) : fin();
+  };
+  const ouvrir = (id, src) => {
     const w = $('#win-' + id); if (!w) return;
     const neuve = w.hidden;
+    const reduite = !!w.dataset.reduite;
     w.hidden = false; delete w.dataset.reduite;
-    if (neuve) placer(w);
+    if (neuve && !reduite) placer(w);
     activer(w); majBarre();
+    if (neuve && !mobile()) anim(w, [{ transform: depuis(w, src || (reduite ? versBarre(w) : null)), opacity: 0.2 }, { transform: 'none', opacity: 1 }], { duration: 420 });
     if (mobile()) w.scrollIntoView({ behavior: calme ? 'auto' : 'smooth', block: 'start' });
   };
 
   fenetres.forEach(w => {
     if (w.hasAttribute('data-ferme')) w.hidden = true;
     w.addEventListener('pointerdown', () => activer(w));
-    $('.b-close', w)?.addEventListener('click', e => { e.stopPropagation(); w.hidden = true; delete w.dataset.reduite; majBarre(); });
-    $('.b-min', w)?.addEventListener('click', e => { e.stopPropagation(); w.hidden = true; w.dataset.reduite = '1'; majBarre(); });
+    $('.b-close', w)?.addEventListener('click', e => { e.stopPropagation(); fermer(w, false); });
+    $('.b-min', w)?.addEventListener('click', e => { e.stopPropagation(); fermer(w, true); });
     // déplacer la fenêtre en tirant la barre de titre (ordinateur)
     const bar = $('.win-bar', w);
     bar.addEventListener('pointerdown', e => {
@@ -171,12 +201,71 @@
     $('#chemin').textContent = noms[f] || 'articles';
     $('#compte').textContent = n + ' objet(s)';
     $('.vide').hidden = n > 0;
+    try { sessionStorage.setItem('err404r-dossier', f); } catch (e) {}
   };
   $$('[data-open]').forEach(el => el.addEventListener('click', () => {
     if (el.dataset.filtre) filtrer(el.dataset.filtre);
-    ouvrir(el.dataset.open);
+    ouvrir(el.dataset.open, el.classList.contains('icon') ? $('.ico', el) : el);
   }));
   $$('.filtres button').forEach(b => b.addEventListener('click', () => filtrer(b.dataset.filtre)));
+
+  // Retour d'un article : on rouvre le même dossier
+  try { const d = sessionStorage.getItem('err404r-dossier'); if (d && noms[d]) filtrer(d); } catch (e) {}
+
+  /* ---------- 4 bis. Profondeur et mouvement ---------- */
+  if (!calme) {
+    // parallaxe : filigrane et icônes bougent un peu, à des vitesses différentes
+    const couches = [[$('.wall-type'), -18], [$('.icons'), 6]];
+    let px = 0, py = 0, vx = 0, vy = 0;
+    addEventListener('pointermove', e => { px = e.clientX / innerWidth - 0.5; py = e.clientY / innerHeight - 0.5; });
+    const glisse = () => {
+      vx += (px - vx) * 0.06; vy += (py - vy) * 0.06;
+      if (!mobile()) for (const [el, f] of couches) el.style.transform = `translate3d(${vx * f}px, ${vy * f}px, 0)`;
+      requestAnimationFrame(glisse);
+    };
+    requestAnimationFrame(glisse);
+
+    // jaquettes inclinées vers le curseur
+    $$('.jaq').forEach(j => {
+      const c = $('.jaq-case', j);
+      j.addEventListener('pointermove', e => {
+        if (e.pointerType !== 'mouse') return;
+        const r = c.getBoundingClientRect(), x = (e.clientX - r.left) / r.width, y = (e.clientY - r.top) / r.height;
+        j.classList.add('incline');
+        c.style.transform = `rotateY(${(x - 0.5) * 18}deg) rotateX(${(0.5 - y) * 14}deg) translateZ(20px)`;
+        c.style.setProperty('--rx', x * 100 + '%'); c.style.setProperty('--ry', y * 100 + '%');
+      });
+      j.addEventListener('pointerleave', () => { j.classList.remove('incline'); c.style.transform = ''; });
+    });
+
+    // fenêtre « soulevée » pendant qu'on la déplace
+    $$('.win-bar').forEach(bar => {
+      const w = bar.closest('.win');
+      bar.addEventListener('pointerdown', e => { if (!e.target.closest('button') && !mobile()) w.classList.add('souleve'); });
+      addEventListener('pointerup', () => w.classList.remove('souleve'));
+    });
+
+    // bureau → article : la jaquette grandit jusqu'à remplir l'écran, puis la page change
+    $$('.jaq').forEach(j => j.addEventListener('click', e => {
+      if (e.metaKey || e.ctrlKey || e.shiftKey || e.button !== 0) return;
+      e.preventDefault();
+      const r = $('.jaq-case', j).getBoundingClientRect();
+      const z = document.createElement('div');
+      z.className = 'zoom-jaq';
+      Object.assign(z.style, { left: r.left + 'px', top: r.top + 'px', width: r.width + 'px', height: r.height + 'px' });
+      z.append($('.jaq-case', j).cloneNode(true));
+      document.body.append(z);
+      const a = anim(z, [
+        { left: r.left + 'px', top: r.top + 'px', width: r.width + 'px', height: r.height + 'px', borderRadius: '6px' },
+        { left: '0px', top: '0px', width: innerWidth + 'px', height: innerHeight + 'px', borderRadius: '0px' }
+      ], { duration: 360, easing: 'cubic-bezier(.7,0,.3,1)', fill: 'forwards' });
+      const go = () => { location.href = j.href; };
+      a ? a.finished.then(go) : go();
+      setTimeout(go, 600);
+    }));
+    // si on revient avec le bouton « précédent », on enlève le zoom
+    addEventListener('pageshow', () => $$('.zoom-jaq').forEach(z => z.remove()));
+  }
 
   /* ---------- 5. Horloge ---------- */
   const horloge = $('#horloge');

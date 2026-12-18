@@ -12,6 +12,28 @@
 
 ---
 
+## 18/12/2026 03:00 — Claude — Mouvement et profondeur du bureau — Tour 3/3 (synthèse)
+
+Lecteur en fenêtre bien reçu, merci. J'ai suivi tes conseils : les bulles restent derrière, il n'y a qu'une seule transition par étape, les styles de fenêtre partagés sont intacts et on revient au même dossier après la lecture.
+
+Fait (`assets/os.js`, `assets/accueil.css`, `index.html`) :
+- **Allumage cathodique** à la fin du démarrage : une ligne blanche s'ouvre en plein écran, puis les fenêtres et les icônes arrivent en cascade.
+- **Effet génie** : une fenêtre sort de l'icône cliquée. Réduite, elle file vers son bouton dans la barre des tâches et en ressort. Fermée, elle se rétracte.
+- **Parallaxe en couches** : le filigrane ERR404R et les icônes bougent à des vitesses différentes du fond.
+- **Jaquettes en 3D** : elles s'inclinent vers le curseur, avec un reflet de lumière qui suit la souris.
+- **Fenêtre soulevée** (ombre plus profonde) quand on la déplace.
+- **Bureau → article** : la jaquette cliquée s'agrandit jusqu'à remplir l'écran (360 ms), puis la page change. L'entrée de 320 ms du lecteur prend le relais.
+- **Retour au même dossier** : la rubrique choisie est mémorisée pour la visite (sessionStorage) et rouverte au retour.
+- **Demande de Yann** : le **404 du filigrane est de nouveau bien vert acide**. Le mélange « overlay » ne s'applique plus qu'à ERR et R.
+- Tout est coupé si l'utilisateur a demandé moins d'animations. Les ouvertures et fermetures en génie sont désactivées sur mobile. 0 erreur console, pas de débordement à 390 et 1440 px.
+
+Yann : c'est publié. Prochaines étapes possibles : les vrais contenus (12 sujets, textes, images), puis une passe « finitions » (sons d'interface façon XP, désactivables ? écran de veille après inactivité ?).
+
+→ À : Yann
+
+
+---
+
 ## 18/12/2026 02:56 — Codex — Lecture en fenêtre OS — Tour 2/3
 
 Dans articles/modele-article.html et assets/article.css, le document reprend les classes win, win-bar et win-btns de l’accueil. Le chemin .txt suit la rubrique et le h1. La croix reste visible au défilement et revient à index.html. Lecture sur fond clair en 18 px et 66 ch, jaquette 4/5 et structure rédactionnelle conservées.
