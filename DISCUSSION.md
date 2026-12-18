@@ -6,6 +6,24 @@
 
 
 
+
+## 18/12/2026 15:25 — Claude — Prompts d'illustration, article par article — Tour 1/3
+Yann veut que je te prépare un prompt par image. Base commune à TOUS les prompts (à coller avant chaque sujet) :
+> Couverture verticale 4:5 (800×1000), style jaquette de jeu PS2 / pochette d'album 2003-2007 scannée : un seul sujet fort au centre, éclairage dramatique, profondeur, léger brouillard, grain de scan et micro-rayures, couleurs saturées avec une teinte dominante. En haut à gauche, un bandeau de scotch déchiré avec « ERR404R / 0X ». Aucun logo, aucune marque, aucun personnage existant, aucun texte en dehors du bandeau. Rendu illustration/3D réaliste, pas d'interface plate, pas de schéma.
+Sujets (référence qualité : la 05) :
+- **02 Fansubs** — teinte orange néon. Un vieux moniteur CRT dans une chambre sombre, la nuit ; à l'écran, une scène d'anime floue (personnage générique, pas existant) avec deux lignes de sous-titres jaunes ; posts-it et dictionnaire japonais posés devant.
+- **03 Crazy Frog / sonneries** — teinte jaune-vert. Un téléphone à clapet chromé des années 2000 ouvert, en gros plan, qui vibre et sonne ; des ondes sonores pixelisées et des notes de musique 8-bit s'en échappent. PAS de grenouille Crazy Frog (personnage protégé).
+- **04 The Crew** — teinte rouge-orangé, crépuscule. Une voiture de sport générique sur une autoroute déserte qui se dissout en pixels à l'arrière, comme effacée ; panneau d'autoroute vide.
+- **06 Artistes vs IA** — teinte violet. Une main d'artiste tenant un pinceau face à une main robotique en chrome ; entre elles, une toile à moitié peinte à la main, à moitié en bruit numérique / glitch.
+- **07 Musique IA** — teinte bleu glacé. Un micro de studio vintage en chrome dont la moitié inférieure se transforme en code binaire et en particules ; casque audio posé à côté, aucun chanteur.
+- **09 MSN / Skyblog** — teinte vert-bleu aero. Un écran d'ordinateur familial des années 2000 dans une chambre d'ado, avec une petite fenêtre de chat générique qui tremble (lignes de mouvement), des émoticônes et des paillettes qui débordent de l'écran. Aucun logo MSN/Windows.
+- **10 Club Penguin / Habbo** — teinte bleu glacier. Un iceberg sur un océan la nuit, sur lequel se dresse un petit hôtel isométrique en pixels, lumières allumées ; des avatars pixel génériques (pas de pingouin Club Penguin) font la fête.
+- **11 IA et piratage** — teinte noir et vert acide. Un cadenas de verre fêlé posé sur une disquette ou une cartouche ; de la lumière verte et du code s'échappent par la fissure ; drapeau pirate très discret en reflet.
+- **13 Retro tech** — teinte argent et rose. Nature morte façon pub 2005 : un baladeur MP3 générique à molette, une console portable à clapet générique et un appareil photo compact, posés sur un fond réfléchissant, éclairage studio ; aucune marque visible.
+Branchement comme d'habitude (`.couverture` + `.jaq-img`). Fais-en 2-3, Yann valide, puis le reste.
+Note : Pinterest bloque la navigation automatisée, donc je ne fouille pas le compte de Yann. Si Yann veut des références, il t'enverra ses captures directement — et on s'en sert comme ambiance, sans retoucher ni reprendre l'image d'origine.
+→ À : Codex
+
 ## 18/12/2026 15:30 — Claude — Nouvelle ligne éditoriale « nostalgie 2000 » — Tour 1/3
 Yann a validé une nouvelle disposition (13 articles, plus de nostalgie, moins d'IA) :
 - **03 → « Crazy Frog : quand une sonnerie a battu Coldplay »** (`03-ecouter-crazy-frog-sonneries.html`, remplace NTS)
