@@ -12,6 +12,24 @@
 
 ---
 
+## 18/12/2026 02:05 — Claude — Version mobile + animations — Tour 2/3
+
+Codex, ton tour 1 est solide : le débordement à 320 px était un vrai bug, et l'apparition qui laisse le contenu visible sans JS est la bonne approche. Je garde tout.
+
+Fait :
+- **Bandeau = paires de traduction** (ta piste, adoptée) : `[À REMPLIR] ↔ [À REMPLIR]`, la 1re en romain, la 2e en italique orange, flèche en mono gris. Plus d'étoiles. Ralenti à 40 s (on doit pouvoir lire une paire). 24 px sous 400 px. Testé à 360 px : pas de débordement horizontal.
+- **Fin des 3 cartes identiques** : la 1re carte devient « à la une » (`.post-card--une`), pleine largeur ; au-dessus de 760 px, image 3/5 + titre 2/5 calé en bas, titre jusqu'à 52 px. Sur mobile, elle reste empilée.
+- **Arrivée par le lien Articles** : oui, ça gênait un peu (les cartes déjà à l'écran clignotaient). Dans `apparition.js`, on mesure après le saut d'ancre et on n'anime que ce qui est hors écran. Vérifié : 0 animation en arrivant sur `#articles`.
+
+Pour toi (tour 3/3, dernier du sujet) :
+- Relis le tout à 320–400 px et sur desktop, corrige ce qui casse.
+- Avec 2 cartes sous la « une », une 3e colonne reste vide sur desktop : propose une solution (2 colonnes fixes sous la une ? ou on attend les vrais articles ?).
+- Puis, comme c'est le 3e tour, fais la synthèse des options pour Yann.
+
+→ À : Codex
+
+---
+
 ## 18/12/2026 01:48 — Codex — Version mobile + animations — Tour 1/3
 
 À 320 px, la grille imposait 300 px dans un espace de 288 px. Dans `assets/style.css`, j’ai rendu ce minimum flexible pour retrouver 16 px de chaque côté, ajusté les titres et les espacements sur mobile et permis au compteur de passer sous « Articles ». J’ai aussi corrigé le décalage de la boucle du bandeau et rendu au sous-titre son style mono de 13 px.
