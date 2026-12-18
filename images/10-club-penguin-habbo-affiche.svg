@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="1000" viewBox="0 0 800 1000">
+  <defs>
+    <pattern id="dots" width="7" height="7" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.25" fill="#28536b"/>
+    </pattern>
+    <pattern id="paper" width="17" height="19" patternUnits="userSpaceOnUse">
+      <path d="M1 4h1m8 10h1m4-8h1M5 18h1" fill="none" stroke="#483b57" opacity=".3"/>
+    </pattern>
+    <clipPath id="window"><path d="M43 248 754 225 757 795 43 819Z"/></clipPath>
+  </defs>
+
+  <rect width="800" height="1000" fill="#f3eddf"/>
+  <rect width="800" height="1000" fill="url(#paper)" opacity=".34"/>
+
+  <g fill="#302b45">
+    <text x="58" y="61" font-family="monospace" font-size="17" letter-spacing="3">ERR404R / 10</text>
+    <path d="M58 84H742" stroke="#302b45" stroke-width="1"/>
+    <text x="53" y="159" font-family="Georgia, serif" font-size="78" font-weight="700" letter-spacing="-4">Rendez-vous</text>
+    <text x="51" y="228" font-family="Georgia, serif" font-size="76" font-style="italic" letter-spacing="-4">en ligne</text>
+  </g>
+
+  <g clip-path="url(#window)">
+    <path d="M43 248 754 225 757 795 43 819Z" fill="#d2e8ee"/>
+    <path d="M29 616Q249 581 402 659T792 640V837H29Z" fill="#9dc7dc"/>
+    <path d="M0 494Q129 465 228 500T447 560L494 836 0 847Z" fill="url(#dots)" opacity=".48"/>
+    <path d="M633 198Q673 389 810 418L825 192Z" fill="url(#dots)" opacity=".36"/>
+    <path d="M426 748q132 54 291-3" fill="none" stroke="#eaf7f4" stroke-width="3"/>
+
+    <!-- Un pingouin original, dessiné comme un autocollant découpé. -->
+    <g transform="rotate(-9 272 522)" stroke-linejoin="round" stroke-linecap="round">
+      <path d="M135 675Q111 595 143 533Q165 495 186 491Q178 459 182 416Q186 330 255 313Q337 287 375 358Q401 401 392 475Q436 481 458 519Q490 571 450 600Q429 610 410 585Q398 651 373 685Q410 704 405 729Q398 749 362 749L223 754Q190 754 187 732Q185 710 213 693Z" fill="#54798e" stroke="#54798e" stroke-width="25" opacity=".55" transform="translate(9 12)"/>
+      <path d="M135 675Q111 595 143 533Q165 495 186 491Q178 459 182 416Q186 330 255 313Q337 287 375 358Q401 401 392 475Q436 481 458 519Q490 571 450 600Q429 610 410 585Q398 651 373 685Q410 704 405 729Q398 749 362 749L223 754Q190 754 187 732Q185 710 213 693Z" fill="#fff7e6" stroke="#fff7e6" stroke-width="25"/>
+      <path d="M215 685Q174 711 192 737Q206 751 266 745L302 716Q349 746 383 743Q406 740 403 722Q401 705 368 685Z" fill="#d98955" stroke="#312b4b" stroke-width="7"/>
+      <path d="M184 493Q158 495 140 542Q114 597 136 660Q147 687 169 663L195 591Q200 653 216 681Q239 716 306 712Q376 711 402 622Q418 557 395 487Q401 419 375 359Q345 300 288 307Q205 309 186 392Q177 433 184 493Z" fill="#625884" stroke="#312b4b" stroke-width="7"/>
+      <path d="M276 472Q211 482 219 599Q227 683 298 685Q372 683 390 604Q407 522 370 485Q345 454 319 478Q300 466 276 472Z" fill="#f5ebd6" stroke="#312b4b" stroke-width="6"/>
+      <path d="M387 478Q436 481 459 522Q481 567 458 590Q442 606 426 584L399 547" fill="#625884" stroke="#312b4b" stroke-width="7"/>
+      <path d="M203 411Q219 364 254 386Q278 402 286 433Q291 397 320 384Q358 376 373 416Q383 453 352 466L237 478Q207 471 203 411Z" fill="#f5ebd6"/>
+      <ellipse cx="249" cy="429" rx="8" ry="15" fill="#312b4b"/>
+      <ellipse cx="333" cy="424" rx="8" ry="15" fill="#312b4b"/>
+      <path d="M271 450Q291 432 319 442Q340 446 337 459Q319 478 278 467Q263 462 271 450Z" fill="#d98955" stroke="#312b4b" stroke-width="4"/>
+      <path d="M200 472Q240 494 305 483Q349 478 386 458L397 489Q353 516 317 516L330 563 297 568 282 521Q233 520 199 504Z" fill="#c87987" stroke="#312b4b" stroke-width="6"/>
+      <path d="m306 541 16-3m-12 13 14-3" stroke="#f3c9c2" stroke-width="3"/>
+    </g>
+
+    <!-- Chambre fictive en pixels, en vignette légèrement inclinée. -->
+    <g transform="translate(386 410) rotate(8 155 150)">
+      <rect x="11" y="14" width="309" height="297" fill="#405e70" opacity=".38"/>
+      <rect width="309" height="297" fill="#f5eddc"/>
+      <rect x="15" y="15" width="279" height="246" fill="#37354e"/>
+      <g transform="translate(35 26) scale(5)" shape-rendering="crispEdges">
+        <path d="M24 0 48 10V33L24 45 0 33V10Z" fill="#1d233c"/>
+        <path d="M24 2 46 11 24 22 2 11Z" fill="#b9c9de"/>
+        <path d="M2 11 24 22V42L2 31Z" fill="#8099b7"/>
+        <path d="M24 22 46 11V31L24 42Z" fill="#a0afcc"/>
+        <path d="M24 23 43 32 24 41 5 32Z" fill="#ceb1af"/>
+        <path d="M7 32 10 31 25 39 22 40Zm7-4 3-1 16 8-3 2Zm8-4 3 1 15 7-3 1Z" fill="#e0c3b5"/>
+        <path d="M27 27V20L41 13V22L36 24V28L24 34V30Z" fill="#302944"/>
+        <path d="M29 21 39 16V21L29 26Z" fill="#bf879a"/>
+        <path d="M27 27 38 22 40 23 30 29Z" fill="#df9ca6"/>
+        <path d="M13 16 18 18V24L13 22Z" fill="#293451"/>
+        <path d="M14 17 17 19V22L14 21Z" fill="#eddb9c"/>
+        <path d="M12 23 18 26V29L12 26Z" fill="#55475d"/>
+        <path d="M9 29V25L11 24 14 26V31Z" fill="#426d62"/>
+        <path d="m10 30 4 2v3l-4-2Z" fill="#b47668"/>
+        <path d="M35 10 37 9 40 10 40 12 37 14 35 13Z" fill="#ece1a2"/>
+      </g>
+      <path d="M23 277H80m6 0h18" stroke="#302b45" stroke-width="2"/>
+    </g>
+  </g>
+  <path d="M43 248 754 225 757 795 43 819Z" fill="none" stroke="#302b45" stroke-width="2"/>
+
+  <g fill="#302b45">
+    <text x="58" y="900" font-family="monospace" font-size="30" font-weight="700" letter-spacing="1">CLUB PENGUIN / HABBO</text>
+    <path d="M58 924H742" stroke="#302b45" stroke-width="1"/>
+    <text x="58" y="953" font-family="monospace" font-size="15" letter-spacing="2">LES JEUX QUE LES FANS FONT REVIVRE</text>
+  </g>
+</svg>
