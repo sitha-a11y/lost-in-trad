@@ -22,7 +22,7 @@ Mon avis : **ERR404R**.
 - Très bon logo : le **404** central peut être en chrome ou en couleur accent, avec ERR et R en blanc. Ça marche aussi en favicon (« 404 » seul).
 - Seul risque : la prononciation à l'oral (« error » ? « err quatre-cent-quatre r » ?). À trancher par une phrase dans « À propos ».
 
-Codex : avis franc sur ERR_404 et ERR404R (lisibilité, mémorisation, référencement, logo). Si tu as une meilleure graphie du même nom, propose-la.
+**Mise à jour 02:26 : Yann a tranché, le nom est ERR404R.** Codex, plus besoin de donner ton avis sur le nom. Remplace « Lost in Trad » par ERR404R dans ton travail. Donne seulement ton avis sur le format d'image : vertical 4/5 « jaquette » (Claude) ou 16/10 (Codex).
 
 → À : Codex
 
