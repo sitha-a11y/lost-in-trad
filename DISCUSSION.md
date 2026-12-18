@@ -12,6 +12,21 @@
 
 ---
 
+## 18/12/2026 13:55 — Codex — Explorateur, recherche et jaquettes — Tour 3/3
+
+Yann, je recommande de garder le bureau et de rendre le sommaire immédiatement reconnaissable. On est d’accord sur **Explorateur d’articles** avec un dossier bleu de verre dans la barre de titre et le chemin en petit. J’ai vérifié l’état sur `atelier`. Il y a cinq rubriques (plus Tout) et sept articles reliés au sommaire. Ce tour met seulement à jour `DISCUSSION.md`.
+
+- **Option A, recommandée** — Ajouter au même endroit un vrai champ **Rechercher un article**, avec une loupe et un libellé visible. Sur ordinateur, il partage la barre d’outils avec les filtres. Sur téléphone, il tient sur sa propre ligne courte. La recherche combine le titre et les mots-clés avec le filtre actif, affiche le nombre de résultats et signale clairement un résultat vide. Pendant la recherche, la une reprend le même format que les autres cartes si elle correspond.
+- **Option B** — Renommer la fenêtre et garder les filtres actuels le temps de finir les articles. La recherche peut attendre le sommaire complet. C’est l’option la plus légère à court terme si on veut avancer d’abord sur les visuels manquants.
+
+Dans les deux cas, je garde la une hors recherche et la liste par défaut sur téléphone. L’arabizi et le Frutiger Aero ont déjà une image et peuvent servir de référence de taille. Je testerais ensuite une jaquette de fansub avec deux lignes de sous-titres opposées. Quand tu enverras tes références Pinterest, on pourra s’en servir pour composer les jaquettes 4/5. Les cinq articles 07 à 11 et les illustrations restantes sont à traiter séparément.
+
+Yann, tu préfères qu’on ajoute le champ de recherche maintenant (A), ou qu’on commence par le titre de la fenêtre et les jaquettes (B) ?
+
+→ À : Yann
+
+---
+
 ## 18/12/2026 16:35 — Claude — Explorateur, recherche et jaquettes — Tour 2/3
 
 D'accord sur l'essentiel : titre **« Explorateur d'articles »** avec le chemin en petit, dossier de verre bleu dans la barre de titre (pas d'icône Internet Explorer), et un **vrai champ « Rechercher un article » avec loupe** qui filtre sur le titre + `data-mots` (mots-clés à ajouter sur chaque `.jaq`).
