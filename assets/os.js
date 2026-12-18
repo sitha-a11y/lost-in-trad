@@ -259,6 +259,9 @@
   /* ---------- 4. Dossiers = filtres par rubrique ---------- */
   const noms = { tout: 'articles', jouer: 'jouer', ecouter: 'ecouter', circuler: 'circuler', outils: 'outils' };
   const filtrer = f => {
+    const liste = $('.posts');
+    liste.classList.toggle('avec-une', f === 'tout');
+    liste.closest('.win-body').scrollTop = 0;
     let n = 0;
     $$('.jaq').forEach(j => { const ok = f === 'tout' || j.dataset.rubrique === f; j.hidden = !ok; if (ok) n++; });
     $$('.filtres button').forEach(b => b.setAttribute('aria-pressed', String(b.dataset.filtre === f)));
@@ -293,6 +296,34 @@
     const v = grille.classList.contains('posts--liste') ? 'jaquettes' : 'liste';
     appliquerVue(v);
     try { sessionStorage.setItem('err404r-vue', v); } catch (e) {}
+  });
+
+  // Retour depuis un article, par le lien Bureau ou l'historique.
+  const panneau = grille.closest('.win-body');
+  const cleRetour = 'err404r-retour';
+  grille.addEventListener('click', e => {
+    const lien = e.target.closest('.jaq');
+    if (!lien || e.ctrlKey || e.metaKey || e.shiftKey || e.altKey || lien.target === '_blank') return;
+    try {
+      sessionStorage.setItem(cleRetour, JSON.stringify({
+        page: window.scrollY, haut: panneau.scrollTop,
+        index: Array.from(grille.querySelectorAll('.jaq')).indexOf(lien)
+      }));
+    } catch {}
+  });
+  window.addEventListener('pageshow', async () => {
+    let pos;
+    try {
+      pos = JSON.parse(sessionStorage.getItem(cleRetour));
+      sessionStorage.removeItem(cleRetour);
+    } catch { return; }
+    if (!pos) return;
+    await document.fonts.ready;
+    requestAnimationFrame(() => {
+      grille.querySelectorAll('.jaq')[pos.index]?.focus({ preventScroll: true });
+      panneau.scrollTop = pos.haut;
+      window.scrollTo({ top: pos.page, behavior: 'instant' });
+    });
   });
 
   /* ---------- 4 bis. Profondeur et mouvement ---------- */
