@@ -267,3 +267,7 @@ body.os { overflow: hidden; height: 100vh; background: #0a3d8f; }
 /* La bulle survolée passe devant les autres : une autre bulle qui dérive ne peut plus lui « voler » le survol */
 .bulle { z-index: 1; }
 .bulle:hover, .bulle:focus-visible { z-index: 3; }
+
+/* Motif « abstract tech » 2005 en transparence (rubans, carrés arrondis, trame) — dessiné en SVG, animé */
+.techno { position: fixed; inset: 0; width: 100%; height: 100%; object-fit: cover; z-index: 0; pointer-events: none; opacity: 0.5; }
+@media (max-width: 760px) { .techno { opacity: 0.4; } }
