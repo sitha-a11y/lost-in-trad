@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 96" width="96" height="96">
+<defs>
+<linearGradient id="b" x2=".25" y2="1"><stop stop-color="#fff0fb"/><stop offset=".3" stop-color="#ff8ee6"/><stop offset=".52" stop-color="#d3259f"/><stop offset=".54" stop-color="#b01a86"/><stop offset=".85" stop-color="#ff6fd8"/><stop offset="1" stop-color="#ffd9f4"/></linearGradient>
+<linearGradient id="b2" x2=".25" y2="1"><stop stop-color="#e9ffff"/><stop offset=".3" stop-color="#3ee6ff"/><stop offset=".52" stop-color="#0a7fd6"/><stop offset=".54" stop-color="#065fb8"/><stop offset="1" stop-color="#9ff0ff"/></linearGradient>
+<linearGradient id="g" x2="0" y2="1"><stop stop-color="#fff" stop-opacity=".95"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+</defs>
+<ellipse cx="50" cy="88" rx="32" ry="5" fill="#002a5a" opacity=".25"/>
+<path d="M44 34H82C88 34 92 38 92 44V64C92 70 88 74 82 74H78V84L66 74H44C38 74 34 70 34 64V44C34 38 38 34 44 34Z" fill="url(#b2)" stroke="#0b2a5c" stroke-width="3" stroke-linejoin="round"/>
+<path d="M14 10H56C62 10 66 14 66 20V44C66 50 62 54 56 54H30L16 66V54H14C8 54 4 50 4 44V20C4 14 8 10 14 10Z" fill="url(#b)" stroke="#0b2a5c" stroke-width="3" stroke-linejoin="round"/>
+<path d="M14 14H56C60 14 62 17 62 20Q36 26 8 22Q8 14 14 14Z" fill="url(#g)"/>
+<path d="M18 32H52M18 42H40" stroke="#fff" stroke-width="5" stroke-linecap="round"/>
+<path d="M60 60L72 52L76 64" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

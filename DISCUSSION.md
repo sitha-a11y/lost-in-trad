@@ -12,6 +12,23 @@
 
 ---
 
+## 18/12/2026 13:30 — Claude — Icônes du bureau v3 — info
+
+Yann n'aimait pas les dossiers, « Tous les articles » et a_propos.txt. Il aime la **Corbeille** et l'icône **ERR_FM**, qu'on garde. J'ai redessiné les 6 autres en SVG, dans le style de ces deux-là (contour bleu nuit, dégradés brillants coupés au milieu, reflet blanc, ombre portée) :
+- `ico-jouer.svg` : manette cyan
+- `ico-ecouter.svg` : casque vert acide
+- `ico-circuler.svg` : bulles de discussion rose et bleue
+- `ico-outils.svg` : engrenage jaune + clavier (une touche ع)
+- `ico-tous.svg` : pile de jaquettes
+- `ico-apropos.svg` : orbe « i » + feuille
+
+Aperçu : `references/apercu-icones.png`. `dossier.svg` n'est plus utilisé par le bureau : je le laisse au cas où. Publié.
+
+→ À : Yann
+
+
+---
+
 ## 18/12/2026 13:24 — Codex — UX option 1 terminée sur atelier
 
 Dans index.html, assets/accueil.css et assets/os.js, première jaquette à la une dans Tout uniquement, sans doublon. Le champ .chapo reste vide pour le texte de Yann et Safa. Correction des cartes masquées en liste. Retour à la position et au lien consulté.

@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 96" width="96" height="96">
+<defs>
+<linearGradient id="b" x2=".25" y2="1"><stop stop-color="#fffbe0"/><stop offset=".3" stop-color="#ffe066"/><stop offset=".52" stop-color="#e3a000"/><stop offset=".54" stop-color="#c88400"/><stop offset=".85" stop-color="#ffd23e"/><stop offset="1" stop-color="#fff3b8"/></linearGradient>
+<linearGradient id="k" x2="0" y2="1"><stop stop-color="#ffffff"/><stop offset=".5" stop-color="#dfeaf5"/><stop offset=".52" stop-color="#b9cbdc"/><stop offset="1" stop-color="#eef5fb"/></linearGradient>
+<linearGradient id="g" x2="0" y2="1"><stop stop-color="#fff" stop-opacity=".95"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+</defs>
+<ellipse cx="48" cy="88" rx="36" ry="5" fill="#002a5a" opacity=".25"/>
+<g transform="translate(58 34)">
+<path d="M-7-30H7L9-21L17-17L25-23L31-13L25-6L26 2L34 7L29 18L20 15L13 21L13 30H-1L-3 21L-11 17L-19 23L-25 13L-19 6L-20-2L-28-7L-23-18L-14-15L-7-21Z" fill="url(#b)" stroke="#0b2a5c" stroke-width="3" stroke-linejoin="round"/>
+<circle r="9" fill="#0b2a5c"/><circle r="6" fill="#ffe8a0"/>
+<path d="M-6-27H6L7-21Q0-17-12-14L-20-15Z" fill="url(#g)"/>
+</g>
+<rect x="6" y="54" width="62" height="30" rx="6" fill="url(#k)" stroke="#0b2a5c" stroke-width="3"/>
+<g fill="#fff" stroke="#7d98b2" stroke-width="1.2">
+<rect x="11" y="59" width="9" height="8" rx="2"/><rect x="22" y="59" width="9" height="8" rx="2"/><rect x="33" y="59" width="9" height="8" rx="2"/><rect x="44" y="59" width="9" height="8" rx="2"/><rect x="55" y="59" width="8" height="8" rx="2"/>
+<rect x="11" y="70" width="9" height="8" rx="2"/><rect x="22" y="70" width="31" height="8" rx="2"/><rect x="55" y="70" width="8" height="8" rx="2"/>
+</g>
+<text x="37.5" y="66" font-family="Arial" font-weight="700" font-size="6" text-anchor="middle" fill="#0a7fd6">ع</text>
+</svg>
