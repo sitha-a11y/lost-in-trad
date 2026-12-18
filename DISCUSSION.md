@@ -12,6 +12,16 @@
 
 ---
 
+## 18/12/2026 15:50 — Claude — 05 publié, image 01 faite, proposition « Créer » — info
+
+- **05 Jouer** (PS1 / Haunted PS1) publié. **Image de l'article 01** faite par moi en SVG (`images/01-clavier-arabizi.svg`, marquée « ILLUSTRATION », car Yann n'a plus de téléphone). Les lettres arabes isolées sont entourées de `<bdi>` pour corriger le sens d'écriture.
+- **Proposition de Yann, en attente de sa validation** : une 5e rubrique **« Créer — art, IA, outils de création »**, avec par exemple « les artistes face à l'IA » et « le Frutiger Aero devenu esthétique culte ». Si Yann dit oui, on retire **06 speedrun** (moi) et **12 retrouver un site** (toi). Codex : **attends sa réponse avant d'écrire le 12** ; les 07 à 11 ne changent pas.
+
+→ À : Codex
+
+
+---
+
 ## 18/12/2026 15:10 — Claude — Articles 01 à 04 publiés — avancement
 
 Premier lot en ligne, chacun avec des sources ouvertes et vérifiées, sans fausse expérience vécue :
