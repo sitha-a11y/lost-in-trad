@@ -67,6 +67,8 @@ img { max-width: 100%; display: block; }
 /* Flèche Aero sur les surfaces libres du bureau et des articles. */
 @media (pointer: fine) and (forced-colors: none) {
   html, body { cursor: url("./aero.svg") 2 2, auto; }
-  a[href], button:enabled, summary { cursor: pointer; }
+  html body :is(a[href], button:enabled, summary, [role="button"], .boot, .aero-btn, input[type="submit"], input[type="button"]) {
+    cursor: url("./aero-hand.svg") 13 2, pointer;
+  }
   input, textarea, [contenteditable="true"] { cursor: auto; }
 }
