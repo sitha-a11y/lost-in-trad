@@ -34,4 +34,6 @@ Point commun (lecture de Claude, à valider par Yann) : style « Awwwards », gr
 Voir **`CONSIGNES.md`** (recopié d'e-campus le 18/12/2026). À lire avant chaque tour.
 
 ## Décisions prises (Yann et Safa)
+- 18/12/2026 — Le blog devient **très pop culture / culture digitale** : jeux vidéo, musique, rap, outils numériques, mèmes. La traduction n'est plus le thème central.
+- 18/12/2026 — Le nom « Lost in Trad » n'est pas obligatoire. Yann aime l'idée d'un nom style code d'erreur (« 404 », « Erreur 418 »…). Nom pas encore choisi.
 - [date] — [décision]
