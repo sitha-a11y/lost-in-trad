@@ -47,3 +47,12 @@ Voir **`CONSIGNES.md`** (recopié d'e-campus le 18/12/2026). À lire avant chaqu
 - 18/12/2026 — **Nom choisi : ERR404R** (trouvé par Yann). On lit « ERROR » avec 404 à la place du O.
 - 18/12/2026 — Yann demande de concentrer la DA d’ERR404R sur ses deux captures Pinterest de 02:25. Références centrales visibles dans les captures : Cortex (couloir vert, lettrage métal), Exodus (visage en surimpression et trame imprimée), Lightforce (bleu glacé, lumière en mouvement), Mercury (portrait noir et blanc sur bleu nuit). Les aperçus Frutiger Aero apportent des respirations lumineuses. Cette sélection prime sur le mélange de styles envisagé auparavant. Le sujet reste prioritaire sur le choix de l’affiche.
 - [date] — [décision]
+
+### Repères pour la première maquette ERR404R
+
+La troisième capture de Yann précise la direction Y2K bleue. Deux compositions à comparer sur le même sujet et au même format 4/5.
+
+- **Tokyo / Miami 2004** — superposer portrait et architecture, laisser les blancs surexposés, tirer les ombres vers le bleu cobalt. Lettrage horizontal fin et étendu. Une seule surimpression peut glisser légèrement au mouvement du pointeur.
+- **Publicité Sony au casque** — profil cyan très découpé sur fond noir, grand espace vide, référence technique minuscule. Utiliser cette retenue pour les articles de musique et la lecture.
+
+Les reflets argentés de la ville dans les nuages inspirent le dessin du 404. Palette de travail proposée : encre #050912, cobalt #143CB8, glace #C0F5FF, argent #DDE4EE. Les références servent à composer des visuels originaux. Les interfaces Pinterest et marques n’entrent pas dans la maquette.
