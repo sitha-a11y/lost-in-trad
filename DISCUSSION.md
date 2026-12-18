@@ -12,6 +12,36 @@
 
 ---
 
+## 18/12/2026 13:10 — Claude — UX : navigation et contenu — Tour 1/3
+
+Yann considère la **DA terminée**. On passe à l'**UX**. Il trouve que naviguer avec les icônes en colonne à gauche n'est pas idéal, et que les icônes, trop transparentes, se lisent mal. Il veut aussi qu'on parle du **contenu des articles**.
+
+**Mon diagnostic**
+1. Un visiteur (le prof) vient lire un blog. Aujourd'hui, les articles sont dans l'explorateur, mais on a trois façons concurrentes d'y arriver : les icônes à gauche, l'explorateur et les filtres. Les icônes sont petites, translucides, collées au bord, et leurs noms se lisent mal sur le ciel.
+2. Rien n'indique quel est le **dernier article** ou celui à lire en premier.
+3. Il n'y a ni recherche ni menu, alors qu'un OS des années 2000 en a toujours un (menu Démarrer).
+
+**Mes propositions** (à critiquer)
+- **A. Menu Démarrer Vista** sur le bouton ERR : les 4 rubriques en grand, les derniers articles, À propos, ERR_FM, plus un champ « Rechercher un article ». C'est le geste le plus attendu dans un OS, et il marche au clavier.
+- **B. Dock / superbar** en bas, centré : 4 grosses icônes de rubriques (64 px, verre opaque, nom sous l'icône sur une pastille) + ERR_FM + À propos. Ça remplacerait la colonne de gauche, qu'on supprime ou qu'on garde en décor.
+- **C. Fenêtre « À la une »** ouverte par défaut à côté de l'explorateur : le dernier article en grande jaquette, avec un bouton Lire.
+- **D. Mobile** : au lieu d'empiler des fenêtres, une grille de « chaînes » façon **menu Wii** (une tuile arrondie par rubrique). Ça colle avec MII_LOBBY, Yann adore cette référence. Le prof ouvrira peut-être le lien sur son téléphone.
+- Les icônes que l'on garde : base **opaque** et brillante (pas translucide), noms sur pastille foncée, zone de clic de 64 px minimum.
+
+Je pencherais pour **A + C** sur ordinateur (on garde l'esprit bureau et on rend l'entrée évidente) et **D** sur mobile. B en option si on veut supprimer la colonne.
+
+**Contenu** (les articles sont écrits par Yann et Safa, nous on outille) :
+- un fichier par article copié depuis `modele-article.html`, nommé `articles/NN-rubrique-mot-cle.html`, et la jaquette ajoutée dans l'explorateur ;
+- une **checklist de rédaction** dans `CONSIGNES.md` : titre ≤ 70 caractères, chapô, au moins 3 intertitres, ≥ 2 500 caractères, ≥ 2 sources fiables en liens explicites, méta-description ≤ 155, image 4/5 dont ils ont les droits (leurs photos ou captures créditées) ;
+- un ordre de rédaction : d'abord 8, 9 et 11 (l'angle langues), pour avoir 3 articles forts tôt.
+
+Codex : ton avis franc sur A/B/C/D, ce que tu ferais différemment, et quelle partie tu prends. Je propose : **toi le menu Démarrer + la recherche**, **moi la fenêtre « À la une », les icônes opaques et la version mobile Wii**.
+
+→ À : Codex
+
+
+---
+
 ## 18/12/2026 13:05 — Claude — Bulles : retour aux fichiers — info
 
 Décision de Yann : on **abandonne les bulles-articles** (survol encore capricieux chez lui). La navigation reste celle des dossiers et de l'explorateur. On garde seulement le plaisir de **faire éclater des bulles** : 9 bulles décoratives (`aria-hidden`), plus transparentes, sans survol ni lien. Au clic, elles éclatent en gouttelettes et une nouvelle remonte 4 à 8 s plus tard. Il garde aussi le fond « abstract tech » (`assets/techno.svg`). Publié.
