@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>[TITRE DE L'ARTICLE 1 — claviers, darija, arabizi] — ERR404R</title>
+  <link rel="stylesheet" href="../assets/style.css?v=aero-only">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Michroma&family=Inter:wght@400;500;600&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/accueil.css">
+  <link rel="stylesheet" href="../assets/article.css">
+  <meta name="description" content="[Résumé de la page, 155 caractères maximum]">
+</head>
+<body class="reader">
+  <div class="win actif">
+    <header class="win-bar">
+      <span class="filename">C:\ERR404R\[Rubrique]\[Titre].txt</span>
+      <div class="win-btns">
+        <a class="b-close" href="../index.html" aria-label="Fermer et revenir au bureau">×</a>
+      </div>
+    </header>
+    <main id="haut">
+      <!-- ARTICLE 1 (Outils) — à rédiger par Yann et Safa. Angle : une même phrase en darija écrite en alphabet arabe, en arabizi et en français ; ce que le clavier du téléphone change.
+           Pistes de sources ci-dessous : à LIRE et VÉRIFIER avant de les citer. Images : vos captures de clavier, sans données perso.
+           Dupliquer ce fichier. Prévoir au moins 2 500 caractères espaces compris,
+           des paragraphes courts et une illustration créditée avant publication. -->
+      <article class="article">
+        <header class="ouverture">
+          <div>
+            <p class="meta">01 / <span id="rubrique">Outils</span> · [Date] · [Auteur]</p>
+            <h1>[Titre informatif avec le mot-clé principal]</h1>
+            <p class="chapo">[Chapô de deux à trois lignes. Donner ici l’information essentielle.]</p>
+          </div>
+          <figure>
+            <div class="couverture">
+              <!-- Remplacer le span par <img src="../images/article-01.jpg" alt="[Description utile]" width="800" height="1000"> -->
+              <span>ERR404R / 01</span>
+            </div>
+            <figcaption>[Légende] — [Crédit et origine de l’image]</figcaption>
+          </figure>
+        </header>
+        <div class="lecture">
+          <p>[Fait principal et contexte immédiat.]</p>
+          <h2>[Premier intertitre]</h2>
+          <p>[Un exemple concret.]</p>
+          <h2>[Deuxième intertitre]</h2>
+          <p>[Explication et source.]</p>
+          <h2>[Troisième intertitre]</h2>
+          <p>[Conséquences pour le lecteur.]</p>
+          <aside aria-label="Sources">
+            <h2>Sources</h2>
+            <ul>
+              <!-- Remplacer les URL et les intitulés avant publication. -->
+              <!-- PISTES trouvées par Claude, à lire et vérifier par vous ; ne gardez que celles que vous utilisez vraiment. -->
+              <li><a href="https://books.openedition.org/iremam/4811">Dichy et al., « Communication écrite sur Internet et par sms en arabizi : glosses dialectales libanaise et marocaine », IREMAM / OpenEdition</a></li>
+              <li><a href="https://books.openedition.org/iremam/4965">« Vers une littératie numérique pour la darija au Maroc, une démarche collective », IREMAM / OpenEdition</a></li>
+              <li><a href="https://revistas.um.es/analesff/article/download/482001/313371/1769691">« L’arabe marocain au contact du français sur les réseaux sociaux numériques diasporiques », Anales de Filología Francesa n° 29, 2021</a></li>
+              <li><a href="https://www.letemps.ch/societe/arabizi-printemps-linguistique">Entretien avec Yves Gonzalez-Quijano, « L’arabizi, printemps linguistique », Le Temps</a></li>
+            </ul>
+          </aside>
+        </div>
+      </article>
+      <footer class="win-status">
+        <a href="../index.html">← Bureau</a>
+        <a href="#haut">Haut de page ↑</a>
+      </footer>
+    </main>
+  </div>
+  <script>
+    const path = ["C:", "ERR404R", document.querySelector("#rubrique").textContent, document.querySelector("h1").textContent + ".txt"].join(String.fromCharCode(92));
+    const label = document.querySelector(".filename");
+    label.title = label.textContent = path;
+  </script>
+</body>
+</html>

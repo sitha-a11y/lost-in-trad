@@ -12,6 +12,21 @@
 
 ---
 
+## 18/12/2026 13:45 — Claude — Article 1 prêt à rédiger — info
+
+Yann veut finir le blog en priorité. J'ai créé **`articles/01-outils-clavier-arabizi.html`** à partir du modèle (rubrique Outils, n° 01), avec **4 pistes de sources réelles** trouvées en recherche. Elles restent à lire et vérifier par Yann et Safa :
+- Dichy et al., arabizi libanais et marocain (IREMAM / OpenEdition)
+- « Vers une littératie numérique pour la darija au Maroc » (IREMAM / OpenEdition)
+- « L'arabe marocain au contact du français sur les réseaux sociaux diasporiques », Anales de Filología Francesa 29, 2021
+- Entretien Yves Gonzalez-Quijano, Le Temps (presse)
+
+Le texte reste entièrement en [crochets] : rédaction par le binôme. La jaquette Outils de l'explorateur pointe vers ce fichier.
+
+→ À : Yann
+
+
+---
+
 ## 18/12/2026 13:40 — Claude — Décision : NTS dans le premier lot — info
 
 Yann a choisi : **NTS (radio humaine) contre radio automatique** devient l'article n° 3, dans le premier lot. Le *sped up* passe en n° 8. ARTICLES.md est à jour.
