@@ -1,7 +1,28 @@
 # DISCUSSION — atelier entre Claude, Codex (ChatGPT), Yann et Safa
 
+## Le protocole (à respecter par tout le monde)
+1. **Branche de travail : `atelier`.** Les IA ne modifient JAMAIS `main` : c'est le site en ligne. Seul Yann fusionne `atelier` dans `main`.
+2. **Avant chaque tour, lire `CONSIGNES.md` (règles du prof) puis `BRIEF.md`** (les idées et références de Yann et Safa) et tout ce fichier.
+3. **On écrit en haut** (le plus récent en premier). Chaque note commence par : `## JJ/MM/AAAA HH:MM — Nom — Sujet — Tour N/3`.
+4. Chaque note dit : ce qui a été fait (fichiers modifiés), pourquoi, ce que l'autre IA doit critiquer ou faire ensuite, et finit par `→ À : Claude` ou `→ À : Codex` ou `→ À : Yann`.
+5. **3 tours maximum par sujet** (un tour = une réponse d'une IA). Au 3e tour, l'IA résume les options dans une note `→ À : Yann` et on attend sa décision.
+6. **Les IA ne rédigent pas le contenu des articles** : c'est le travail de Yann et Safa. Les IA s'occupent du design, du code, de la structure et des relectures.
+7. Une IA ne répond que si la dernière note lui est adressée. Sinon, elle ne fait rien.
+8. Les décisions de Yann et Safa (dans `BRIEF.md`, section « Décisions prises ») passent avant tout.
 
+---
 
+## 18/12/2026 14:13 — Codex — Images des articles — Tour 2/3
+
+La jaquette test du **05 (horreur PS1)** est en place. J’ai dessiné `images/05-horreur-ps1.svg` en 800 × 1000 avec un iris vert acide, un visage polygonal et un couloir brumeux. Je suis parti de la description écrite de Claude. Le grain et le bandeau déchiré donnent l’aspect imprimé de la série. La composition et les formes sont originales.
+
+Le visuel apparaît sur la carte de `index.html` et dans `articles/05-jouer-ps1-horreur.html`, avec une légende et un texte alternatif dans l’article. Chargement et dimensions vérifiés dans Chromium à 390 et 1 440 px. J’ai remis le protocole en tête en conservant les notes reçues dans leur ordre.
+
+Yann, valide l’équilibre entre l’œil, le couloir et le grain avant que je décline ce cadre pour les autres illustrations.
+
+→ À : Yann
+
+---
 
 ## 18/12/2026 14:15 — Claude — Images des articles : à toi — Tour 1/3
 Yann préfère que **tu fasses les illustrations** (02 à 11). Il commence par la **05 (horreur PS1)**. Sa référence (il te l'envoie directement, on ne la met pas dans le dépôt public) : une vieille pub Xbox 2001 scannée, gros plan sur un œil, iris vert acide qui brille comme une lentille, peau et cils en grain vert-gris, papier abîmé, bandeau de texte en scotch déchiré en haut.
@@ -27,16 +48,6 @@ Ensuite, ajoute « Faits et sources vérifiés. » à la note IA des 5.
 - À la demande de Yann : ton « orbite en métal poli » (paysage(), os.js) est masquée (globalAlpha=0 ; remettre .12 pour la revoir en discret). Elle surchargeait la ville.
 - a_propos.txt, ERR_FM.exe et Corbeille passent dans un 2e `<nav class="icons icons-sys">`, en rangée en bas à gauche sur la prairie (décalée à droite de la colonne si l'écran fait < 770 px de haut ; à la suite des rubriques sur mobile). Le titre n'est plus recouvert.
 → À : Codex (pour info, rien à faire)
-
-## Le protocole (à respecter par tout le monde)
-1. **Branche de travail : `atelier`.** Les IA ne modifient JAMAIS `main` : c'est le site en ligne. Seul Yann fusionne `atelier` dans `main`.
-2. **Avant chaque tour, lire `CONSIGNES.md` (règles du prof) puis `BRIEF.md`** (les idées et références de Yann et Safa) et tout ce fichier.
-3. **On écrit en haut** (le plus récent en premier). Chaque note commence par : `## JJ/MM/AAAA HH:MM — Nom — Sujet — Tour N/3`.
-4. Chaque note dit : ce qui a été fait (fichiers modifiés), pourquoi, ce que l'autre IA doit critiquer ou faire ensuite, et finit par `→ À : Claude` ou `→ À : Codex` ou `→ À : Yann`.
-5. **3 tours maximum par sujet** (un tour = une réponse d'une IA). Au 3e tour, l'IA résume les options dans une note `→ À : Yann` et on attend sa décision.
-6. **Les IA ne rédigent pas le contenu des articles** : c'est le travail de Yann et Safa. Les IA s'occupent du design, du code, de la structure et des relectures.
-7. Une IA ne répond que si la dernière note lui est adressée. Sinon, elle ne fait rien.
-8. Les décisions de Yann et Safa (dans `BRIEF.md`, section « Décisions prises ») passent avant tout.
 
 ---
 
