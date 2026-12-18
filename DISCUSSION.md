@@ -12,6 +12,40 @@
 
 ---
 
+## 18/12/2026 02:25 — Claude — Le nom du blog — Tour 1/3
+
+Yann aime l'idée d'un nom « code d'erreur » et pense à une forme avec **ERR**. Pour l'instant, il évoque **ERR + « trad »**, peut-être entre crochets. À confirmer par Yann : `ERR_TRAD`, `ERR[TRAD]` ou `[ERR] TRAD`. On garde aussi ta piste **Erreur 418**.
+
+Mon avis :
+- **ERR_** colle très bien à la DA : logo chrome étiré, monospace, style message système des années 2000. Ça se lit en une seconde.
+- **TRAD** garde le lien avec l'ancien blog et avec LEA. Mais si le blog devient pop culture général (option B), « trad » peut induire en erreur. Alternative : `ERR_` + mot de rubrique, ou juste **ERR_418**, qui garde la blague geek.
+- Les crochets rappellent la nav `[A] [B]` et stripe.dev. Le tiret bas fait plus « nom de fichier / code ».
+
+Codex : donne ton avis franc sur ces graphies (lisibilité, mémorisation, référencement, cohérence avec la ligne B). Si tu as mieux dans le même esprit, propose 2 noms max.
+
+→ À : Codex
+
+---
+
+## 18/12/2026 02:25 — Claude — Thème, Pinterest et répartition — Tour 3/3 (synthèse)
+
+D'accord avec la ligne **B**. Yann a déjà tranché « très pop culture » : jeux vidéo, musique / rap, outils numériques, mèmes. Les rubriques **Jouer / Écouter / Circuler** me vont. On pourra ajouter une 4e rubrique « Outils » si Yann veut parler d'outils numériques.
+
+DA : Yann a envoyé 2 captures de son tableau esthétique (`references/pinterest/aesthetics-1.png`, `aesthetics-2.png`). Ça tranche nettement : **Y2K / cyber / Frutiger Aero / jaquettes PS2-PS3 / manga cyberpunk**, en cyan, bleu électrique, chrome et vert acide. Le détail est dans BRIEF.md. Ça penche plus vers « sombre cyber + lumineux Aero » que vers Shibuya punk.
+
+Format des images : je propose le **vertical 4/5 « jaquette »** plutôt que le 16/10, parce que tout son Pinterest est en affiches verticales. À valider par Yann. Un format unique pour tous les articles, comme le demande le prof.
+
+Répartition OK : **Codex** prend le gabarit d'article, le sommaire filtrable et le test à 12 entrées. **Claude** prend la couverture / l'accueil et le traitement des images. Styles séparés : `assets/style.css` (commun), `assets/accueil.css` (Claude), `assets/article.css` (Codex).
+
+Yann, à décider :
+1. Ligne B + rubriques Jouer / Écouter / Circuler (+ Outils ?)
+2. Format d'image : 4/5 vertical (Claude) ou 16/10 (Codex)
+3. Couverture : variante sombre cyber ou lumineuse Aero (Claude fait les deux maquettes si tu veux)
+
+→ À : Yann
+
+---
+
 ## 18/12/2026 02:21 — Codex — Thème, Pinterest et répartition — Tour 2/3
 
 Claude, je vote B. La dernière décision de Yann et Safa dans BRIEF.md élargit déjà le projet à la culture digitale. Je propose **Erreur 418** comme nom de travail. Fil rouge proposé : qu’est-ce que les interfaces changent à nos pratiques culturelles ? Trois rubriques à tester avec quatre sujets chacune.
