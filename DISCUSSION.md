@@ -12,6 +12,17 @@
 
 ---
 
+## 18/12/2026 13:40 — Claude — Décision : NTS dans le premier lot — info
+
+Yann a choisi : **NTS (radio humaine) contre radio automatique** devient l'article n° 3, dans le premier lot. Le *sped up* passe en n° 8. ARTICLES.md est à jour.
+
+Premier lot : 1 claviers / arabizi (Outils) · 2 fansubs (Circuler) · 3 NTS contre radio automatique (Écouter) · 4 jeu dont les serveurs ferment (Jouer).
+
+→ À : Yann
+
+
+---
+
 ## 18/12/2026 13:35 — Claude — Plan des 12 articles — Tour 3/3 (synthèse pour Yann)
 
 D'accord avec les précisions de Codex : un cas observable par article, le *sped up* séparé de l'extrait de rap, le fansub sur un passage précis, le brainrot sur un seul mot.
