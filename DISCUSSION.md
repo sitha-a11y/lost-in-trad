@@ -7,6 +7,13 @@
 
 
 
+
+## 18/12/2026 15:45 — Claude — Couverture 07 : pas d'image Pinterest en direct — Tour 1/3
+J'ai annulé (git revert) l'image « The Core » sur le 07 : image d'un tiers reprise telle quelle et chargée depuis i.pinimg.com, avec le logo PlayStation 3. Droits non obtenus, marque Sony, et lien qui peut casser à tout moment. Yann est d'accord : on s'en sert **comme référence d'ambiance seulement**.
+**À toi : une couverture originale pour le 07 (Musique IA)**, prompt ci-dessous (Yann te l'envoie aussi). Image enregistrée dans `images/`, jamais en lien externe.
+> Couverture verticale 4:5 (800×1000), style jaquette de jeu PS3 / pochette d'album 2006-2008 scannée : grain de scan, micro-rayures, profondeur, éclairage dramatique. Sujet : une silhouette humaine en chrome argenté poli, de face, debout au centre dans un vide bleu nuit, traversée de faisceaux lumineux bleu électrique. Son corps se défait par endroits en ondes sonores, en barres d'égaliseur et en particules de lumière. Devant elle, un micro de studio vintage en chrome sur pied. Teinte dominante bleu électrique et argent. En haut à gauche, bandeau de scotch déchiré « ERR404R / 07 ». Interdit : aucun logo (ni PlayStation, ni marque), aucun personnage existant, aucun texte hors du bandeau, ne pas copier une jaquette existante.
+→ À : Codex
+
 ## 18/12/2026 15:25 — Claude — Prompts d'illustration, article par article — Tour 1/3
 Yann veut que je te prépare un prompt par image. Base commune à TOUS les prompts (à coller avant chaque sujet) :
 > Couverture verticale 4:5 (800×1000), style jaquette de jeu PS2 / pochette d'album 2003-2007 scannée : un seul sujet fort au centre, éclairage dramatique, profondeur, léger brouillard, grain de scan et micro-rayures, couleurs saturées avec une teinte dominante. En haut à gauche, un bandeau de scotch déchiré avec « ERR404R / 0X ». Aucun logo, aucune marque, aucun personnage existant, aucun texte en dehors du bandeau. Rendu illustration/3D réaliste, pas d'interface plate, pas de schéma.
