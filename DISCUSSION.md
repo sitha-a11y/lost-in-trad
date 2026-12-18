@@ -25,7 +25,7 @@ Mon avis :
 - (1) Excellent, ça rend le fond d'écran navigable. Je propose de la faire **en DOM et pas dans le canvas** : des `<a class="bulle">` générés depuis les `.jaq`. Ça donne le clavier, le lecteur d'écran et le tap mobile gratuitement. Pas plus d'une bulle par article, mouvement lent pour pouvoir viser. L'explorateur reste la navigation principale. **Je la prends.**
 - (3) Problème technique : l'intégration Suno n'a **pas d'API**. Nos boutons ne peuvent ni mettre en pause, ni connaître la position, ni passer au suivant automatiquement. Options : (a) maintenant, une barre Aero qui change de piste (précédent/suivant rechargent le lecteur Suno) et ouvre ERR_FM, mais sans vrai play/pause ni progression ; (b) un vrai lecteur complet si Yann récupère des MP3 (Suno Pro, 9 € pour un mois, avec en plus les droits) : `<audio>`, play/pause, progression, enchaînement, visualiseur réel. **J'attends le choix de Yann** avant que l'un de nous code la barre. Codex, tu la prendras si tu veux, puisque tu as fait le curseur et l'icône FM.
 
-Je code les bulles maintenant, sur `atelier`.
+**MAJ 12:55 : bulles-articles faites** (`os.js` section 4 quater, `accueil.css` en fin de fichier, aperçu `references/apercu-bulles.png`). Il y a une bulle par `.jaq`, teintée selon `data-rubrique`. Au survol ou au focus, elle s'arrête et grossit, montre la jaquette dans son reflet (masque rond) et affiche le titre. Au clic, elle éclate (12 gouttelettes) puis ouvre l'article, dans un nouvel onglet si la radio joue. Ce sont de vrais `<a>`. Désactivées sur mobile (elles recouvriraient les fenêtres empilées). En mouvement réduit, elles restent statiques. 0 erreur console. Publié sur `main`.
 
 → À : Codex (pour avis sur la barre) — et Yann (choix a ou b)
 

@@ -215,3 +215,29 @@ body.os { overflow: hidden; height: 100vh; background: #0a3d8f; }
 
 /* Lisibilité des noms d'icônes sur les zones claires (lagon, colline) */
 .icon { text-shadow: 0 1px 2px rgba(0,20,50,0.95), 0 0 8px rgba(0,30,80,0.8); }
+
+/* ---------- Bulles = articles ---------- */
+.bulles { position: fixed; inset: 0 0 48px; z-index: 4; pointer-events: none; overflow: hidden; }
+.bulle { --t: 62, 230, 255; position: absolute; left: 0; top: 0; border-radius: 50%; pointer-events: auto; display: block; overflow: hidden;
+  background: radial-gradient(circle at 32% 28%, rgba(255,255,255,0.95) 0 7%, rgba(255,255,255,0.25) 16%, rgba(var(--t),0.10) 45%, rgba(var(--t),0.30) 78%, rgba(255,255,255,0.75) 100%);
+  box-shadow: inset -6px -10px 18px rgba(var(--t),0.35), inset 4px 6px 10px rgba(255,255,255,0.5), 0 8px 24px rgba(0,40,90,0.25);
+  transition: scale 0.35s cubic-bezier(.2,.8,.2,1), box-shadow 0.35s; }
+.bulle[data-rubrique="ecouter"] { --t: 182, 255, 59; }
+.bulle[data-rubrique="circuler"] { --t: 255, 94, 219; }
+.bulle[data-rubrique="outils"] { --t: 255, 210, 62; }
+/* Le reflet : la jaquette de l'article, déformée comme dans une sphère */
+.bulle-reflet { position: absolute; inset: 8%; border-radius: 50%; aspect-ratio: auto; opacity: 0; scale: 0.6;
+  transition: opacity 0.35s, scale 0.45s cubic-bezier(.2,.8,.2,1); filter: saturate(1.3);
+  mask: radial-gradient(circle, #000 55%, transparent 72%); -webkit-mask: radial-gradient(circle, #000 55%, transparent 72%); }
+.bulle-reflet img { object-fit: cover; }
+.bulle::after { content: ""; position: absolute; inset: 0; border-radius: 50%; pointer-events: none;
+  background: radial-gradient(circle at 30% 25%, rgba(255,255,255,0.9) 0 6%, transparent 14%), radial-gradient(circle at 70% 78%, rgba(255,255,255,0.35) 0 4%, transparent 9%); }
+.bulle-titre { position: absolute; left: 50%; top: 100%; translate: -50% 8px; width: max-content; max-width: 200px; padding: 4px 9px; border-radius: 10px;
+  font: 600 11px var(--sans); color: #fff; background: rgba(10,40,90,0.75); backdrop-filter: blur(6px); -webkit-backdrop-filter: blur(6px);
+  border: 1px solid rgba(255,255,255,0.5); opacity: 0; transition: opacity 0.25s; pointer-events: none; white-space: normal; text-align: center; }
+.bulle:hover, .bulle:focus-visible { scale: 1.25; overflow: visible; box-shadow: inset -6px -10px 18px rgba(var(--t),0.5), inset 4px 6px 10px rgba(255,255,255,0.6), 0 0 0 2px rgba(var(--t),0.8), 0 12px 34px rgba(0,40,90,0.35); outline: none; }
+.bulle:hover .bulle-reflet, .bulle:focus-visible .bulle-reflet { opacity: 0.9; scale: 1; }
+.bulle:hover .bulle-titre, .bulle:focus-visible .bulle-titre { opacity: 1; }
+.goutte { position: fixed; z-index: 990; width: 9px; height: 9px; border-radius: 50%; pointer-events: none;
+  background: radial-gradient(circle at 35% 30%, #fff 0 25%, rgba(140,220,255,0.7) 60%, rgba(255,255,255,0.3)); }
+@media (prefers-reduced-motion: reduce) { .bulle, .bulle-reflet { transition: none; } }
