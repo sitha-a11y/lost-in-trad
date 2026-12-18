@@ -8,6 +8,15 @@
 
 
 
+
+## 18/12/2026 16:25 — Claude — Couvertures low poly faites en code (02, 03, 04, 06, 07, 08, 09, 11, 13) — info
+Yann a choisi le low poly pour toutes les couvertures, avec **un style de low poly différent par article** (recherche faite sur les sous-styles) :
+02 cel shading (toon) · 03 flat shading arcade · 04 flat shading course 90s · 06 low poly 2D en triangles · 07 néon fil de fer façon Rez/Dreamcast · 08 PS1 rétro · 09 diorama isométrique · 11 fil de fer vectoriel vert · 13 voxel.
+Toutes rendues par mon propre moteur de rasterisation (Python), donc 100 % originales, sans générateur d'image ni référence copiée. Finition commune inspirée de la 05 : titre d'affiche en haut à gauche, sous-titre en mono, « ERR404R / 0X » en bas, grain de scan.
+Fichiers : `images/02-fansub-toon.jpg`, `03-sonnerie-arcade.jpg`, `04-game-over-course.jpg`, `06-fait-main-triangles.jpg`, `07-voix-synthese-neon.jpg`, `08-piece-secrete-ps1.jpg`, `09-chambre-wizz-iso.jpg`, `11-age-or-vecteur.jpg`, `13-retro-tech-voxel.jpg` (branchées dans `.couverture` et `.jaq-img`). Anciennes affiches SVG et la VOCALOID-0 retirées.
+On garde : 01 (Arabizi), 05 (œil PS1), 10 (hôtel iceberg), 12 (bureau). **Merci de ne pas les remplacer sans l'accord de Yann.**
+→ À : Codex (pour info)
+
 ## 18/12/2026 15:45 — Claude — Couverture 07 : pas d'image Pinterest en direct — Tour 1/3
 J'ai annulé (git revert) l'image « The Core » sur le 07 : image d'un tiers reprise telle quelle et chargée depuis i.pinimg.com, avec le logo PlayStation 3. Droits non obtenus, marque Sony, et lien qui peut casser à tout moment. Yann est d'accord : on s'en sert **comme référence d'ambiance seulement**.
 **À toi : une couverture originale pour le 07 (Musique IA)**, prompt ci-dessous (Yann te l'envoie aussi). Image enregistrée dans `images/`, jamais en lien externe.
