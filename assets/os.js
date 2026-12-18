@@ -59,21 +59,90 @@
   /* ---------- 2. Fond d'écran : ciel Aero + bulles qui suivent la souris ---------- */
   const cv = $('#wallpaper'), cx = cv.getContext('2d');
   let W, H, dpr, souris = { x: 0.7, y: 0.3 }, cible = { x: 0.7, y: 0.3 };
-  const bulles = Array.from({ length: 26 }, () => ({
+  const bulles = Array.from({ length: 17 }, () => ({
     x: Math.random(), y: Math.random(), r: 8 + Math.random() * 46, v: 0.0003 + Math.random() * 0.0009, p: Math.random() * 6.28, z: 0.3 + Math.random()
   }));
+  // Paysage fixe calculé une seule fois par taille d'écran.
+  const scene = document.createElement('canvas');
+  function paysage() {
+    scene.width = W; scene.height = H;
+    const c = scene.getContext('2d');
+    let seed=404;
+    const rnd=()=> (seed=seed*16807%2147483647)/2147483647;
+    const grad=(x,y,X,Y,...colors)=>{
+      const g=c.createLinearGradient(x,y,X,Y);
+      colors.forEach((v,i)=>g.addColorStop(i/(colors.length-1),v));
+      return g;
+    };
+    const horizon=Math.floor(H*.726);
+    c.fillStyle=grad(0,0,0,horizon,'#072c89','#0761ce','#12a9f6','#8feaff','#f1ffff');
+    c.fillRect(0,0,W,H);
+    // Nuages en plusieurs plans.
+    for(let i=0;i<34;i++){
+      const x=rnd()*W,y=(.37+rnd()*.32)*H;
+      for(let j=0;j<20;j++){
+        const a=x+(rnd()-.5)*W*.21,b=y+rnd()*.055*H,r=H*(.008+rnd()*.049);
+        const fog=c.createRadialGradient(a,b,0,a,b,r);
+        fog.addColorStop(0,'#ffffff60');fog.addColorStop(.7,'#ffffff28');fog.addColorStop(1,'#ffffff00');
+        c.fillStyle=fog;c.fillRect(a-r,b-r,2*r,2*r);
+      }
+    }
+    // Tours vitrées, baies verticales et aiguilles.
+    for(let layer=0;layer<2;layer++){
+      c.globalAlpha=layer?.83:.36;
+      for(let x=0;x<W;){
+        const w=(6+rnd()*28)*dpr,h=(.018+rnd()**2*(.04+.23*Math.exp(-(((x/W-.87)*9)**2))))*H*(layer?1:.7);
+        const y=horizon-h;
+        c.fillStyle=grad(x,0,x+w,0,'#f9ffff','#78d8fe','#1666ab','#caffff','#4aa9d7');
+        c.fillRect(x,y,w,h);
+        if(h>H*.1)c.fillRect(x+w*.56,y-h*.28,dpr,h*.28);
+        c.fillStyle='#edffff99';
+        for(let v=y;v<horizon;v+=5*dpr)c.fillRect(x,v,w,dpr*.8);
+        x+=w+rnd()*7*dpr;
+      }
+    }
+    c.globalAlpha=1;
+    // Reflet fragmenté dans le lagon.
+    c.fillStyle=grad(0,horizon,0,H,'#55e5fc','#058ec7','#073080');
+    c.fillRect(0,horizon,W,H-horizon);
+    c.globalAlpha=.42;
+    for(let y=horizon;y<H;y+=2){
+      const offset=(rnd()-.5)*(y-horizon)*.22;
+      c.drawImage(scene,0,horizon-2-(y-horizon)*.9,W,2,offset,y,W,2);
+    }
+    c.globalAlpha=1;
+    for(let i=0;i<1400;i++){
+      c.fillStyle=rnd()>.5?'#ffffff66':'#0066aa33';
+      c.fillRect(rnd()*W,horizon+rnd()*(H-horizon),rnd()*36*dpr,dpr*.8);
+    }
+    // Prairies courbes.
+    for(const k of [0,1]){
+      c.beginPath();c.moveTo(0,H);c.lineTo(0,H*(.76+k*.08));
+      c.bezierCurveTo(W*.24,H*(.59+k*.09),W*.53,H*(1.07+k*.08),W,H*(.83+k*.12));
+      c.lineTo(W,H);c.closePath();
+      c.fillStyle=grad(0,H*(.71+k*.08),-W*.04,H,'#e7ff83','#8ddd15','#29b340','#046746');
+      c.fill();c.strokeStyle='#edffc4';c.lineWidth=dpr;c.stroke();
+    }
+    // Orbite en métal poli, reflets décalés.
+    c.save();c.translate(W*.81,H*.50);c.rotate(-.53);
+    const r=Math.min(W*.48,H*.72);
+    for(const [dy,width] of [[0,.026],[.042,.006],[-.045,.002]]){
+      c.beginPath();c.ellipse(0,dy*r,r,r*.21,0,0,Math.PI*2);
+      c.lineWidth=r*width;
+      c.strokeStyle=grad(-r,0,r,0,'#ffffff00','#9cefff55','#fff','#5c8cd0','#d3ffff','#ffffff90','#fff','#5688c5','#fdfaff','#a3eaff');
+      c.stroke();
+    }
+    c.restore();
+  }
   const taille = () => {
     dpr = Math.min(devicePixelRatio || 1, 1.5);
     W = cv.width = innerWidth * dpr; H = cv.height = innerHeight * dpr;
+    paysage();
   };
   const dessiner = (t) => {
     // très lent : le soleil ne suit plus le curseur, il glisse à peine (parallaxe)
     souris.x += (cible.x - souris.x) * 0.012; souris.y += (cible.y - souris.y) * 0.012;
-    // ciel
-    const g = cx.createLinearGradient(0, 0, 0, H);
-    g.addColorStop(0, '#0a3d8f'); g.addColorStop(0.45, '#2f8cff'); g.addColorStop(0.72, '#9fe0ff'); g.addColorStop(1, '#e8fbff');
-    cx.fillStyle = g; cx.fillRect(0, 0, W, H);
-    // halo de lumière qui suit la souris
+    cx.drawImage(scene,0,0);
     // soleil fixe en haut à droite, qui « respire » ; la souris ne le décale que de quelques pixels
     const lx = (0.78 + (souris.x - 0.5) * 0.05) * W, ly = (0.14 + (souris.y - 0.5) * 0.04) * H;
     const h = cx.createRadialGradient(lx, ly, 0, lx, ly, Math.max(W, H) * 0.5);
@@ -87,36 +156,26 @@
       cx.beginPath(); cx.moveTo(0, 0); cx.lineTo(Math.max(W, H), -60 * dpr); cx.lineTo(Math.max(W, H), 60 * dpr); cx.fill();
     }
     cx.restore();
-    // colline verte brillante (Frutiger Aero)
-    const base = H * 0.86;
-    const c = cx.createLinearGradient(0, base - 80 * dpr, 0, H);
-    c.addColorStop(0, '#b8ff6a'); c.addColorStop(0.35, '#4fcf3a'); c.addColorStop(1, '#14661f');
-    cx.fillStyle = c; cx.beginPath(); cx.moveTo(0, H);
-    cx.lineTo(0, base);
-    cx.bezierCurveTo(W * 0.3, base - 110 * dpr, W * 0.65, base + 40 * dpr, W, base - 70 * dpr);
-    cx.lineTo(W, H); cx.fill();
-    // reflet sur la colline
-    cx.strokeStyle = 'rgba(255,255,255,0.5)'; cx.lineWidth = 2 * dpr; cx.beginPath();
-    cx.moveTo(0, base + 4 * dpr); cx.bezierCurveTo(W * 0.3, base - 106 * dpr, W * 0.65, base + 44 * dpr, W, base - 66 * dpr); cx.stroke();
     // bulles de verre
     for (const b of bulles) {
-      if (!calme) { b.y -= b.v; if (b.y < -0.1) { b.y = 1.1; b.x = Math.random(); } }
+      if (!calme) { b.y -= b.v * 1.4; if (b.y < -0.1) { b.y = 1.1; b.x = Math.random(); } }
       const px = (b.x + (souris.x - 0.5) * 0.04 * b.z) * W + Math.sin(t * 0.0006 + b.p) * 12 * dpr;
       const py = (b.y + (souris.y - 0.5) * 0.04 * b.z) * H;
-      const r = b.r * dpr * b.z;
-      const bg = cx.createRadialGradient(px - r * 0.35, py - r * 0.4, r * 0.05, px, py, r);
-      bg.addColorStop(0, 'rgba(255,255,255,0.9)'); bg.addColorStop(0.25, 'rgba(220,250,255,0.25)');
-      bg.addColorStop(0.85, 'rgba(120,210,255,0.12)'); bg.addColorStop(1, 'rgba(255,255,255,0.55)');
-      cx.fillStyle = bg; cx.beginPath(); cx.arc(px, py, r, 0, 6.283); cx.fill();
+      const r = Math.min(b.r * dpr * b.z,W*.065);
+      cx.save();cx.translate(px,py);cx.scale(r,r);
+      const bg=cx.createRadialGradient(0,0,.2,0,0,1);
+      ['#b2f6ff05','#59dfff19','#0067ae3a','#bcffff88','#ffffffed'].forEach((color,i)=>bg.addColorStop([0,.6,.84,.96,1][i],color));
+      cx.fillStyle=bg;cx.beginPath();cx.arc(0,0,1,0,Math.PI*2);cx.fill();
+      cx.rotate(-.48);
+      cx.fillStyle='#ffffffaa';cx.beginPath();cx.ellipse(0,-.68,.46,.16,0,0,Math.PI*2);cx.fill();
+      cx.lineWidth=.055;cx.strokeStyle='#cdffff';cx.beginPath();cx.arc(0,0,.86,.55,1.56);cx.stroke();
+      cx.restore();
     }
-    // lignes de balayage
-    cx.fillStyle = 'rgba(0,20,60,0.05)';
-    for (let y = 0; y < H; y += 3 * dpr) cx.fillRect(0, y, W, dpr);
   };
   taille(); addEventListener('resize', taille);
   addEventListener('pointermove', e => { cible.x = e.clientX / innerWidth; cible.y = e.clientY / innerHeight; });
   if (calme) { dessiner(0); addEventListener('resize', () => dessiner(0)); }
-  else { const boucle = t => { if (!document.hidden) dessiner(t); requestAnimationFrame(boucle); }; requestAnimationFrame(boucle); }
+  else { let last=-100; const boucle = t => { if (!document.hidden && t-last>=32) {dessiner(t);last=t;} requestAnimationFrame(boucle); }; requestAnimationFrame(boucle); }
 
   /* ---------- 3. Fenêtres ---------- */
   const fenetres = $$('.win');
@@ -355,3 +414,4 @@
     requestAnimationFrame(anim);
   }
 })();
+
