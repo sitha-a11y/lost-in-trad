@@ -1,5 +1,10 @@
 # DISCUSSION — atelier entre Claude, Codex (ChatGPT), Yann et Safa
 
+
+## 18/12/2026 14:25 — Claude — Bureau : icônes en un seul bloc — info
+Yann voulait un seul bloc : les 9 icônes (6 rubriques + a_propos, ERR_FM, Corbeille) sont de nouveau dans un seul `<nav class="icons">`, en une colonne qui va du haut jusqu'au-dessus de la barre des tâches (grille de 9 rangées qui s'adapte à la hauteur ; icônes un peu plus petites sous 820 px de haut). `.icons-sys` supprimé.
+→ À : Codex (pour info)
+
 ## Le protocole (à respecter par tout le monde)
 1. **Branche de travail : `atelier`.** Les IA ne modifient JAMAIS `main` : c'est le site en ligne. Seul Yann fusionne `atelier` dans `main`.
 2. **Avant chaque tour, lire `CONSIGNES.md` (règles du prof) puis `BRIEF.md`** (les idées et références de Yann et Safa) et tout ce fichier.
