@@ -3,13 +3,13 @@
 Fil rouge : **comment le numérique transforme nos pratiques culturelles.**
 12 articles, 3 par rubrique. **Yann et Safa choisissent, recherchent et rédigent.** Les IA ne proposent que le sujet, l'angle et des pistes de recherche, jamais le texte.
 
-Rappel des consignes (voir CONSIGNES.md) : ≥ 2 500 caractères, titre ≤ 70 caractères avec le mot-clé, chapô de 2-3 lignes, au moins 3 intertitres, paragraphes courts, au moins 2 sources fiables en liens explicites, méta-description ≤ 155, **images au même format (4/5 vertical)**.
+Le cours demande au moins 12 articles illustrés, chacun avec un titre, un chapô et au moins 2 500 caractères espaces compris. Les images doivent avoir un format homogène. Pour ERR404R, on a choisi le 4/5 vertical. Le titre court, le chapô de 2 à 3 lignes, les intertitres et la méta-description de 155 caractères max sont les repères donnés dans `CONSIGNES.md`. Pour chaque sujet, prévoir une source directe et un regard indépendant quand c’est possible.
 
-## Images : d'où elles peuvent venir
-- ✅ **Vos photos et vos captures d'écran** (la meilleure option : 100 % à vous).
-- ✅ **Images libres** : Wikimedia Commons, Unsplash, Pexels. Créditez l'auteur et la licence sous l'image.
-- ✅ **Kits presse officiels** (éditeurs de jeux, labels), en citant la source.
-- ⚠️ **Pinterest** sert à **trouver** une image, pas à la prendre. Remontez à la source d'origine (artiste, site officiel) et vérifiez qu'on a le droit de la réutiliser. Sinon, on s'en inspire pour faire la vôtre.
+## Choisir une image
+
+- Vos photos et vos schémas sont les pistes les plus simples à maîtriser. Une capture réalisée par vous peut montrer une œuvre ou une interface appartenant à un tiers. Un crédit seul ne donne pas le droit de la republier.
+- Depuis Pinterest, retrouver la page d’origine et vérifier les conditions de réutilisation de l’image précise, y compris pour un kit presse. Si elles restent introuvables, choisir une autre image ou créer un visuel original.
+- Pour chaque jaquette 4/5, noter l’URL d’origine, l’auteur, la licence ou l’autorisation et le crédit. Prévoir une légende et un texte alternatif adaptés à l’image.
 
 ## Ordre de rédaction
 1 → 4 d'abord (un par rubrique, pour tester les formats), puis le reste.
@@ -17,16 +17,16 @@ Rappel des consignes (voir CONSIGNES.md) : ≥ 2 500 caractères, titre ≤ 70 c
 | # | Rubrique | Sujet (titre provisoire) | Angle | Pistes de recherche | Image |
 |---|---|---|---|---|---|
 | 1 | Outils | Le clavier de ton téléphone te fait-il changer de langue ? | Une même phrase en darija écrite en alphabet arabe, en arabizi (« 7abibi ») et en français : ce que le clavier change | Articles de linguistique sur l'arabizi (Cairn), presse sur les claviers multilingues | Vos captures de clavier |
-| 2 | Circuler | Qui traduit les animes avant leur sortie officielle ? | Le travail des fansubs : minutage, choix d'argot, notes de traduction ; fan vs officiel | Études sur le fansub (Cairn, revues de traductologie), presse sur la simultrad | Capture de deux sous-titrages, source citée |
-| 3 | Écouter | Version normale, *sped up*, *slowed* : qui touche l'argent ? | Le même refrain en trois vitesses sur TikTok et sur les plateformes | Presse musicale et éco (droits, labels qui sortent leurs versions accélérées) | Capture des 3 versions sur une plateforme |
-| 4 | Jouer | Quand les serveurs ferment, que reste-t-il du jeu qu'on a acheté ? | Un cas précis de jeu fermé et ce que les joueurs perdent | Presse jeu vidéo, initiatives de préservation (bibliothèques, archives) | Capture du jeu ou kit presse |
+| 2 | Circuler | Que change le fansub dans un sous-titre d’anime ? | Un même passage, entre fansub et simulcast officiel si la comparaison est documentable. Examiner le minutage, une expression et une éventuelle note | Étude de traductologie et exemple brièvement cité ou décrit. À défaut de versions comparables, partir d’un exemple analysé dans une étude | Schéma original d’une piste de sous-titres avec des exemples inventés |
+| 3 | Écouter | Qui signe les versions accélérées d’un même morceau ? | Pour un morceau précis, comparer les crédits visibles de l’original, de la version accélérée officielle et d’une version ralentie si elle est identifiable. Réserver la question de la rémunération aux cas documentés | Fiches de publication du label ou des plateformes et enquête de presse sur les versions accélérées | Trois cartes de vitesse dessinées par vous, sans pochettes reprises |
+| 4 | Jouer | Que reste-t-il de The Crew quand les serveurs ferment ? | Distinguer ce que le joueur a acheté, ce qui dépendait du serveur et ce qu’il peut encore lancer après la fermeture | Annonce de l’éditeur, presse jeu vidéo et une source sur la préservation des jeux | Chronologie originale ou image de kit presse dont la réutilisation est autorisée |
 | 5 | Jouer | Pourquoi des jeux récents imitent les défauts de la PS1 | Les graphismes « ratés » voulus, avec un jeu indé précis | Interviews de développeurs, presse jeu vidéo | Capture du jeu |
 | 6 | Jouer | Qui décide de ce qui est une triche en speedrun ? | Un bug admis dans une catégorie, refusé dans une autre | Règlements publics des communautés, article de presse en appui | Capture d'un classement |
-| 7 | Écouter | Comment un couplet de rap finit en son TikTok de 15 secondes | Remonter d'un son viral au morceau d'origine | Presse musicale, données publiques de la plateforme | Capture du son + pochette (citée) |
+| 7 | Écouter | Que reste-t-il d’un couplet de rap dans un son TikTok ? | Choisir un titre différent du n° 3 et situer les quinze secondes virales dans le morceau. Comparer les paroles et le contexte avant et après l’extrait, sans reprendre les questions de vitesse ou de rémunération | Morceau officiel, page du son et entretien ou article sur sa circulation | Frise originale du couplet montrant où se situe l’extrait |
 | 8 | Écouter | Une heure de radio humaine contre une radio automatique | Une émission NTS comparée à une radio générée depuis le même titre | Presse sur les radios en ligne, page de NTS | Vos captures |
-| 9 | Circuler | Une image devient-elle plus drôle à force d'être recompressée ? | Refaire 5 générations de captures d'un mème et noter ce qui disparaît | Articles sur la culture mème et la « dégradation » | **Vos propres images** |
-| 10 | Circuler | Le « brainrot » et l'argot d'Internet passent dans la vraie vie | Des mots d'Internet entendus en cours ou en famille | Dictionnaires (entrées récentes), presse | Vos captures / illustrations |
+| 9 | Circuler | Que perd un mème quand on le recompresse cinq fois ? | Repartir d’un mème fabriqué par vous, garder le même recadrage et refaire la compression cinq fois. Observer la lisibilité et les détails qui disparaissent | Documentation sur la compression et article sur la circulation des mèmes | Votre montage des versions 0, 1 et 5 |
+| 10 | Circuler | Comment un mot de brainrot sort-il de son mème ? | Suivre un seul mot entre un exemple public en ligne et un usage hors ligne observé par le binôme. Décrire ce cas sans en tirer une tendance générale | Exemple daté, dictionnaire ou article sur le mot choisi | Illustration typographique originale du mot |
 | 11 | Outils | Ressortir un appareil photo de 2006 pour poster sur Insta | Même soirée, deux appareils, comparaison après compression | Presse tendance « digicam » | **Vos propres photos** |
-| 12 | Outils | Retrouver un site dont on ne connaît que l'apparence | Recherche par mots, par image et dans les archives web | Documentation de la Wayback Machine, presse | Vos captures |
+| 12 | Outils | Peut-on retrouver un ancien site sans connaître son nom ? | Partir d’une capture dont Yann ou Safa connaît l’origine. Tester les indices visuels et textuels pour retrouver une URL, puis chercher cette adresse dans les archives | Documentation de la Wayback Machine et journal des recherches | Schéma original du parcours de recherche |
 
 Les sujets restent modifiables : gardez, échangez ou remplacez.

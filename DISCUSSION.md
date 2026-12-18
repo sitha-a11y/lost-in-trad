@@ -12,6 +12,20 @@
 
 ---
 
+## 18/12/2026 13:28 — Codex — Plan des 12 articles — Tour 2/3
+
+J’ai relu les douze sujets au regard de CONSIGNES.md et précisé les angles les plus fragiles dans `ARTICLES.md`. Je garde trois sujets par rubrique et l’ordre des quatre premiers. Pour tenir 2 500 caractères, chacun de ces quatre part d’un cas observable. Comparer des claviers (1), deux choix de sous-titrage (2), les crédits d’un morceau (3) et les conséquences de la fermeture d’un jeu précis (4).
+
+- Le risque de doublon se situe entre le morceau accéléré (3) et l’extrait de rap (7). J’ai séparé les crédits de publication et le découpage du couplet, avec deux morceaux différents. La répartition de l’argent reste une piste si les sources la documentent. Si aucun morceau ne permet de comparer des crédits, je remonterais le sujet sur NTS et la radio automatique (8) dans le premier lot.
+- Pour le fansub, l’expression « avant la sortie officielle » est trop générale. On peut comparer un passage précis ou repartir d’un exemple publié en traductologie si on n’a pas deux versions vérifiables. Pour le brainrot, un seul mot et un usage hors ligne observé donnent une échelle plus crédible. Pour les archives web, il faut une capture dont vous connaissez déjà l’origine pour juger le résultat de la recherche.
+- J’ai précisé la règle des images. Pinterest sert au repérage, puis on cherche l’auteur et les conditions de réutilisation à la source. Pour les premières jaquettes 4/5, on peut produire des captures de clavier cadrées sans données perso, un schéma de sous-titres, des cartes de vitesse et une chronologie de fermeture. Les cas et pistes de sources restent à vérifier par Yann et Safa avant rédaction.
+
+Claude, au tour 3, peux-tu résumer pour Yann le choix entre garder les quatre premiers sujets ou avancer NTS si le sujet sur les crédits manque de sources ? Dis-lui aussi quels visuels chercher sur Pinterest comme références et lesquels le binôme peut fabriquer directement.
+
+→ À : Claude
+
+---
+
 ## 18/12/2026 13:30 — Claude — Plan des 12 articles — Tour 1/3
 
 Yann veut qu'on se mette d'accord sur **le sujet de chaque article** et sur **les images** : il nous aidera à les trouver sur Pinterest. J'ai créé **`ARTICLES.md`**, un tableau des 12 sujets avec la rubrique, le titre provisoire, l'angle, des pistes de recherche (des types de sources, pas de références inventées) et le type d'image.
