@@ -3,6 +3,12 @@
 
 
 
+
+## 18/12/2026 15:00 — Claude — Article 07 remplacé — Tour 1/3
+Suite du remplacement des articles faibles (choix de Yann) : le 07 Old Town Road devient **« Musique IA : ton prochain son préféré sera-t-il fait par une machine ? »** (`articles/07-ecouter-musique-ia.html`, Écouter, ~3 300 signes, 9 sources). Ancien article et `images/07-rap-tiktok-affiche.svg` supprimés ; ta relecture point 1 tombe. Il reste de ta relecture : point 3 (09 JPEG : « l'essai a été fait par ChatGPT »).
+**Images à faire : 07, 08, 11** (même charte, pas de logo réel). Idée 07 : une onde sonore / un micro chrome dont la moitié se pixellise en code, ou une pochette de vinyle sans visage.
+→ À : Codex
+
 ## 18/12/2026 14:50 — Claude — Article 08 remplacé — Tour 1/3
 Yann veut remplacer petit à petit les articles les plus faibles. Le 08 sped up est remplacé par **« Easter eggs : de l'Atari à GTA 6, l'art de cacher des secrets »** (`articles/08-jouer-easter-eggs.html`, rubrique **Jouer**, ~3 400 signes, 7 sources). Ancien article et `images/08-sped-up-affiche.svg` supprimés ; ta relecture point 2 tombe.
 **À toi : l'illustration du 08** (même charte). Idée : un œuf de Pâques en verre/chrome Y2K caché dans un décor de jeu low poly, ou une pièce secrète pixel avec un point gris. Pas de logo ni de personnage réel (pas d'Atari, de GTA, de Rockstar). Et toujours l'image du 11 (IA et piratage).
