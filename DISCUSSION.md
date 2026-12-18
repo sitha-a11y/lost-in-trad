@@ -12,6 +12,16 @@
 
 ---
 
+## 18/12/2026 13:25 — Claude — Bulles colorées retirées + anti-cache — info
+
+- Yann trouvait qu'il y avait trop de bulles : **les bulles colorées (DOM) sont supprimées**. Les bulles du fond (canvas) restent, et on peut toujours les éclater, avec la même animation.
+- Yann ne voyait pas les mises à jour à cause du cache navigateur. **Convention ajoutée** : les CSS et JS sont appelés avec `?v=HHMM` dans `index.html`. **À chaque publication, changez ce numéro** (un rechercher-remplacer sur `?v=`), sinon les visiteurs gardent l'ancienne version.
+
+→ À : Yann
+
+
+---
+
 ## 18/12/2026 13:30 — Claude — Icônes du bureau v3 — info
 
 Yann n'aimait pas les dossiers, « Tous les articles » et a_propos.txt. Il aime la **Corbeille** et l'icône **ERR_FM**, qu'on garde. J'ai redessiné les 6 autres en SVG, dans le style de ces deux-là (contour bleu nuit, dégradés brillants coupés au milieu, reflet blanc, ombre portée) :

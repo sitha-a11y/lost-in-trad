@@ -473,44 +473,7 @@
     setTimeout(() => { touche.y = 1.1; touche.x = Math.random(); touche.eclatee = false; }, 4000 + Math.random() * 4000);
   });
 
-  /* ---------- 4 quater. Bulles à éclater (décoratives) ---------- */
-  // Juste pour le plaisir : on clique, la bulle éclate, une nouvelle remonte plus tard. Aucun lien, aucun effet au survol.
-  if (!mobile()) {
-    const calque = document.createElement('div');
-    calque.className = 'bulles'; calque.setAttribute('aria-hidden', 'true');
-    document.body.insertBefore(calque, $('.windows'));
-    const teintes = ['62, 230, 255', '182, 255, 59', '255, 94, 219', '255, 210, 62', '255, 255, 255'];
-    const items = Array.from({ length: 9 }, (_, k) => {
-      const el = document.createElement('span');
-      el.className = 'bulle';
-      el.style.setProperty('--t', teintes[k % teintes.length]);
-      const d = 46 + ((k * 29) % 60);
-      el.style.width = el.style.height = d + 'px';
-      calque.append(el);
-      return { el, x: 0.12 + ((k * 0.193) % 0.82), y: 0.1 + ((k * 0.31) % 0.85), v: 0.00004 + (k % 3) * 0.00002, p: k * 1.7, ph: 0, cachee: false };
-    });
-    const poser = () => {
-      for (const b of items) {
-        if (b.cachee) continue;
-        if (!calme) { b.y -= b.v * 16; b.ph += 16; if (b.y < -0.15) { b.y = 1.05; b.x = 0.1 + Math.random() * 0.85; } }
-        const x = b.x * (innerWidth - 140) + 120 + (calme ? 0 : Math.sin(b.ph / 1800 + b.p) * 18);
-        b.el.style.transform = `translate3d(${x}px, ${b.y * (innerHeight - 48)}px, 0)`;
-      }
-    };
-    if (calme) poser();
-    else { const tour = () => { if (!document.hidden) poser(); requestAnimationFrame(tour); }; requestAnimationFrame(tour); }
-    items.forEach(b => b.el.addEventListener('pointerdown', () => {
-      if (b.cachee) return;
-      b.cachee = true;
-      const r = b.el.getBoundingClientRect();
-      eclater(r.left + r.width / 2, r.top + r.height / 2, r.width / 2, getComputedStyle(b.el).getPropertyValue('--t').trim() || undefined);
-      const fin = () => { b.el.style.visibility = 'hidden'; };
-      const a = anim(b.el, [{ opacity: 1, scale: '1' }, { opacity: 0, scale: '1.6' }], { duration: 220 });
-      a ? a.finished.then(fin) : fin();
-      // une nouvelle bulle remonte du bas quelques secondes plus tard
-      setTimeout(() => { b.y = 1.05; b.x = 0.1 + Math.random() * 0.85; b.el.style.visibility = ''; b.cachee = false; }, 4000 + Math.random() * 4000);
-    }));
-  }
+  /* (Les bulles colorées ont été retirées à la demande de Yann : seules les bulles du fond, éclatables, restent.) */
 
   /* ---------- 5. Horloge ---------- */
   const horloge = $('#horloge');
