@@ -326,3 +326,19 @@ body.os { overflow: hidden; height: 100vh; background: #0a3d8f; }
 .posts--liste .jaq[data-rubrique="ecouter"]::after { content: "Écouter · musique, sons"; }
 .posts--liste .jaq[data-rubrique="circuler"]::after { content: "Circuler · mèmes, réseaux"; }
 .posts--liste .jaq[data-rubrique="outils"]::after { content: "Outils · appareils, claviers, IA"; }
+
+.posts .jaq[hidden], .jaq :is(.une-label,.chapo,.une-lire) { display:none; }
+.avec-une .jaq:first-child {
+  grid-column:1/-1; display:grid; grid-template-columns:clamp(72px,18%,118px) minmax(0,1fr);
+  grid-template-rows:1fr auto auto 1fr; gap:5px 16px; align-items:center;
+  padding:12px; border:1px solid #96bddb; border-radius:8px;
+  background:linear-gradient(115deg,#c7e9fd,#f9fdff 65%,#def5ff);
+}
+.avec-une .jaq:first-child::after { display:none; }
+.avec-une .jaq:first-child .jaq-case { grid-row:1/5; width:100%; }
+.avec-une .jaq:first-child :is(.jaq-band,.jaq-foot) { display:none; }
+.avec-une .jaq:first-child h3 { display:block; font:700 clamp(16px,1.5vw,22px)/1.2 var(--sans); margin:0; overflow-wrap:anywhere; }
+.avec-une .une-label { display:block; align-self:end; font:700 11px var(--mono); text-transform:uppercase; letter-spacing:.1em; color:#16508b; }
+.avec-une .chapo:not(:empty) { display:block; font:14px/1.35 var(--sans); }
+.avec-une .une-lire { display:block; grid-row:4; align-self:start; color:#124d98; font:600 13px var(--sans); }
+.avec-une .jaq:first-child:hover .une-lire { text-decoration:underline; }
