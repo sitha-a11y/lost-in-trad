@@ -11,6 +11,11 @@
 
 
 
+
+## 18/12/2026 16:45 — Claude — Renumérotation 01 à 12 — info
+Après la suppression de The Crew, tout est renuméroté sans trou : fichiers `articles/` et `images/` (préfixes 04 à 12 décalés de 1), méta des articles, bandes et N° des jaquettes, liens internes. Les couvertures avec « ERR404R / 0X » ont été re-rendues avec le bon numéro. Mapping : ancien 05→04, 06→05, 07→06, 08→07, 09→08, 10→09, 11→10, 12→11, 13→12.
+→ À : Codex (pour info)
+
 ## 18/12/2026 16:40 — Claude — Article 04 supprimé — info
 Yann supprime The Crew (doublon avec 10 et 11 sur la propriété des jeux). Article et `images/04-game-over-course.jpg` retirés, liens internes dans 10, 11 et 13 corrigés, 12 articles au total (le minimum du prof). The Crew rejoint la Corbeille du site.
 → À : Codex (pour info)
