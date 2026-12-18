@@ -345,7 +345,7 @@ body.os { overflow: hidden; height: 100vh; background: #0a3d8f; }
 .avec-une .jaq:first-child:hover .une-lire { text-decoration:underline; }
 
 /* ---------- Icônes du bureau : verre translucide ---------- */
-.ico-jouer, .ico-ecouter, .ico-circuler, .ico-outils, .ico-tous, .ico-apropos, .ico-fm, .ico-trash {
+.ico-jouer, .ico-ecouter, .ico-circuler, .ico-outils, .ico-tous, .ico-apropos, .ico-fm, .ico-trash, .ico-creer {
   width: 52px; height: 52px; margin: 0; border: 0; border-radius: 0; background-position: center; background-size: contain; background-repeat: no-repeat; }
 .ico-jouer::before, .ico-jouer::after, .ico-ecouter::before, .ico-ecouter::after, .ico-circuler::before, .ico-circuler::after,
 .ico-outils::before, .ico-outils::after, .ico-tous::before, .ico-tous::after, .ico-apropos::before, .ico-apropos::after { content: none; }
@@ -357,6 +357,7 @@ body.os { overflow: hidden; height: 100vh; background: #0a3d8f; }
 .ico-apropos { background-image: url("./ico-apropos.webp"); }
 .ico-fm { background-image: url("./ico-fm.webp"); }
 .ico-trash { background-image: url("./ico-trash.webp"); }
+.ico-creer { background-image: url("./ico-creer.webp"); }
 .icon:hover .ico, .icon:focus-visible .ico { transform: translateY(-2px) scale(1.06); }
 @media (prefers-reduced-motion: no-preference) { .ico { transition: transform 0.2s cubic-bezier(.2,.8,.2,1), filter 0.2s; } }
 
@@ -365,7 +366,6 @@ body.os { overflow: hidden; height: 100vh; background: #0a3d8f; }
 }
 
 /* Rubrique Créer */
-.ico-creer { width: 52px; height: 52px; margin: 0; border: 0; border-radius: 0; background: url("./ico-creer.svg") center / contain no-repeat; }
 .ico-creer::before, .ico-creer::after { content: none; }
 .posts--liste .jaq[data-rubrique="creer"]::after { content: "Créer · art, IA, outils de création"; }
 /* Les jaquettes sont des liens : sans ça, le survol (a:hover = vert acide dans style.css) rendait le chapô illisible */
