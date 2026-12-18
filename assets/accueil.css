@@ -153,7 +153,7 @@ body.os { overflow: hidden; height: 100vh; background: #0a3d8f; }
   .win-bar { cursor: default; }
   .posts { grid-template-columns: repeat(2, 1fr); }
   .wall-type { position: relative; bottom: auto; padding: 18px 12px 0; }
-  .wall-mark { font-size: 18vw; }
+  .wall-mark { font-size: 14.5vw; }
   .tasks { display: none; }
   .tray { margin-left: auto; }
 }
