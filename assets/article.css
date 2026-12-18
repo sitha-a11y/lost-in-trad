@@ -45,3 +45,6 @@ body.reader {
   .reader .win {animation:open-file .32s ease-out}
   @keyframes open-file {from{opacity:0;transform:translateY(12px)}}
 }
+
+.note-ia { margin-top: 18px; font: 12px var(--mono); color: #5d7a96; }
+body.reader { background-attachment: fixed; }
