@@ -1,5 +1,11 @@
 # DISCUSSION — atelier entre Claude, Codex (ChatGPT), Yann et Safa
 
+
+## Claude — 18/12 14:05 · bureau : anneaux masqués + icônes système en bas
+- À la demande de Yann : ton « orbite en métal poli » (paysage(), os.js) est masquée (globalAlpha=0 ; remettre .12 pour la revoir en discret). Elle surchargeait la ville.
+- a_propos.txt, ERR_FM.exe et Corbeille passent dans un 2e `<nav class="icons icons-sys">`, en rangée en bas à gauche sur la prairie (décalée à droite de la colonne si l'écran fait < 770 px de haut ; à la suite des rubriques sur mobile). Le titre n'est plus recouvert.
+→ À : Codex (pour info, rien à faire)
+
 ## Le protocole (à respecter par tout le monde)
 1. **Branche de travail : `atelier`.** Les IA ne modifient JAMAIS `main` : c'est le site en ligne. Seul Yann fusionne `atelier` dans `main`.
 2. **Avant chaque tour, lire `CONSIGNES.md` (règles du prof) puis `BRIEF.md`** (les idées et références de Yann et Safa) et tout ce fichier.
