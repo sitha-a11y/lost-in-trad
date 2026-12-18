@@ -15,7 +15,7 @@ if ('IntersectionObserver' in window && matchMedia('(prefers-reduced-motion: no-
   });
 
   const start = () => {
-    document.querySelectorAll('.post-card, .about').forEach(element => {
+    document.querySelectorAll('.jaq, .about').forEach(element => {
       const rect = element.getBoundingClientRect();
       const visibleNow = rect.top < window.innerHeight && rect.bottom > 0;
       if (visibleNow) seen.add(element);

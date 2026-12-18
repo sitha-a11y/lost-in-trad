@@ -3,67 +3,109 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Lost in Trad</title>
-  <meta name="description" content="[UNE PHRASE QUI RÉSUME LE BLOG]">
+  <title>ERR404R — [SOUS-TITRE DU BLOG]</title>
+  <meta name="description" content="[UNE PHRASE QUI RÉSUME LE BLOG — 155 CARACTÈRES MAX]">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Michroma&family=Inter:wght@400;500;600&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="assets/style.css">
+  <link rel="stylesheet" href="assets/accueil.css">
   <script defer src="assets/apparition.js"></script>
 </head>
 <body>
-  <div class="wrap">
-    <header class="site-header">
-      <a class="logo" href="index.html">Lost in <span>Trad</span></a>
-      <nav class="nav" aria-label="Menu">
-        <a href="#articles">[A] Articles</a>
-        <a href="#apropos">[B] À propos</a>
-      </nav>
-    </header>
+  <div class="scanlines" aria-hidden="true"></div>
 
-    <section class="hero">
-      <p class="kicker">[SOUS-TITRE DU BLOG]</p>
-      <h1>Perdus dans<br>la <em>traduction</em>.</h1>
-      <p>[DEUX LIGNES QUI PRÉSENTENT LE BLOG, ÉCRITES PAR SAFA ET TOI]</p>
-    </section>
-  </div>
+  <header class="site-header wrap">
+    <a class="logo" href="index.html" aria-label="ERR404R, accueil">ERR<span>404</span>R</a>
+    <nav class="nav" aria-label="Rubriques">
+      <a href="#articles">[01] Jouer</a>
+      <a href="#articles">[02] Écouter</a>
+      <a href="#articles">[03] Circuler</a>
+      <a href="#articles">[04] Outils</a>
+      <a href="#apropos">[05] À propos</a>
+    </nav>
+  </header>
+
+  <section class="hero wrap">
+    <p class="sys">&gt; SYSTEM_MSG : <span class="sys-blink">[SOUS-TITRE DU BLOG]</span></p>
+    <h1 class="wordmark" aria-label="ERR404R">
+      <span>ERR</span><span class="wm-404">404</span><span>R</span>
+    </h1>
+    <p class="kana" aria-hidden="true">エラー・カルチャー</p>
+    <p class="hero-lead">[DEUX LIGNES QUI PRÉSENTENT LE BLOG, ÉCRITES PAR SAFA ET TOI]</p>
+    <dl class="status">
+      <div><dt>VOL.</dt><dd>01</dd></div>
+      <div><dt>ARTICLES</dt><dd>[N]</dd></div>
+      <div><dt>RUBRIQUES</dt><dd>04</dd></div>
+      <div><dt>LANGUES</dt><dd>FR / EN</dd></div>
+    </dl>
+  </section>
 
   <div class="ticker" aria-hidden="true">
     <div class="ticker-track">
-      <!-- Une paire = une expression ↔ sa traduction (ou son équivalent). Le 2e groupe répète le 1er pour la boucle. -->
-      <span class="pair"><span>[À REMPLIR]</span><span class="pair-arrow">↔</span><em>[À REMPLIR]</em></span><span class="pair"><span>[À REMPLIR]</span><span class="pair-arrow">↔</span><em>[À REMPLIR]</em></span><span class="pair"><span>[À REMPLIR]</span><span class="pair-arrow">↔</span><em>[À REMPLIR]</em></span><span class="pair"><span>[À REMPLIR]</span><span class="pair-arrow">↔</span><em>[À REMPLIR]</em></span>
-      <span class="pair"><span>[À REMPLIR]</span><span class="pair-arrow">↔</span><em>[À REMPLIR]</em></span><span class="pair"><span>[À REMPLIR]</span><span class="pair-arrow">↔</span><em>[À REMPLIR]</em></span><span class="pair"><span>[À REMPLIR]</span><span class="pair-arrow">↔</span><em>[À REMPLIR]</em></span><span class="pair"><span>[À REMPLIR]</span><span class="pair-arrow">↔</span><em>[À REMPLIR]</em></span>
+      <span>JOUER</span><i>◆</i><span>ÉCOUTER</span><i>◆</i><span>CIRCULER</span><i>◆</i><span>OUTILS</span><i>◆</i><span>[MESSAGE DÉFILANT]</span><i>◆</i>
+      <span>JOUER</span><i>◆</i><span>ÉCOUTER</span><i>◆</i><span>CIRCULER</span><i>◆</i><span>OUTILS</span><i>◆</i><span>[MESSAGE DÉFILANT]</span><i>◆</i>
     </div>
   </div>
 
   <main class="wrap">
     <div class="section-title" id="articles">
-      <h2>Articles</h2>
-      <span>[NOMBRE] ARTICLES</span>
+      <h2>/Articles</h2>
+      <span>[N] FICHIERS TROUVÉS</span>
     </div>
+
+    <!-- Chaque article = une « jaquette ». Image au format 4/5 (vertical), le même pour tous les articles.
+         Copier un bloc <a class="jaq"> pour ajouter un article. data-rubrique sert au futur filtre. -->
     <div class="posts">
-      <!-- Un bloc <a class="post-card"> par article. Copier-coller pour en ajouter. -->
-      <a class="post-card post-card--une" href="articles/modele-article.html">
-        <div class="thumb"><!-- <img src="assets/photo.jpg" alt="Description de l'image"> --></div>
-        <p class="meta">[DATE] — [CATÉGORIE]</p>
-        <h3>[TITRE DE L'ARTICLE 1]</h3>
+      <a class="jaq jaq--une" href="articles/modele-article.html" data-rubrique="jouer">
+        <div class="jaq-case">
+          <div class="jaq-band"><span>ERR404R</span><span>01 · JOUER</span></div>
+          <div class="jaq-img"><!-- <img src="images/article-01.jpg" alt="Description de l'image"> --></div>
+          <div class="jaq-foot"><span class="barcode" aria-hidden="true"></span><span>N°01 — [DATE]</span></div>
+        </div>
+        <div class="jaq-text">
+          <p class="meta">À LA UNE / JOUER</p>
+          <h3>[TITRE DE L'ARTICLE À LA UNE]</h3>
+          <p class="chapo">[CHAPÔ DE 2 À 3 LIGNES]</p>
+          <span class="cta">LIRE.EXE →</span>
+        </div>
       </a>
-      <a class="post-card" href="articles/modele-article.html">
-        <div class="thumb"></div>
-        <p class="meta">[DATE] — [CATÉGORIE]</p>
+
+      <a class="jaq" href="articles/modele-article.html" data-rubrique="ecouter">
+        <div class="jaq-case">
+          <div class="jaq-band"><span>ERR404R</span><span>02 · ÉCOUTER</span></div>
+          <div class="jaq-img jaq-img--aero"></div>
+          <div class="jaq-foot"><span class="barcode" aria-hidden="true"></span><span>N°02 — [DATE]</span></div>
+        </div>
         <h3>[TITRE DE L'ARTICLE 2]</h3>
       </a>
-      <a class="post-card" href="articles/modele-article.html">
-        <div class="thumb"></div>
-        <p class="meta">[DATE] — [CATÉGORIE]</p>
+
+      <a class="jaq" href="articles/modele-article.html" data-rubrique="circuler">
+        <div class="jaq-case">
+          <div class="jaq-band"><span>ERR404R</span><span>03 · CIRCULER</span></div>
+          <div class="jaq-img jaq-img--acid"></div>
+          <div class="jaq-foot"><span class="barcode" aria-hidden="true"></span><span>N°03 — [DATE]</span></div>
+        </div>
         <h3>[TITRE DE L'ARTICLE 3]</h3>
+      </a>
+
+      <a class="jaq" href="articles/modele-article.html" data-rubrique="outils">
+        <div class="jaq-case">
+          <div class="jaq-band"><span>ERR404R</span><span>04 · OUTILS</span></div>
+          <div class="jaq-img"></div>
+          <div class="jaq-foot"><span class="barcode" aria-hidden="true"></span><span>N°04 — [DATE]</span></div>
+        </div>
+        <h3>[TITRE DE L'ARTICLE 4]</h3>
       </a>
     </div>
 
     <section class="about" id="apropos">
-      <h2>[B] À PROPOS</h2>
-      <p>[QUI ÊTES-VOUS, POURQUOI CE BLOG — À ÉCRIRE PAR SAFA ET TOI]</p>
+      <h2>/À propos</h2>
+      <p>[QUI ÊTES-VOUS, POURQUOI CE BLOG, COMMENT ON PRONONCE ERR404R — À ÉCRIRE PAR SAFA ET TOI]</p>
     </section>
 
     <footer class="site-footer">
-      <span>LOST IN TRAD — L3 LEA, UNIVERSITÉ BORDEAUX MONTAIGNE</span>
+      <span>ERR404R — L3 LEA CDNM, UNIVERSITÉ BORDEAUX MONTAIGNE</span>
       <span>[VOS NOMS]</span>
     </footer>
   </main>

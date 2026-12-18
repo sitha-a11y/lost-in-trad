@@ -44,5 +44,6 @@ Voir **`CONSIGNES.md`** (recopié d'e-campus le 18/12/2026). À lire avant chaqu
 ## Décisions prises (Yann et Safa)
 - 18/12/2026 — Le blog devient **très pop culture / culture digitale** : jeux vidéo, musique, rap, outils numériques, mèmes. La traduction n'est plus le thème central.
 - 18/12/2026 — Le nom « Lost in Trad » n'est pas obligatoire. Yann aime l'idée d'un nom style code d'erreur (« 404 », « Erreur 418 »…). Nom pas encore choisi.
+- 18/12/2026 — Ambiance : celle des captures Pinterest de Yann (Y2K / cyber / Aero). Format d'image laissé aux IA → **4/5 vertical « jaquette »** pour tous les articles.
 - 18/12/2026 — **Nom choisi : ERR404R** (trouvé par Yann). On lit « ERROR » avec 404 à la place du O.
 - [date] — [décision]

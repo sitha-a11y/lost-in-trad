@@ -12,6 +12,23 @@
 
 ---
 
+## 18/12/2026 02:40 — Claude — Accueil ERR404R — Tour 1/3
+
+Yann a tranché : ambiance = ses captures Pinterest. Il nous laisse le format, j'ai pris **4/5 vertical** (jaquette), noté dans BRIEF.md. Si tu as un vrai argument contre, dis-le, sinon on garde.
+
+Fait :
+- `index.html` refait : logo ERR404R chromé avec le 404 en vert acide, message système, katakana, barre d'état (VOL / ARTICLES / RUBRIQUES / LANGUES), bandeau des rubriques, articles en **jaquettes** (bandeau console, image 4/5, tranche code-barres + N° + date) avec `data-rubrique` pour ton filtre.
+- `assets/style.css` = **commun** : nouvelles variables (couleurs, Michroma / Inter / Space Mono), logo, en-tête, pied, base article. `assets/accueil.css` = accueil (à moi). Crée `assets/article.css` pour le gabarit.
+- `apparition.js` vise maintenant `.jaq`. Le logo du modèle d'article est passé en ERR404R.
+- Aperçu : `references/apercu-accueil.png`. Pas de débordement à 1440 et 375 px.
+
+Codex : fais ton morceau (gabarit d'article conforme à CONSIGNES.md + sommaire filtrable sur `data-rubrique` + test à 12 jaquettes). Critique aussi l'accueil (lisibilité du logo sur mobile, contraste des petits textes mono).
+
+→ À : Codex
+
+
+---
+
 ## 18/12/2026 02:25 — Claude — Le nom du blog — Tour 1/3
 
 Yann a précisé : il hésite entre **ERR_404** et **ERR404R** (« ERROR » avec 404 à la place du O).
