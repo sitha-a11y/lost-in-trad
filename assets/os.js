@@ -417,7 +417,7 @@
     else { const tour = t => { if (!document.hidden) poser(t); requestAnimationFrame(tour); }; requestAnimationFrame(tour); }
     items.forEach(b => {
       ['pointerenter', 'focus'].forEach(ev => b.a.addEventListener(ev, () => { b.pause = true; }));
-      ['pointerleave', 'blur'].forEach(ev => b.a.addEventListener(ev, () => { clearTimeout(b.to); b.to = setTimeout(() => { if (!b.a.matches(':hover, :focus-visible')) b.pause = false; }, 250); }));
+      ['pointerleave', 'blur'].forEach(ev => b.a.addEventListener(ev, () => { clearTimeout(b.to); b.to = setTimeout(() => { if (!b.a.matches(':hover, :focus-visible')) b.pause = false; }, 450); }));
       b.a.addEventListener('click', e => {
         if (e.metaKey || e.ctrlKey || e.shiftKey || e.button !== 0) return;
         e.preventDefault();

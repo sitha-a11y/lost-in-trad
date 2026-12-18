@@ -264,3 +264,6 @@ body.os { overflow: hidden; height: 100vh; background: #0a3d8f; }
 .bulle::before { content: ""; position: absolute; left: 14%; top: 8%; width: 58%; height: 34%; border-radius: 50%; pointer-events: none; z-index: 2;
   background: linear-gradient(180deg, rgba(255,255,255,0.85), rgba(255,255,255,0)); transform: rotate(-18deg); }
 .bulle { border: 1px solid rgba(255,255,255,0.65); }
+/* La bulle survolée passe devant les autres : une autre bulle qui dérive ne peut plus lui « voler » le survol */
+.bulle { z-index: 1; }
+.bulle:hover, .bulle:focus-visible { z-index: 3; }
