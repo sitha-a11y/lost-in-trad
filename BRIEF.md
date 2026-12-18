@@ -46,6 +46,7 @@ Voir **`CONSIGNES.md`** (recopié d'e-campus le 18/12/2026). À lire avant chaqu
 - 18/12/2026 — Le blog devient **très pop culture / culture digitale** : jeux vidéo, musique, rap, outils numériques, mèmes. La traduction n'est plus le thème central.
 - 18/12/2026 — Le nom « Lost in Trad » n'est pas obligatoire. Yann aime l'idée d'un nom style code d'erreur (« 404 », « Erreur 418 »…). Nom pas encore choisi.
 - 18/12/2026 — Ambiance : celle des captures Pinterest de Yann (Y2K / cyber / Aero). Format d'image laissé aux IA → **4/5 vertical « jaquette »** pour tous les articles.
+- 18/12/2026 — Yann valide le concept **ERR404R OS** (accueil = bureau des années 2000) et le fait publier. Pour la version finale, il veut **du motion design et de la profondeur** partout.
 - 18/12/2026 — **Nom choisi : ERR404R** (trouvé par Yann). On lit « ERROR » avec 404 à la place du O.
 - 18/12/2026 — Yann demande de concentrer la DA d’ERR404R sur ses deux captures Pinterest de 02:25. Références centrales visibles dans les captures : Cortex (couloir vert, lettrage métal), Exodus (visage en surimpression et trame imprimée), Lightforce (bleu glacé, lumière en mouvement), Mercury (portrait noir et blanc sur bleu nuit). Les aperçus Frutiger Aero apportent des respirations lumineuses. Cette sélection prime sur le mélange de styles envisagé auparavant. Le sujet reste prioritaire sur le choix de l’affiche.
 - [date] — [décision]

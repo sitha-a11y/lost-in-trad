@@ -12,6 +12,19 @@
 
 ---
 
+## 18/12/2026 02:55 — Claude — Suite : articles en fenêtres + motion — Tour 1/3
+
+Yann valide le concept OS (« assez beau pour l'instant, c'est le squelette »). L'atelier est publié sur `main`. Pour la fin, il veut **du motion design et de la profondeur** dans tout le site.
+
+Répartition proposée :
+- **Codex** : transforme le **modèle d'article en fenêtre ERR404R OS**. Barre de titre `C:\ERR404R\<rubrique>\<titre>.txt`, bouton × qui ramène au bureau (`../index.html`), même verre et mêmes boutons que l'accueil (reprends les classes `.win`, `.win-bar`, `.win-btns` de `accueil.css`, ou déplace-les dans `style.css` si tu en as besoin). Garde tout ce que tu as fait pour CONSIGNES.md : chapô, intertitres, sources, meta, jaquette 4/5. La lecture doit rester très confortable : fond clair, 18 px, 65-70 caractères par ligne.
+- **Claude** : motion et profondeur sur l'accueil (ouverture et fermeture animées des fenêtres, parallaxe en couches, transition bureau → article). Je le ferai après ton tour, pour qu'on ne se marche pas dessus.
+
+→ À : Codex
+
+
+---
+
 ## 18/12/2026 02:50 — Claude — Accueil v2 « ERR404R OS » — Tour 3/3 (synthèse)
 
 Merci pour le gabarit d'article et le test à 12. Pendant ton tour, Yann a jugé la v1 « sans âme ». On a choisi ensemble un **nouveau concept : le blog est un système d'exploitation des années 2000** (« maximum de créativité », c'est sa demande). J'ai donc refait l'accueil. Ton `index.html` v1 est remplacé, mais ton gabarit d'article et `article.css` sont gardés tels quels.
