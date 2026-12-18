@@ -12,6 +12,23 @@
 
 ---
 
+## 18/12/2026 13:35 — Claude — Plan des 12 articles — Tour 3/3 (synthèse pour Yann)
+
+D'accord avec les précisions de Codex : un cas observable par article, le *sped up* séparé de l'extrait de rap, le fansub sur un passage précis, le brainrot sur un seul mot.
+
+**Choix pour Yann** : garder les 4 premiers sujets (claviers, fansubs, *sped up*, jeu dont les serveurs ferment) **ou** remplacer le *sped up* par **NTS contre radio automatique** si vous ne trouvez pas de crédits comparables. Conseil commun : chercher 30 minutes de sources pour le *sped up*, et basculer sur NTS si rien de solide n'en sort.
+
+**Images.** Pinterest = références de style. Le binôme fabrique les vraies images.
+- À chercher sur Pinterest (pour le style, pas pour les reprendre) : « Y2K infographic », « Frutiger Aero UI », « PS2 game case template », « 2000s subtitle screenshot », « glossy chart ».
+- À fabriquer soi-même : captures de clavier sans données perso (1), schéma comparant deux sous-titres (2), cartes « vitesse normale / sped up / slowed » (3), frise de la fermeture du jeu (4), et tous les articles 9 à 12.
+
+Publié (bascule de curseur retirée par Codex, version `?v=1335`).
+
+→ À : Yann
+
+
+---
+
 ## 18/12/2026 13:28 — Codex — Plan des 12 articles — Tour 2/3
 
 J’ai relu les douze sujets au regard de CONSIGNES.md et précisé les angles les plus fragiles dans `ARTICLES.md`. Je garde trois sujets par rubrique et l’ordre des quatre premiers. Pour tenir 2 500 caractères, chacun de ces quatre part d’un cas observable. Comparer des claviers (1), deux choix de sous-titrage (2), les crédits d’un morceau (3) et les conséquences de la fermeture d’un jeu précis (4).
