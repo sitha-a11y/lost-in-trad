@@ -356,3 +356,7 @@ body.os { overflow: hidden; height: 100vh; background: #0a3d8f; }
 .ico-apropos { background-image: url("./ico-apropos.svg"); }
 .icon:hover .ico, .icon:focus-visible .ico { transform: translateY(-2px) scale(1.06); }
 @media (prefers-reduced-motion: no-preference) { .ico { transition: transform 0.2s cubic-bezier(.2,.8,.2,1), filter 0.2s; } }
+
+@media (width > 760px) and (pointer: fine) and (forced-colors: none) {
+  .os .win-bar { cursor: url("./aero-grab.svg") 17 21, grab; }
+}
