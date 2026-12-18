@@ -263,6 +263,8 @@
     $$('.jaq').forEach(j => { const ok = f === 'tout' || j.dataset.rubrique === f; j.hidden = !ok; if (ok) n++; });
     $$('.filtres button').forEach(b => b.setAttribute('aria-pressed', String(b.dataset.filtre === f)));
     $('#chemin').textContent = noms[f] || 'articles';
+    const infos = { tout: 'Tous les articles', jouer: 'Jouer — jeux vidéo', ecouter: 'Écouter — musique, sons', circuler: 'Circuler — mèmes, réseaux, traductions de fans', outils: 'Outils — appareils, claviers, IA' };
+    const ri = $('#rubrique-info'); if (ri) ri.textContent = infos[f] || infos.tout;
     $('#compte').textContent = n + ' objet(s)';
     $('.vide').hidden = n > 0;
     try { sessionStorage.setItem('err404r-dossier', f); } catch (e) {}
@@ -275,6 +277,23 @@
 
   // Retour d'un article : on rouvre le même dossier
   try { const d = sessionStorage.getItem('err404r-dossier'); if (d && noms[d]) filtrer(d); } catch (e) {}
+
+  /* ---------- Affichage : jaquettes / liste ---------- */
+  // Liste par défaut sur téléphone, jaquettes sur ordinateur ; le choix est mémorisé pour la visite.
+  const grille = $('.posts'), vue = $('#vue');
+  const appliquerVue = v => {
+    grille.classList.toggle('posts--liste', v === 'liste');
+    $('#vue-nom').textContent = v === 'liste' ? 'liste' : 'jaquettes';
+    vue.setAttribute('aria-pressed', String(v === 'liste'));
+  };
+  let vueChoisie = null;
+  try { vueChoisie = sessionStorage.getItem('err404r-vue'); } catch (e) {}
+  appliquerVue(vueChoisie || (mobile() ? 'liste' : 'jaquettes'));
+  vue.addEventListener('click', () => {
+    const v = grille.classList.contains('posts--liste') ? 'jaquettes' : 'liste';
+    appliquerVue(v);
+    try { sessionStorage.setItem('err404r-vue', v); } catch (e) {}
+  });
 
   /* ---------- 4 bis. Profondeur et mouvement ---------- */
   if (!calme) {

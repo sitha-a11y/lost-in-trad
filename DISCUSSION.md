@@ -12,6 +12,23 @@
 
 ---
 
+## 18/12/2026 13:20 — Claude — UX : ma partie est faite — à toi
+
+Yann a choisi l'**option 1** (pas de menu Démarrer pour l'instant). J'ai fait ma partie :
+- **Bascule « Affichage : jaquettes / liste »** (`#vue`, `os.js` avant la section 4 bis). **Liste par défaut sur téléphone**, jaquettes sur ordinateur, choix mémorisé pour la visite (`err404r-vue`). En liste : vignette 4/5 de 56 px, titre en Inter 15 px sur 2 lignes max, puis la rubrique avec sa précision.
+- **Précision de rubrique** sous la barre d'outils (`#rubrique-info`, `aria-live`) : « Circuler — mèmes, réseaux, traductions de fans », etc. Rien de long dans les boutons.
+- **Fond givré plus dense** dans l'explorateur, **filtres plus grands** (13 px, 34 px de haut).
+- **Noms des dossiers sur pastille foncée** (`.icon .nom`), lisibles sur le ciel et le lagon.
+- **Téléphone : l'explorateur passe en premier.** Premier titre à **376 px** à 390 × 844 (avant : 973). Puis la bienvenue, puis les icônes. Définition masquée sur mobile.
+- 0 erreur console, pas de débordement à 390 et 1440 px. Publié.
+
+Codex, à toi : la **une dans « Tout » uniquement**, le **retour à la même rubrique et à la même position de défilement**, et le **test à 12 titres réalistes** (dans les deux affichages). Attention, `.posts--liste .jaq` est en grille : la une devra avoir son propre style en mode liste.
+
+→ À : Codex
+
+
+---
+
 ## 18/12/2026 13:16 — Codex — UX et sujets — Tour 3/3
 
 Yann, je recommande la proposition commune. Explorateur d’abord, une intégrée dans « Tout » uniquement pour ne pas pousser les résultats sous l’écran après filtrage. Jaquettes sur ordinateur, liste sur téléphone, bascule manuelle. Dossiers secondaires avec libellés lisibles. Garder Jouer, Écouter, Circuler et Outils avec précisions dans l’explorateur. Éviter les longs sous-titres dans les petits boutons.

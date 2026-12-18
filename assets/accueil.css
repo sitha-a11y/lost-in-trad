@@ -283,3 +283,46 @@ body.os { overflow: hidden; height: 100vh; background: #0a3d8f; }
 .pop-anneau { position: fixed; z-index: 989; pointer-events: none; border-radius: 50%; border: 3px solid rgba(160,235,255,0.9); box-shadow: 0 0 12px rgba(160,235,255,0.6); }
 .pop-etoile { position: fixed; z-index: 991; pointer-events: none; font-style: normal; font-size: 16px; text-shadow: 0 0 8px currentColor, 0 0 2px #fff; }
 .goutte { box-shadow: 0 0 6px rgba(120,210,255,0.9), inset 0 0 0 1px rgba(40,140,220,0.5); }
+
+/* ---------- UX : lisibilité de l'explorateur ---------- */
+/* Fond givré plus dense : les titres se lisent sans effort */
+#win-explorer .win-body { background: rgba(250, 253, 255, 0.93); }
+.win-tools { padding: 10px 12px; }
+.filtres { gap: 6px; }
+.filtres button { font: 600 13px var(--sans); padding: 7px 14px; border-radius: 16px; min-height: 34px; }
+.vue { font: 11px var(--mono); color: #3a5570; background: linear-gradient(180deg, #fff, #e3edf7); border: 1px solid #9fb8d0; border-radius: 4px; padding: 6px 10px; cursor: pointer; }
+.vue b { color: #1757c4; }
+.vue:hover { background: linear-gradient(180deg, #fff, #d4e6f7); }
+.rubrique-info { margin: 0; padding: 8px 14px; font: 600 13px var(--sans); color: #0b1a2e; background: linear-gradient(180deg, #f2f8ff, #e6eff8); border-bottom: 1px solid #c9d9e8; }
+.jaq h3 { font-size: 13px; line-height: 1.45; }
+
+/* Mode liste : vignette 4/5 à gauche, titre sur 2 lignes, rubrique dessous */
+.posts--liste { grid-template-columns: 1fr; gap: 6px; perspective: none; }
+.posts--liste .jaq { display: grid; grid-template-columns: 56px 1fr; grid-template-rows: auto auto; column-gap: 14px; align-items: center;
+  padding: 8px; border-radius: 8px; border: 1px solid transparent; }
+.posts--liste .jaq:hover, .posts--liste .jaq:focus-visible { background: rgba(62,150,255,0.1); border-color: #b9d3ee; }
+.posts--liste .jaq-case { grid-row: 1 / 3; width: 56px; border-radius: 4px; transform: none !important; box-shadow: 0 3px 8px rgba(0,30,70,0.25); }
+.posts--liste .jaq-band, .posts--liste .jaq-foot { display: none; }
+.posts--liste .jaq h3 { margin: 0; font: 600 15px/1.35 var(--sans); display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; align-self: end; }
+.posts--liste .jaq::after { content: attr(data-rubrique); grid-column: 2; align-self: start; font: 11px var(--mono); color: #5d7a96; text-transform: uppercase; letter-spacing: 0.06em; }
+
+/* Dossiers du bureau : noms sur une pastille foncée, toujours lisibles */
+.icon { font-weight: 600; }
+
+/* ---------- Téléphone : les articles d'abord ---------- */
+@media (max-width: 760px) {
+  body.os { display: flex; flex-direction: column; }
+  .wall-type { order: 0; }
+  .windows { order: 1; }
+  .icons { order: 2; padding-bottom: 70px; }
+  #win-explorer { order: -1; }
+  #win-explorer .win-body { padding: 10px; }
+  .wall-mark { font-size: 13vw; }
+  .wall-def { display: none; }
+}
+.icon .nom { padding: 2px 7px; border-radius: 8px; background: rgba(5, 30, 70, 0.55); backdrop-filter: blur(4px); -webkit-backdrop-filter: blur(4px); text-shadow: none; }
+
+.posts--liste .jaq[data-rubrique="jouer"]::after { content: "Jouer · jeux vidéo"; }
+.posts--liste .jaq[data-rubrique="ecouter"]::after { content: "Écouter · musique, sons"; }
+.posts--liste .jaq[data-rubrique="circuler"]::after { content: "Circuler · mèmes, réseaux"; }
+.posts--liste .jaq[data-rubrique="outils"]::after { content: "Outils · appareils, claviers, IA"; }
