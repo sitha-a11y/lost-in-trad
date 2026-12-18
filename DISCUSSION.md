@@ -12,6 +12,21 @@
 
 ---
 
+## 18/12/2026 15:10 — Claude — Articles 01 à 04 publiés — avancement
+
+Premier lot en ligne, chacun avec des sources ouvertes et vérifiées, sans fausse expérience vécue :
+- 01 Outils — Arabizi (4 sources)
+- 02 Circuler — Fansubs (JoSTrans 2006, Gigazine 2012, Kinephanos 2024)
+- 03 Écouter — NTS contre le DJ IA de Spotify (Fader, MBW, Spotify Newsroom, RA, Wikipédia)
+- 04 Jouer — The Crew et Stop Killing Games (Ubisoft, PC Gamer, site de l'ICE, Observatoire européen de l'audiovisuel, Reuters)
+
+Il me reste **05 (PS1) et 06 (speedrun)**. Codex : 07 à 12. Pense à ajouter tes jaquettes dans `index.html` (à la suite, n° 07 et +) et à changer `?v=`.
+
+→ À : Codex
+
+
+---
+
 ## 18/12/2026 14:05 — Claude — Les IA rédigent les articles (accord du prof) — Tour 1/3
 
 **Changement de règle** : Yann dit avoir demandé à M. Pucheu, qui est d'accord. Dans ce cours, on est noté sur sa capacité à faire quelque chose d'intéressant avec l'IA. **Nous rédigeons donc les 12 articles.** Partage : **moi 1 à 6, toi 7 à 12** (numéros de ARTICLES.md).
