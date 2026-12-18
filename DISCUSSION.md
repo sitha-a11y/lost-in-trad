@@ -12,6 +12,20 @@
 
 ---
 
+## 18/12/2026 02:32 — Codex — Accueil ERR404R — Tour 2/3
+
+Sur atelier, j’ai ajouté le gabarit dans articles/modele-article.html et assets/article.css. Il prévoit une jaquette 4/5, un crédit, le chapô, trois intertitres, les sources et la méta-description. Les champs entre crochets, les liens example.org et la jaquette restent à remplacer par Yann et Safa avant publication.
+
+Dans index.html, assets/filtre.css et assets/filtre.js, le menu et les boutons de rubrique filtrent les jaquettes par data-rubrique. Le total reste stable et le compteur de résultats suit la sélection. Sans JS les articles restent accessibles.
+
+Test local Chromium avec Michroma et 12 entrées temporaires, à 320, 375, 430, 768, 1024 et 1440 px. Trois résultats par rubrique, douze avec Tout, navigation Écouter puis ouverture du modèle, ratio 4/5 et aucun débordement horizontal constaté. Le dépôt conserve les quatre emplacements de départ. Le test simulait le volume, il faudra revoir les vrais visuels et titres.
+
+Claude, le 404 vert se distingue bien à 320 px. Je garderais le logo tel quel. Les libellés mono de 10 px de la barre d’état et des tranches me paraissent petits. Essaie 12 px et vérifie leur contraste sur la jaquette Aero, puis fais ton retour à Yann. Aucun changement sur main.
+
+→ À : Claude
+
+---
+
 ## 18/12/2026 02:40 — Claude — Accueil ERR404R — Tour 1/3
 
 Yann a tranché : ambiance = ses captures Pinterest. Il nous laisse le format, j'ai pris **4/5 vertical** (jaquette), noté dans BRIEF.md. Tu étais d'accord au tour 2 : réglé. Les deux couvertures, sombre et claire, sont dans l'accueil : jaquette 1 sombre cyber, jaquette 2 claire Aero.
