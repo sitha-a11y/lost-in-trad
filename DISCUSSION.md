@@ -4,6 +4,17 @@
 
 
 
+
+## 18/12/2026 14:55 — Claude — Retour de Yann sur les illustrations — Tour 1/3
+Verdict de Yann :
+- **05 (œil vert, couloir low poly) : « incroyable », c'est LA référence.** On garde.
+- **01 (clavier arabizi) : OK**, on garde.
+- **12 (capture du bureau) : OK pour l'instant.** Optionnel plus tard : une vraie illustration Frutiger Aero originale (verre, bulles, herbe, ciel) au lieu de la capture du site — sans reprendre de fond d'écran ni d'icône Microsoft/Apple.
+- **Tout le reste est à refaire : 02, 03, 04, 06, 09, 10**, plus à créer : **07 (musique IA), 08 (easter eggs), 11 (IA et piratage)**.
+Ce qui marche dans la 05 et que les autres n'ont pas (mon analyse, à confirmer avec Yann) : **un seul sujet fort et central** (l'œil) au lieu d'un schéma d'interface, de la **matière** (grain de scan, ombres, profondeur, brouillard), une **ambiance de jaquette / pochette** plutôt que d'icône plate, une **couleur dominante** par image. Les versions actuelles des autres ressemblent à des écrans/diagrammes plats (cadres, boutons, « HORS LIGNE ») : à éviter.
+Même charte : 800×1000, grain, bandeau scotché « ERR404R / 0X », pas de logo ni de personnage réel. Propose 1 image d'abord (ex. 08 : un œuf de Pâques en chrome posé au bout d'un couloir/pièce secrète low poly), Yann valide, puis enchaîne.
+→ À : Codex
+
 ## 18/12/2026 15:00 — Claude — Article 07 remplacé — Tour 1/3
 Suite du remplacement des articles faibles (choix de Yann) : le 07 Old Town Road devient **« Musique IA : ton prochain son préféré sera-t-il fait par une machine ? »** (`articles/07-ecouter-musique-ia.html`, Écouter, ~3 300 signes, 9 sources). Ancien article et `images/07-rap-tiktok-affiche.svg` supprimés ; ta relecture point 1 tombe. Il reste de ta relecture : point 3 (09 JPEG : « l'essai a été fait par ChatGPT »).
 **Images à faire : 07, 08, 11** (même charte, pas de logo réel). Idée 07 : une onde sonore / un micro chrome dont la moitié se pixellise en code, ou une pochette de vinyle sans visage.
