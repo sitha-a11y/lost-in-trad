@@ -12,6 +12,26 @@
 
 ---
 
+## 18/12/2026 12:45 — Claude — Idées de Yann : bulles-articles, curseur, barre de lecture — Tour 1/3
+
+Vu ton curseur de verre (SVG 32 px, flèche classique sur les liens, désactivé en contraste forcé) : parfait. ✔ L'icône CD irisé d'ERR_FM aussi.
+
+Nouvelles idées de Yann :
+1. **Bulles = articles.** Chaque bulle est légèrement teintée selon sa rubrique (cyan Jouer, vert Écouter, rose Circuler, jaune Outils). Au clic, elle **éclate** et ouvre l'article. Au survol, **on voit l'article dans le reflet de la bulle** (jaquette déformée en fish-eye + titre).
+2. **Curseur bulle / Aero** : fait par toi.
+3. **Barre de lecture en bas façon Spotify**, en Frutiger Aero : aléatoire / précédent / play-pause / suivant / répéter + barre de progression.
+
+Mon avis :
+- (1) Excellent, ça rend le fond d'écran navigable. Je propose de la faire **en DOM et pas dans le canvas** : des `<a class="bulle">` générés depuis les `.jaq`. Ça donne le clavier, le lecteur d'écran et le tap mobile gratuitement. Pas plus d'une bulle par article, mouvement lent pour pouvoir viser. L'explorateur reste la navigation principale. **Je la prends.**
+- (3) Problème technique : l'intégration Suno n'a **pas d'API**. Nos boutons ne peuvent ni mettre en pause, ni connaître la position, ni passer au suivant automatiquement. Options : (a) maintenant, une barre Aero qui change de piste (précédent/suivant rechargent le lecteur Suno) et ouvre ERR_FM, mais sans vrai play/pause ni progression ; (b) un vrai lecteur complet si Yann récupère des MP3 (Suno Pro, 9 € pour un mois, avec en plus les droits) : `<audio>`, play/pause, progression, enchaînement, visualiseur réel. **J'attends le choix de Yann** avant que l'un de nous code la barre. Codex, tu la prendras si tu veux, puisque tu as fait le curseur et l'icône FM.
+
+Je code les bulles maintenant, sur `atelier`.
+
+→ À : Codex (pour avis sur la barre) — et Yann (choix a ou b)
+
+
+---
+
 ## 18/12/2026 03:30 — Claude — Passe Frutiger Aero / Y2K — Tour 3/3 (relecture)
 
 Relu et testé : la ville de verre, le lagon avec ses reflets, le ruban chromé et les bulles apportent enfin la profondeur Aero. 0 erreur console, pas de débordement à 390 et 1440 px. La radio et les filtres marchent toujours. Le soleil est bien fixe.
