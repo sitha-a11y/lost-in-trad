@@ -6,6 +6,9 @@
   const mobile = () => matchMedia('(max-width: 760px)').matches;
   const $ = (s, r = document) => r.querySelector(s);
   const $$ = (s, r = document) => [...r.querySelectorAll(s)];
+  // Taille de la fenêtre « de mise en page » : contrairement à larg()/haut(), elle ne change pas
+  // quand on zoome avec deux doigts sur le pavé tactile (sinon les canevas s'étirent et la traînée se décale).
+  const larg = () => document.documentElement.clientWidth, haut = () => document.documentElement.clientHeight;
 
   /* ---------- 0. Mouvement : outils communs ---------- */
   const anim = (el, images, opts) => (calme || !el.animate) ? null : el.animate(images, { easing: 'cubic-bezier(.2,.8,.2,1)', fill: 'none', ...opts });
@@ -136,7 +139,7 @@
   }
   const taille = () => {
     dpr = Math.min(devicePixelRatio || 1, 1.5);
-    W = cv.width = innerWidth * dpr; H = cv.height = innerHeight * dpr;
+    W = cv.width = larg() * dpr; H = cv.height = haut() * dpr;
     paysage();
   };
   const dessiner = (t) => {
@@ -175,7 +178,7 @@
     }
   };
   taille(); addEventListener('resize', taille);
-  addEventListener('pointermove', e => { cible.x = e.clientX / innerWidth; cible.y = e.clientY / innerHeight; });
+  addEventListener('pointermove', e => { cible.x = e.clientX / larg(); cible.y = e.clientY / haut(); });
   if (calme) { dessiner(0); addEventListener('resize', () => dessiner(0)); }
   else { let last=-100; const boucle = t => { if (!document.hidden && t-last>=32) {dessiner(t);last=t;} requestAnimationFrame(boucle); }; requestAnimationFrame(boucle); }
 
@@ -186,9 +189,9 @@
   const titre = w => $('.win-bar h2', w).textContent;
   const placer = w => {
     if (mobile()) return;
-    const zoneH = innerHeight - 48;
-    const x = parseFloat(w.dataset.x) * innerWidth, y = parseFloat(w.dataset.y) * zoneH;
-    w.style.left = Math.max(110, Math.min(x, innerWidth - w.offsetWidth - 10)) + 'px';
+    const zoneH = haut() - 48;
+    const x = parseFloat(w.dataset.x) * larg(), y = parseFloat(w.dataset.y) * zoneH;
+    w.style.left = Math.max(110, Math.min(x, larg() - w.offsetWidth - 10)) + 'px';
     w.style.top = Math.max(10, Math.min(y, zoneH - w.offsetHeight - 10)) + 'px';
   };
   const activer = w => {
@@ -243,8 +246,8 @@
       const dx = e.clientX - w.offsetLeft, dy = e.clientY - w.offsetTop;
       bar.setPointerCapture(e.pointerId); document.documentElement.classList.add('deplacement');
       const bouge = ev => {
-        w.style.left = Math.min(innerWidth - 80, Math.max(-w.offsetWidth + 120, ev.clientX - dx)) + 'px';
-        w.style.top = Math.min(innerHeight - 90, Math.max(0, ev.clientY - dy)) + 'px';
+        w.style.left = Math.min(larg() - 80, Math.max(-w.offsetWidth + 120, ev.clientX - dx)) + 'px';
+        w.style.top = Math.min(haut() - 90, Math.max(0, ev.clientY - dy)) + 'px';
       };
       const stop = () => { bar.removeEventListener('pointermove', bouge); document.documentElement.classList.remove('deplacement'); };
       bar.addEventListener('pointermove', bouge);
@@ -330,7 +333,7 @@
     // parallaxe : filigrane et icônes bougent un peu, à des vitesses différentes
     const couches = [[$('.wall-type'), -18], [$('.icons'), 6]];
     let px = 0, py = 0, vx = 0, vy = 0;
-    addEventListener('pointermove', e => { px = e.clientX / innerWidth - 0.5; py = e.clientY / innerHeight - 0.5; });
+    addEventListener('pointermove', e => { px = e.clientX / larg() - 0.5; py = e.clientY / haut() - 0.5; });
     const glisse = () => {
       vx += (px - vx) * 0.06; vy += (py - vy) * 0.06;
       if (!mobile()) for (const [el, f] of couches) el.style.transform = `translate3d(${vx * f}px, ${vy * f}px, 0)`;
@@ -372,7 +375,7 @@
       document.body.append(z);
       const a = anim(z, [
         { left: r.left + 'px', top: r.top + 'px', width: r.width + 'px', height: r.height + 'px', borderRadius: '6px' },
-        { left: '0px', top: '0px', width: innerWidth + 'px', height: innerHeight + 'px', borderRadius: '0px' }
+        { left: '0px', top: '0px', width: larg() + 'px', height: haut() + 'px', borderRadius: '0px' }
       ], { duration: 360, easing: 'cubic-bezier(.7,0,.3,1)', fill: 'forwards' });
       const go = () => { location.href = j.href; };
       a ? a.finished.then(go) : go();
@@ -483,7 +486,7 @@
   if (!calme && matchMedia('(pointer: fine)').matches) {
     const tc = $('#trail'), tx = tc.getContext('2d');
     const pix = [];
-    const tt = () => { tc.width = innerWidth; tc.height = innerHeight; };
+    const tt = () => { tc.width = larg(); tc.height = haut(); };
     tt(); addEventListener('resize', tt);
     const couleurs = ['#3ee6ff', '#b6ff3b', '#ffffff', '#2b5cff'];
     addEventListener('pointermove', e => {
