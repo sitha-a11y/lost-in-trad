@@ -1,0 +1,67 @@
+/* Lost in Trad — feuille de style commune */
+@import url("https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400&display=swap");
+
+:root {
+  --ink: #15140f;
+  --paper: #f3efe6;
+  --muted: #5d584e;
+  --line: #d6cfc0;
+  --accent: #c2410c;
+  --serif: "Fraunces", Georgia, serif;
+  --sans: "Inter", system-ui, sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, monospace;
+}
+
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--paper); color: var(--ink); font-family: var(--sans); line-height: 1.6; }
+a { color: var(--accent); }
+a:hover { color: #9a3412; }
+img { max-width: 100%; display: block; }
+
+.wrap { width: min(1200px, 100% - 10vw); margin-inline: auto; }
+
+/* En-tête */
+.site-header { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 16px; padding: 24px 0; border-bottom: 1px solid var(--line); }
+.logo { font-family: var(--serif); font-size: 26px; font-weight: 600; color: var(--ink); text-decoration: none; letter-spacing: -0.02em; }
+.logo span { color: var(--accent); font-style: italic; }
+.nav { display: flex; flex-wrap: wrap; gap: 24px; font-family: var(--mono); font-size: 13px; }
+.nav a { color: var(--muted); text-decoration: none; }
+.nav a:hover { color: var(--ink); }
+
+/* Accueil */
+.hero { padding: 14vh 0 10vh; }
+.kicker { font-family: var(--mono); font-size: 13px; letter-spacing: 0.08em; color: var(--accent); text-transform: uppercase; margin: 0 0 24px; }
+.hero h1 { font-family: var(--serif); font-weight: 400; font-size: clamp(52px, 9vw, 140px); line-height: 0.92; letter-spacing: -0.04em; margin: 0; }
+.hero h1 em { color: var(--accent); }
+.hero p { max-width: 560px; font-size: 20px; color: var(--muted); margin: 36px 0 0; }
+
+/* Bandeau qui défile */
+.ticker { overflow: hidden; border-block: 1px solid var(--line); padding: 18px 0; }
+.ticker-track { display: flex; gap: 48px; width: max-content; white-space: nowrap; font-family: var(--serif); font-size: 32px; font-style: italic; animation: defile 30s linear infinite; }
+@keyframes defile { to { transform: translateX(-50%); } }
+@media (prefers-reduced-motion: reduce) { .ticker-track { animation: none; } }
+
+/* Liste d'articles */
+.section-title { display: flex; justify-content: space-between; align-items: baseline; gap: 16px; margin: 12vh 0 32px; }
+.section-title h2 { font-family: var(--serif); font-weight: 400; font-size: clamp(36px, 5vw, 64px); letter-spacing: -0.02em; margin: 0; }
+.section-title span { font-family: var(--mono); font-size: 13px; color: var(--muted); }
+.posts { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 28px; }
+.post-card { color: var(--ink); text-decoration: none; display: block; }
+.post-card .thumb { aspect-ratio: 4 / 3; background: #dcd3c2; border-radius: 12px; overflow: hidden; }
+.post-card .thumb img { width: 100%; height: 100%; object-fit: cover; transition: transform 0.6s; }
+.post-card:hover .thumb img { transform: scale(1.04); }
+.post-card .meta { font-family: var(--mono); font-size: 12px; color: var(--muted); margin: 16px 0 6px; }
+.post-card h3 { font-family: var(--serif); font-weight: 400; font-size: 28px; line-height: 1.15; margin: 0; }
+
+/* Article */
+.article { max-width: 720px; margin: 10vh auto; }
+.article h1 { font-family: var(--serif); font-weight: 400; font-size: clamp(40px, 6vw, 76px); line-height: 1; letter-spacing: -0.03em; margin: 0 0 24px; }
+.article .meta { font-family: var(--mono); font-size: 13px; color: var(--muted); margin-bottom: 48px; }
+.article p { font-size: 19px; }
+.article blockquote { font-family: var(--serif); font-size: 30px; line-height: 1.25; border: 0; margin: 48px 0; color: var(--accent); }
+
+/* À propos + pied de page */
+.about { display: flex; flex-wrap: wrap; gap: 6vw; padding: 12vh 0; }
+.about h2 { flex: 1 1 200px; font-family: var(--mono); font-size: 13px; font-weight: 400; color: var(--muted); margin: 0; }
+.about p { flex: 999 1 520px; font-family: var(--serif); font-size: clamp(24px, 2.6vw, 36px); line-height: 1.3; margin: 0; }
+.site-footer { border-top: 1px solid var(--line); padding: 28px 0 40px; font-family: var(--mono); font-size: 12px; color: var(--muted); display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px; }
