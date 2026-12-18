@@ -72,15 +72,3 @@ img { max-width: 100%; display: block; }
   }
   input, textarea, [contenteditable="true"] { cursor: auto; }
 }
-
-.cursor-switch { display: none; }
-@media (pointer: fine) and (forced-colors: none) {
-  html.vista, html.vista body { cursor: url("./vista.svg") 2 10, auto; }
-  .tray .cursor-switch {
-    display: block; flex: none; width: 32px; height: 30px;
-    border: 1px solid #ffffff80; border-radius: 6px;
-    background: url("./aero.svg") center / 22px no-repeat, linear-gradient(#ffffff55,#00579266);
-  }
-  .tray .cursor-switch[aria-pressed="true"] { background-image: url("./vista.svg"), linear-gradient(#ffffff55,#00579266); }
-  .cursor-switch:is(:hover,:focus-visible) { box-shadow: inset 0 0 8px #aff, 0 0 5px #5ef; }
-}
