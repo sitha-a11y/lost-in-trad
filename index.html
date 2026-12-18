@@ -7,107 +7,138 @@
   <meta name="description" content="[UNE PHRASE QUI RÉSUME LE BLOG — 155 CARACTÈRES MAX]">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Michroma&family=Inter:wght@400;500;600&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Michroma&family=Inter:wght@400;500;600;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="assets/style.css">
   <link rel="stylesheet" href="assets/accueil.css">
-  <script defer src="assets/apparition.js"></script>
+  <script defer src="assets/os.js"></script>
 </head>
-<body>
-  <div class="scanlines" aria-hidden="true"></div>
+<body class="os">
 
-  <header class="site-header wrap">
-    <a class="logo" href="index.html" aria-label="ERR404R, accueil">ERR<span>404</span>R</a>
-    <nav class="nav" aria-label="Rubriques">
-      <a href="#articles">[01] Jouer</a>
-      <a href="#articles">[02] Écouter</a>
-      <a href="#articles">[03] Circuler</a>
-      <a href="#articles">[04] Outils</a>
-      <a href="#apropos">[05] À propos</a>
-    </nav>
-  </header>
-
-  <section class="hero wrap">
-    <p class="sys">&gt; SYSTEM_MSG : <span class="sys-blink">[SOUS-TITRE DU BLOG]</span></p>
-    <h1 class="wordmark" aria-label="ERR404R">
-      <span>ERR</span><span class="wm-404">404</span><span>R</span>
-    </h1>
-    <p class="kana" aria-hidden="true">エラー・カルチャー</p>
-    <p class="hero-lead">[DEUX LIGNES QUI PRÉSENTENT LE BLOG, ÉCRITES PAR SAFA ET TOI]</p>
-    <dl class="status">
-      <div><dt>VOL.</dt><dd>01</dd></div>
-      <div><dt>ARTICLES</dt><dd>[N]</dd></div>
-      <div><dt>RUBRIQUES</dt><dd>04</dd></div>
-      <div><dt>LANGUES</dt><dd>FR / EN</dd></div>
-    </dl>
-  </section>
-
-  <div class="ticker" aria-hidden="true">
-    <div class="ticker-track">
-      <span>JOUER</span><i>◆</i><span>ÉCOUTER</span><i>◆</i><span>CIRCULER</span><i>◆</i><span>OUTILS</span><i>◆</i><span>[MESSAGE DÉFILANT]</span><i>◆</i>
-      <span>JOUER</span><i>◆</i><span>ÉCOUTER</span><i>◆</i><span>CIRCULER</span><i>◆</i><span>OUTILS</span><i>◆</i><span>[MESSAGE DÉFILANT]</span><i>◆</i>
+  <!-- 1. ÉCRAN DE DÉMARRAGE (passe tout seul, ou clic / touche pour passer) -->
+  <div class="boot" id="boot" aria-hidden="true">
+    <pre class="boot-log" id="boot-log"></pre>
+    <div class="boot-center">
+      <p class="boot-logo">ERR<span>404</span>R</p>
+      <div class="boot-bar"><i id="boot-fill"></i></div>
+      <p class="boot-loading">L O A D I N G</p>
     </div>
+    <p class="boot-skip">[ CLIC OU TOUCHE POUR PASSER ]</p>
   </div>
 
-  <main class="wrap">
-    <div class="section-title" id="articles">
-      <h2>/Articles</h2>
-      <span>[N] FICHIERS TROUVÉS</span>
-    </div>
+  <!-- 2. LE BUREAU -->
+  <canvas class="wallpaper" id="wallpaper" aria-hidden="true"></canvas>
+  <div class="wall-type" aria-hidden="true">
+    <p class="wall-mark">ERR<span>404</span>R</p>
+    <p class="wall-def"><b>er·r404·r</b> <i>n. m.</i> — [DÉFINITION DU BLOG FAÇON DICTIONNAIRE, À ÉCRIRE PAR SAFA ET TOI]</p>
+  </div>
 
-    <!-- Chaque article = une « jaquette ». Image au format 4/5 (vertical), le même pour tous les articles.
-         Copier un bloc <a class="jaq"> pour ajouter un article. data-rubrique sert au futur filtre. -->
-    <div class="posts">
-      <a class="jaq jaq--une" href="articles/modele-article.html" data-rubrique="jouer">
-        <div class="jaq-case">
-          <div class="jaq-band"><span>ERR404R</span><span>01 · JOUER</span></div>
-          <div class="jaq-img"><!-- <img src="images/article-01.jpg" alt="Description de l'image"> --></div>
-          <div class="jaq-foot"><span class="barcode" aria-hidden="true"></span><span>N°01 — [DATE]</span></div>
-        </div>
-        <div class="jaq-text">
-          <p class="meta">À LA UNE / JOUER</p>
-          <h3>[TITRE DE L'ARTICLE À LA UNE]</h3>
-          <p class="chapo">[CHAPÔ DE 2 À 3 LIGNES]</p>
-          <span class="cta">LIRE.EXE →</span>
-        </div>
-      </a>
+  <h1 class="sr-only">ERR404R — [SOUS-TITRE DU BLOG]</h1>
 
-      <a class="jaq" href="articles/modele-article.html" data-rubrique="ecouter">
-        <div class="jaq-case">
-          <div class="jaq-band"><span>ERR404R</span><span>02 · ÉCOUTER</span></div>
-          <div class="jaq-img jaq-img--aero"></div>
-          <div class="jaq-foot"><span class="barcode" aria-hidden="true"></span><span>N°02 — [DATE]</span></div>
-        </div>
-        <h3>[TITRE DE L'ARTICLE 2]</h3>
-      </a>
+  <!-- Icônes du bureau : chaque dossier = une rubrique -->
+  <nav class="icons" aria-label="Rubriques">
+    <button class="icon" data-open="explorer" data-filtre="jouer"><span class="ico ico-folder" style="--c:#3ee6ff"></span>Jouer</button>
+    <button class="icon" data-open="explorer" data-filtre="ecouter"><span class="ico ico-folder" style="--c:#b6ff3b"></span>Écouter</button>
+    <button class="icon" data-open="explorer" data-filtre="circuler"><span class="ico ico-folder" style="--c:#ff5edb"></span>Circuler</button>
+    <button class="icon" data-open="explorer" data-filtre="outils"><span class="ico ico-folder" style="--c:#ffd23e"></span>Outils</button>
+    <button class="icon" data-open="explorer" data-filtre="tout"><span class="ico ico-drive"></span>Tous les articles</button>
+    <button class="icon" data-open="about"><span class="ico ico-txt"></span>a_propos.txt</button>
+    <button class="icon" data-open="trash"><span class="ico ico-trash"></span>Corbeille</button>
+  </nav>
 
-      <a class="jaq" href="articles/modele-article.html" data-rubrique="circuler">
-        <div class="jaq-case">
-          <div class="jaq-band"><span>ERR404R</span><span>03 · CIRCULER</span></div>
-          <div class="jaq-img jaq-img--acid"></div>
-          <div class="jaq-foot"><span class="barcode" aria-hidden="true"></span><span>N°03 — [DATE]</span></div>
-        </div>
-        <h3>[TITRE DE L'ARTICLE 3]</h3>
-      </a>
+  <!-- Fenêtres. Sans JavaScript, elles s'affichent simplement les unes sous les autres. -->
+  <main class="windows">
 
-      <a class="jaq" href="articles/modele-article.html" data-rubrique="outils">
-        <div class="jaq-case">
-          <div class="jaq-band"><span>ERR404R</span><span>04 · OUTILS</span></div>
-          <div class="jaq-img"></div>
-          <div class="jaq-foot"><span class="barcode" aria-hidden="true"></span><span>N°04 — [DATE]</span></div>
-        </div>
-        <h3>[TITRE DE L'ARTICLE 4]</h3>
-      </a>
-    </div>
-
-    <section class="about" id="apropos">
-      <h2>/À propos</h2>
-      <p>[QUI ÊTES-VOUS, POURQUOI CE BLOG, COMMENT ON PRONONCE ERR404R — À ÉCRIRE PAR SAFA ET TOI]</p>
+    <section class="win" id="win-welcome" data-x="0.66" data-y="0.36" aria-labelledby="t-welcome">
+      <header class="win-bar"><h2 id="t-welcome">bienvenue.exe</h2><div class="win-btns"><button class="b-min" aria-label="Réduire">_</button><button class="b-close" aria-label="Fermer">×</button></div></header>
+      <div class="win-body welcome">
+        <p class="sys">&gt; SYSTEM_MSG : <span class="caret">[SOUS-TITRE DU BLOG]</span></p>
+        <p class="lead">[DEUX LIGNES QUI PRÉSENTENT LE BLOG, ÉCRITES PAR SAFA ET TOI]</p>
+        <dl class="status">
+          <div><dt>VOL.</dt><dd>01</dd></div>
+          <div><dt>FICHIERS</dt><dd>[N]</dd></div>
+          <div><dt>DOSSIERS</dt><dd>04</dd></div>
+          <div><dt>LANGUES</dt><dd>FR/EN</dd></div>
+        </dl>
+        <button class="aero-btn" data-open="explorer" data-filtre="tout">Ouvrir les articles ▸</button>
+      </div>
     </section>
 
-    <footer class="site-footer">
-      <span>ERR404R — L3 LEA CDNM, UNIVERSITÉ BORDEAUX MONTAIGNE</span>
-      <span>[VOS NOMS]</span>
-    </footer>
+    <section class="win win--big" id="win-explorer" data-x="0.09" data-y="0.34" aria-labelledby="t-explorer">
+      <header class="win-bar"><h2 id="t-explorer">C:\ERR404R\<span id="chemin">articles</span></h2><div class="win-btns"><button class="b-min" aria-label="Réduire">_</button><button class="b-close" aria-label="Fermer">×</button></div></header>
+      <div class="win-tools">
+        <span>Affichage : jaquettes</span>
+        <div class="filtres" role="group" aria-label="Filtrer par rubrique">
+          <button data-filtre="tout" aria-pressed="true">Tout</button>
+          <button data-filtre="jouer" aria-pressed="false">Jouer</button>
+          <button data-filtre="ecouter" aria-pressed="false">Écouter</button>
+          <button data-filtre="circuler" aria-pressed="false">Circuler</button>
+          <button data-filtre="outils" aria-pressed="false">Outils</button>
+        </div>
+      </div>
+      <div class="win-body">
+        <!-- Un article = un bloc <a class="jaq">. Image au format 4/5 (le même pour tous). -->
+        <div class="posts">
+          <a class="jaq" href="articles/modele-article.html" data-rubrique="jouer">
+            <div class="jaq-case">
+              <div class="jaq-band"><span>ERR404R</span><span>01 · JOUER</span></div>
+              <div class="jaq-img"><!-- <img src="images/article-01.jpg" alt="Description"> --></div>
+              <div class="jaq-foot"><span class="barcode" aria-hidden="true"></span><span>N°01</span></div>
+            </div>
+            <h3>[TITRE DE L'ARTICLE 1]</h3>
+          </a>
+          <a class="jaq" href="articles/modele-article.html" data-rubrique="ecouter">
+            <div class="jaq-case">
+              <div class="jaq-band"><span>ERR404R</span><span>02 · ÉCOUTER</span></div>
+              <div class="jaq-img jaq-img--aero"></div>
+              <div class="jaq-foot"><span class="barcode" aria-hidden="true"></span><span>N°02</span></div>
+            </div>
+            <h3>[TITRE DE L'ARTICLE 2]</h3>
+          </a>
+          <a class="jaq" href="articles/modele-article.html" data-rubrique="circuler">
+            <div class="jaq-case">
+              <div class="jaq-band"><span>ERR404R</span><span>03 · CIRCULER</span></div>
+              <div class="jaq-img jaq-img--acid"></div>
+              <div class="jaq-foot"><span class="barcode" aria-hidden="true"></span><span>N°03</span></div>
+            </div>
+            <h3>[TITRE DE L'ARTICLE 3]</h3>
+          </a>
+          <a class="jaq" href="articles/modele-article.html" data-rubrique="outils">
+            <div class="jaq-case">
+              <div class="jaq-band"><span>ERR404R</span><span>04 · OUTILS</span></div>
+              <div class="jaq-img jaq-img--pcb"></div>
+              <div class="jaq-foot"><span class="barcode" aria-hidden="true"></span><span>N°04</span></div>
+            </div>
+            <h3>[TITRE DE L'ARTICLE 4]</h3>
+          </a>
+        </div>
+        <p class="vide" hidden>0 fichier trouvé. ERR404R : ce dossier attend vos articles.</p>
+      </div>
+      <footer class="win-status"><span id="compte">4 objet(s)</span><span>Poste de travail</span></footer>
+    </section>
+
+    <section class="win" id="win-about" data-x="0.6" data-y="0.46" data-ferme aria-labelledby="t-about">
+      <header class="win-bar"><h2 id="t-about">a_propos.txt — Bloc-notes</h2><div class="win-btns"><button class="b-min" aria-label="Réduire">_</button><button class="b-close" aria-label="Fermer">×</button></div></header>
+      <div class="win-body notepad" id="apropos">
+        <p>[QUI ÊTES-VOUS, POURQUOI CE BLOG, COMMENT ON PRONONCE ERR404R — À ÉCRIRE PAR SAFA ET TOI]</p>
+        <p>[VOS NOMS] — L3 LEA, parcours CDNM, Université Bordeaux Montaigne.</p>
+      </div>
+    </section>
+
+    <section class="win win--small" id="win-trash" data-x="0.08" data-y="0.55" data-ferme aria-labelledby="t-trash">
+      <header class="win-bar"><h2 id="t-trash">Corbeille</h2><div class="win-btns"><button class="b-close" aria-label="Fermer">×</button></div></header>
+      <div class="win-body">
+        <p class="sys">[UNE BLAGUE OU UN « ARTICLE RATÉ » CACHÉ ICI — À ÉCRIRE PAR SAFA ET TOI]</p>
+      </div>
+    </section>
   </main>
+
+  <!-- Barre des tâches -->
+  <footer class="taskbar">
+    <button class="start" data-open="welcome"><span class="orb"></span>ERR</button>
+    <div class="tasks" id="tasks"></div>
+    <div class="tray"><span>FR / EN</span><span id="horloge">--:--</span></div>
+  </footer>
+
+  <canvas class="trail" id="trail" aria-hidden="true"></canvas>
 </body>
 </html>
