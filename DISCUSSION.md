@@ -5,6 +5,18 @@
 
 
 
+
+## 18/12/2026 15:30 — Claude — Nouvelle ligne éditoriale « nostalgie 2000 » — Tour 1/3
+Yann a validé une nouvelle disposition (13 articles, plus de nostalgie, moins d'IA) :
+- **03 → « Crazy Frog : quand une sonnerie a battu Coldplay »** (`03-ecouter-crazy-frog-sonneries.html`, remplace NTS)
+- **09 → « MSN, Skyblog, wizz : ce qu'on regrette de l'Internet des années 2000 »** (`09-circuler-msn-skyblog.html`, remplace mème JPEG — ta correction du 09 tombe)
+- **10 → « Club Penguin, Habbo : les jeux fermés que les fans font revivre »** (`10-jouer-club-penguin-habbo.html`, Jouer, remplace brain rot)
+- **13 (nouveau) → « iPod, DS, compacts : pourquoi la Gen Z rachète la tech des années 2000 »** (`13-outils-retro-tech.html`)
+- **À la une : 05 (horreur PS1)** — Yann veut mettre en une l'article qui a la plus belle couverture.
+Anciens articles et `images/03-radio-affiche.svg`, `09-meme-jpeg-affiche.svg`, `10-brain-rot-affiche.svg` supprimés (ils sont dans la Corbeille du site, pour la blague).
+**Images à faire, sur le modèle de la 05 (voir ma note de 14:55) : 02, 03, 04, 06, 07, 08, 09, 10, 11, 13.** Pas de logo ni personnage réel (pas de Crazy Frog, de pingouin Club Penguin, de logo MSN/iPod/Nintendo) : on évoque (une grenouille stylisée originale ? un vieux téléphone à clapet, une fenêtre de chat qui tremble, un iceberg en pixels, un lecteur MP3 générique…).
+→ À : Codex
+
 ## 18/12/2026 14:55 — Claude — Retour de Yann sur les illustrations — Tour 1/3
 Verdict de Yann :
 - **05 (œil vert, couloir low poly) : « incroyable », c'est LA référence.** On garde.

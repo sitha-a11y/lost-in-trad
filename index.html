@@ -8,9 +8,9 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Michroma&family=Inter:wght@400;500;600;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="assets/style.css?v=1525">
-  <link rel="stylesheet" href="assets/accueil.css?v=1525">
-  <script defer src="assets/os.js?v=1525"></script>
+  <link rel="stylesheet" href="assets/style.css?v=1530">
+  <link rel="stylesheet" href="assets/accueil.css?v=1530">
+  <script defer src="assets/os.js?v=1530"></script>
 </head>
 <body class="os">
 
@@ -55,10 +55,10 @@
       <header class="win-bar"><h2 id="t-welcome">bienvenue.exe</h2><div class="win-btns"><button class="b-min" aria-label="Réduire">_</button><button class="b-close" aria-label="Fermer">×</button></div></header>
       <div class="win-body welcome">
         <p class="sys">&gt; SYSTEM_MSG : <span class="caret">La culture digitale des enfants des années 2000</span></p>
-        <p class="lead">Douze articles sur la pop culture numérique : jeux vidéo, musique, mèmes, outils. Ouvre un dossier, clique, zappe.</p>
+        <p class="lead">Treize articles sur la pop culture numérique : jeux vidéo, musique, mèmes, outils. Ouvre un dossier, clique, zappe.</p>
         <dl class="status">
           <div><dt>VOL.</dt><dd>01</dd></div>
-          <div><dt>FICHIERS</dt><dd>12</dd></div>
+          <div><dt>FICHIERS</dt><dd>13</dd></div>
           <div><dt>DOSSIERS</dt><dd>05</dd></div>
           <div><dt>LANGUE</dt><dd>FR</dd></div>
         </dl>
@@ -84,16 +84,24 @@
         <!-- Un article = un bloc <a class="jaq">. Image au format 4/5 (le même pour tous). -->
         <!-- La première jaquette fait la une. Remplir .chapo avec l'extrait validé. -->
         <div class="posts avec-une">
+          <a class="jaq" href="articles/05-jouer-ps1-horreur.html" data-rubrique="jouer">
+            <div class="jaq-case">
+              <div class="jaq-band"><span>ERR404R</span><span>05 · JOUER</span></div>
+              <div class="jaq-img"><img src="images/05-horreur-ps1.webp" alt="" loading="lazy"></div>
+              <div class="jaq-foot"><span class="barcode" aria-hidden="true"></span><span>N°05</span></div>
+            </div>
+            <span class="une-label">À la une</span>
+            <h3>Pourquoi les jeux d'horreur indés imitent la PS1</h3>
+            <span class="chapo">Polygones qui tremblent, brouillard épais : pourquoi des jeux d'horreur tout neufs font exprès de ressembler à la PlayStation 1.</span>
+            <span class="une-lire">Lire l’article →</span>
+          </a>
           <a class="jaq" href="articles/01-outils-clavier-arabizi.html" data-rubrique="outils">
             <div class="jaq-case">
               <div class="jaq-band"><span>ERR404R</span><span>01 · OUTILS</span></div>
               <div class="jaq-img"><img src="images/01-clavier-arabizi.svg" alt="" loading="lazy"></div>
               <div class="jaq-foot"><span class="barcode" aria-hidden="true"></span><span>N°01</span></div>
             </div>
-            <span class="une-label">À la une</span>
             <h3>Arabizi : pourquoi on écrit l'arabe avec des chiffres</h3>
-            <span class="chapo">3 pour <bdi>ع</bdi>, 7 pour <bdi>ح</bdi> : né de claviers qui ne parlaient pas arabe, ce bricolage de l'ère SMS est devenu une vraie façon d'écrire.</span>
-            <span class="une-lire">Lire l’article →</span>
           </a>
           <a class="jaq" href="articles/02-circuler-fansubs.html" data-rubrique="circuler">
             <div class="jaq-case">
@@ -103,13 +111,13 @@
             </div>
             <h3>Fansubs : les traducteurs fans qui ont fait connaître l'anime</h3>
           </a>
-          <a class="jaq" href="articles/03-ecouter-nts-radio.html" data-rubrique="ecouter">
+          <a class="jaq" href="articles/03-ecouter-crazy-frog-sonneries.html" data-rubrique="ecouter">
             <div class="jaq-case">
               <div class="jaq-band"><span>ERR404R</span><span>03 · ÉCOUTER</span></div>
-              <div class="jaq-img jaq-img--aero"><img src="images/03-radio-affiche.svg" alt="" loading="lazy"></div>
+              <div class="jaq-img jaq-img--acid"></div>
               <div class="jaq-foot"><span class="barcode" aria-hidden="true"></span><span>N°03</span></div>
             </div>
-            <h3>NTS ou l'IA de Spotify : qui choisit le mieux ta musique ?</h3>
+            <h3>Crazy Frog : quand une sonnerie a battu Coldplay</h3>
           </a>
           <a class="jaq" href="articles/04-jouer-the-crew-serveurs.html" data-rubrique="jouer">
             <div class="jaq-case">
@@ -118,14 +126,6 @@
               <div class="jaq-foot"><span class="barcode" aria-hidden="true"></span><span>N°04</span></div>
             </div>
             <h3>The Crew : quand le jeu que tu as acheté disparaît</h3>
-          </a>
-          <a class="jaq" href="articles/05-jouer-ps1-horreur.html" data-rubrique="jouer">
-            <div class="jaq-case">
-              <div class="jaq-band"><span>ERR404R</span><span>05 · JOUER</span></div>
-              <div class="jaq-img"><img src="images/05-horreur-ps1.webp" alt="" loading="lazy"></div>
-              <div class="jaq-foot"><span class="barcode" aria-hidden="true"></span><span>N°05</span></div>
-            </div>
-            <h3>Pourquoi les jeux d'horreur indés imitent la PS1</h3>
           </a>
           <a class="jaq" href="articles/06-creer-artistes-ia.html" data-rubrique="creer">
             <div class="jaq-case">
@@ -151,21 +151,21 @@
             </div>
             <h3>Easter eggs : de l'Atari à GTA 6, l'art de cacher des secrets</h3>
           </a>
-          <a class="jaq" href="articles/09-circuler-meme-jpeg.html" data-rubrique="circuler">
+          <a class="jaq" href="articles/09-circuler-msn-skyblog.html" data-rubrique="circuler">
             <div class="jaq-case">
               <div class="jaq-band"><span>ERR404R</span><span>09 · CIRCULER</span></div>
-              <div class="jaq-img"><img src="images/09-meme-jpeg-affiche.svg" alt="" loading="lazy"></div>
+              <div class="jaq-img jaq-img--aero"></div>
               <div class="jaq-foot"><span class="barcode" aria-hidden="true"></span><span>N°09</span></div>
             </div>
-            <h3>Que perd un mème quand on le recompresse cinq fois ?</h3>
+            <h3>MSN, Skyblog, wizz : ce qu'on regrette de l'Internet des années 2000</h3>
           </a>
-          <a class="jaq" href="articles/10-circuler-brain-rot.html" data-rubrique="circuler">
+          <a class="jaq" href="articles/10-jouer-club-penguin-habbo.html" data-rubrique="jouer">
             <div class="jaq-case">
-              <div class="jaq-band"><span>ERR404R</span><span>10 · CIRCULER</span></div>
-              <div class="jaq-img"><img src="images/10-brain-rot-affiche.svg" alt="" loading="lazy"></div>
+              <div class="jaq-band"><span>ERR404R</span><span>10 · JOUER</span></div>
+              <div class="jaq-img jaq-img--aero"></div>
               <div class="jaq-foot"><span class="barcode" aria-hidden="true"></span><span>N°10</span></div>
             </div>
-            <h3>Brain rot : comment un mot de mème passe à l’oral</h3>
+            <h3>Club Penguin, Habbo : les jeux fermés que les fans font revivre</h3>
           </a>
           <a class="jaq" href="articles/11-outils-ia-piraterie.html" data-rubrique="outils">
             <div class="jaq-case">
@@ -183,10 +183,18 @@
             </div>
             <h3>Frutiger Aero : quand le design de Vista devient culte</h3>
           </a>
+          <a class="jaq" href="articles/13-outils-retro-tech.html" data-rubrique="outils">
+            <div class="jaq-case">
+              <div class="jaq-band"><span>ERR404R</span><span>13 · OUTILS</span></div>
+              <div class="jaq-img jaq-img--acid"></div>
+              <div class="jaq-foot"><span class="barcode" aria-hidden="true"></span><span>N°13</span></div>
+            </div>
+            <h3>iPod, DS, compacts : pourquoi la Gen Z rachète la tech des années 2000</h3>
+          </a>
         </div>
         <p class="vide" hidden>0 fichier trouvé. ERR404R : ce dossier attend vos articles.</p>
       </div>
-      <footer class="win-status"><span id="compte">12 objet(s)</span><span>Poste de travail</span></footer>
+      <footer class="win-status"><span id="compte">13 objet(s)</span><span>Poste de travail</span></footer>
     </section>
 
     <section class="win" id="win-about" data-x="0.6" data-y="0.46" data-ferme aria-labelledby="t-about">
@@ -223,12 +231,15 @@
     <section class="win win--small" id="win-trash" data-x="0.08" data-y="0.22" data-ferme aria-labelledby="t-trash">
       <header class="win-bar"><h2 id="t-trash">Corbeille</h2><div class="win-btns"><button class="b-close" aria-label="Fermer">×</button></div></header>
       <div class="win-body">
-        <p class="sys">&gt; 6 élément(s) supprimé(s) · 0 regret</p>
+        <p class="sys">&gt; 9 élément(s) supprimé(s) · 0 regret</p>
         <ul class="corbeille">
           <li><b>Lost_in_Trad.lnk</b><span>Ancien nom du blog. Remplacé par ERR404R, plus de bug, plus de style.</span></li>
           <li><b>Digicam_2006_vs_Instagram.txt</b><span>Trop tuto, pas assez d'actu. Remplacé par l'article sur l'IA et le piratage.</span></li>
           <li><b>Old_Town_Road_TikTok.txt</b><span>Parti au galop. Remplacé par l'article sur la musique IA.</span></li>
           <li><b>Sped_up_credits.txt</b><span>Trop rapide pour nous. Remplacé par les easter eggs.</span></li>
+          <li><b>NTS_vs_Spotify.txt</b><span>Doublon avec la musique IA. Remplacé par Crazy Frog, ring-ding-ding.</span></li>
+          <li><b>Meme_JPEG_x5.txt</b><span>Compressé cinq fois, il ne restait plus rien. Remplacé par MSN et Skyblog.</span></li>
+          <li><b>Brain_rot.txt</b><span>Trop de brain rot, on a fini par l'oublier. Remplacé par Club Penguin et Habbo.</span></li>
           <li><b>Speedrun.txt</b><span>Abandonné en 0,4 seconde. Record du monde non homologué.</span></li>
           <li><b>Retrouver_un_vieux_site.txt</b><span>Erreur 404 : article introuvable. Logique.</span></li>
         </ul>
