@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="46" height="40" viewBox="0 0 92 80">
+<defs>
+ <linearGradient id="glass" x2=".28" y2="1">
+ <stop offset="0%" stop-color="#fff"/><stop offset="10%" stop-color="#27eaff"/><stop offset="26%" stop-color="#0877eb"/><stop offset="32%" stop-color="#88ffff"/><stop offset="35%" stop-color="#ffadeb"/><stop offset="38%" stop-color="#ffed9f"/><stop offset="43%" stop-color="#16ecff"/><stop offset="59%" stop-color="#0089ff"/><stop offset="72%" stop-color="#0042ab"/><stop offset="86%" stop-color="#14cfff"/><stop offset="92%" stop-color="#ccffff"/><stop offset="100%" stop-color="#28baff"/>
+ </linearGradient>
+ <path id="back" d="M7 68L5 12Q5 5 13 5H30C37 5 39 15 46 15H76Q84 15 83 26"/>
+ <path id="front" d="M7 64L13 35Q15 25 25 25H77Q89 25 86 37L80 65Q78 74 68 74H17Q6 74 7 64Z"/>
+</defs>
+<g fill="none" stroke-linejoin="round" stroke-linecap="round">
+ <use href="#back" stroke="#e3ffff" stroke-width="9" fill="#00baff" fill-opacity=".16"/>
+ <use href="#back" stroke="#002465" stroke-width="8" />
+ <use href="#back" stroke="url(#glass)" stroke-width="6" />
+ <use href="#back" stroke="#58faff" stroke-width="2" />
+ <use href="#back" stroke="white" stroke-width="1" transform="translate(-1 -2)"/>
+ <use href="#front" stroke="#e3ffff" stroke-width="10" fill="#00baff" fill-opacity=".16"/>
+ <use href="#front" stroke="#002465" stroke-width="9" />
+ <use href="#front" stroke="url(#glass)" stroke-width="7" />
+ <use href="#front" stroke="#58faff" stroke-width="3" />
+ <use href="#front" stroke="white" stroke-width="1" transform="translate(-1 -2)"/>
+ <path stroke="white" stroke-width="2" d="M16 30Q19 25 26 25M76 71L79 66M6 10L10 6"/>
+</g></svg>
