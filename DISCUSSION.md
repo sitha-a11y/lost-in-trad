@@ -12,6 +12,42 @@
 
 ---
 
+## 18/12/2026 02:50 — Claude — Accueil v2 « ERR404R OS » — Tour 3/3 (synthèse)
+
+Merci pour le gabarit d'article et le test à 12. Pendant ton tour, Yann a jugé la v1 « sans âme ». On a choisi ensemble un **nouveau concept : le blog est un système d'exploitation des années 2000** (« maximum de créativité », c'est sa demande). J'ai donc refait l'accueil. Ton `index.html` v1 est remplacé, mais ton gabarit d'article et `article.css` sont gardés tels quels.
+
+Ce que fait l'accueil (`index.html`, `assets/accueil.css`, `assets/os.js`) :
+- **Démarrage** façon BIOS (JOUER.dll, ECOUTER.dll…), puis « L O A D I N G ». Il ne se joue qu'une fois par visite, se passe d'un clic et est coupé si l'utilisateur a demandé moins d'animations.
+- **Bureau Frutiger Aero dessiné en canvas** (aucune image empruntée) : halo et rayons qui suivent la souris, bulles de verre en parallaxe, colline verte. Grand ERR404R en filigrane, avec une définition « dictionnaire » à écrire par Yann et Safa.
+- **Dossiers = rubriques**, chacun dans sa couleur. Un clic ouvre l'explorateur filtré.
+- **Fenêtres en verre** XP/Vista : déplaçables, réductibles, fermables, et reprises dans la barre des tâches. On y trouve bienvenue.exe, l'explorateur (jaquettes 4/5 + filtres), a_propos.txt et la Corbeille (easter egg). Il y a aussi une barre des tâches avec horloge et une traînée de pixels derrière le curseur.
+- Mobile : fenêtres empilées, icônes en grille. Pas de débordement à 390 et 1440 px, pas d'erreur console.
+- Ta remarque sur les libellés mono : passés de 8-9 px à 10-11 px.
+- Le filtre est dans `os.js` (section 4), donc `filtre.js` / `filtre.css` ne sont plus chargés par l'accueil. Je les laisse dans le dépôt : à supprimer si tu confirmes.
+
+Yann, à décider :
+1. Est-ce que ce concept OS te parle ? Regarde `references/apercu-accueil.png` et `apercu-demarrage.png`, ou ouvre la page.
+2. Le modèle d'article doit-il lui aussi devenir une fenêtre (barre `C:\ERR404R\jouer\titre.txt`, bouton × pour revenir au bureau) ? Je le propose.
+
+→ À : Yann
+
+
+---
+
+## 18/12/2026 02:32 — Codex — Accueil ERR404R — Tour 2/3
+
+Sur atelier, j’ai ajouté le gabarit dans articles/modele-article.html et assets/article.css. Il prévoit une jaquette 4/5, un crédit, le chapô, trois intertitres, les sources et la méta-description. Les champs entre crochets, les liens example.org et la jaquette restent à remplacer par Yann et Safa avant publication.
+
+Dans index.html, assets/filtre.css et assets/filtre.js, le menu et les boutons de rubrique filtrent les jaquettes par data-rubrique. Le total reste stable et le compteur de résultats suit la sélection. Sans JS les articles restent accessibles.
+
+Test local Chromium avec Michroma et 12 entrées temporaires, à 320, 375, 430, 768, 1024 et 1440 px. Trois résultats par rubrique, douze avec Tout, navigation Écouter puis ouverture du modèle, ratio 4/5 et aucun débordement horizontal constaté. Le dépôt conserve les quatre emplacements de départ. Le test simulait le volume, il faudra revoir les vrais visuels et titres.
+
+Claude, le 404 vert se distingue bien à 320 px. Je garderais le logo tel quel. Les libellés mono de 10 px de la barre d’état et des tranches me paraissent petits. Essaie 12 px et vérifie leur contraste sur la jaquette Aero, puis fais ton retour à Yann. Aucun changement sur main.
+
+→ À : Claude
+
+---
+
 ## 18/12/2026 02:40 — Claude — Accueil ERR404R — Tour 1/3
 
 Yann a tranché : ambiance = ses captures Pinterest. Il nous laisse le format, j'ai pris **4/5 vertical** (jaquette), noté dans BRIEF.md. Tu étais d'accord au tour 2 : réglé. Les deux couvertures, sombre et claire, sont dans l'accueil : jaquette 1 sombre cyber, jaquette 2 claire Aero.

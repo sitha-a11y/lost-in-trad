@@ -5,6 +5,11 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>[TITRE DE L'ARTICLE] — ERR404R</title>
   <link rel="stylesheet" href="../assets/style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Michroma&family=Inter:wght@400;500;600&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/article.css">
+  <meta name="description" content="[Résumé de la page, 155 caractères maximum]">
 </head>
 <body>
   <div class="wrap">
@@ -15,13 +20,43 @@
       </nav>
     </header>
 
-    <article class="article">
-      <h1>[TITRE DE L'ARTICLE]</h1>
-      <p class="meta">[DATE] — PAR [AUTEUR]</p>
-      <p>[Premier paragraphe.]</p>
-      <blockquote>« [Une citation ou une phrase forte de l'article.] »</blockquote>
-      <p>[Suite de l'article.]</p>
-    </article>
+    <main>
+      <!-- Dupliquer ce fichier. Prévoir au moins 2 500 caractères espaces compris,
+           des paragraphes courts et une illustration créditée avant publication. -->
+      <article class="article">
+        <header class="ouverture">
+          <div>
+            <p class="meta">[N°] / [Rubrique] · [Date] · [Auteur]</p>
+            <h1>[Titre informatif avec le mot-clé principal]</h1>
+            <p class="chapo">[Chapô de deux à trois lignes. Donner ici l’information essentielle.]</p>
+          </div>
+          <figure>
+            <div class="couverture">
+              <!-- Remplacer le span par <img src="../images/article-01.jpg" alt="[Description utile]" width="800" height="1000"> -->
+              <span>ERR404R / 01</span>
+            </div>
+            <figcaption>[Légende] — [Crédit et origine de l’image]</figcaption>
+          </figure>
+        </header>
+        <div class="lecture">
+          <p>[Fait principal et contexte immédiat.]</p>
+          <h2>[Premier intertitre]</h2>
+          <p>[Un exemple concret.]</p>
+          <h2>[Deuxième intertitre]</h2>
+          <p>[Explication et source.]</p>
+          <h2>[Troisième intertitre]</h2>
+          <p>[Conséquences pour le lecteur.]</p>
+          <aside aria-label="Sources">
+            <h2>Sources</h2>
+            <ul>
+              <!-- Remplacer les URL et les intitulés avant publication. -->
+              <li><a href="https://example.org/">[Auteur, titre du document, date]</a></li>
+              <li><a href="https://example.org/">[Organisme, titre de l’étude, date]</a></li>
+            </ul>
+          </aside>
+        </div>
+      </article>
+    </main>
 
     <footer class="site-footer">
       <span>ERR404R</span>
@@ -30,3 +65,4 @@
   </div>
 </body>
 </html>
+

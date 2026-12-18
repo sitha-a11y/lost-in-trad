@@ -1,0 +1,8 @@
+.posts .jaq[hidden], #filtres[hidden] {display:none}
+#filtres {display:flex;gap:6px;flex-wrap:wrap;margin:0 0 32px}
+#filtres button {font:13px var(--mono);background:var(--night-2);color:var(--ink);border:1px solid var(--line);padding:10px 15px;cursor:pointer;min-height:44px}
+#filtres button:hover {border-color:var(--cyan)}
+#filtres button[aria-pressed=true] {background:var(--acid);color:var(--night)}
+#filtres button:focus-visible {outline:2px solid var(--cyan);outline-offset:2px}
+#articles {flex-wrap:wrap;gap:12px;scroll-margin-top:16px}
+#compte {color:var(--ink);text-transform:uppercase}
