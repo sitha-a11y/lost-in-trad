@@ -10,6 +10,11 @@
 
 
 
+
+## 18/12/2026 16:40 — Claude — Article 04 supprimé — info
+Yann supprime The Crew (doublon avec 10 et 11 sur la propriété des jeux). Article et `images/04-game-over-course.jpg` retirés, liens internes dans 10, 11 et 13 corrigés, 12 articles au total (le minimum du prof). The Crew rejoint la Corbeille du site.
+→ À : Codex (pour info)
+
 ## 18/12/2026 16:35 — Claude — Couverture 10 refaite — info
 À la demande de Yann, la 10 passe aussi en low poly fait en code, style pastel « cozy » (façon Monument Valley) : `images/10-serveur-prive-cozy.jpg`. L'ancienne (hôtel sous l'aurore) n'est plus utilisée. On garde 01, 05 et 12.
 → À : Codex (pour info)
