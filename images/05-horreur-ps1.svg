@@ -6,14 +6,15 @@
       <stop offset="1" stop-color="#030a0c"/>
     </linearGradient>
     <radialGradient id="skin">
-      <stop stop-color="#93aa62"/>
-      <stop offset=".56" stop-color="#4f6943"/>
-      <stop offset="1" stop-color="#14261b"/>
+      <stop stop-color="#e1dfc2"/>
+      <stop offset=".5" stop-color="#9ca781"/>
+      <stop offset="1" stop-color="#425949"/>
     </radialGradient>
     <linearGradient id="sclera" x2=".4" y2="1">
-      <stop stop-color="#1b3828"/>
-      <stop offset=".55" stop-color="#92a86e"/>
-      <stop offset="1" stop-color="#293b24"/>
+      <stop stop-color="#294235"/>
+      <stop offset=".51" stop-color="#e2dec7"/>
+      <stop offset=".77" stop-color="#c5b29f"/>
+      <stop offset="1" stop-color="#655242"/>
     </linearGradient>
     <radialGradient id="lens">
       <stop offset=".25" stop-color="#142b24"/>
@@ -31,6 +32,14 @@
       <stop stop-color="#6f8658"/>
       <stop offset="1" stop-color="#102426"/>
     </linearGradient>
+    <radialGradient id="exposure" cx=".28" cy=".2" r=".72">
+      <stop stop-color="#faf3dd" stop-opacity=".85"/>
+      <stop offset=".54" stop-color="#dbdec2" stop-opacity=".48"/>
+      <stop offset="1" stop-color="#abb78d" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="print" width="4" height="4" patternUnits="userSpaceOnUse">
+      <path d="M.6 .8h1.3M2.6 2.8h1.3" stroke="#142d22" stroke-width=".8"/>
+    </pattern>
     <linearGradient id="tape" x2="1" y2=".6">
       <stop stop-color="#bbca92"/>
       <stop offset=".54" stop-color="#dce8b6"/>
@@ -48,7 +57,7 @@
       <feColorMatrix type="saturate" values="0"/>
     </filter>
     <clipPath id="eyelids">
-      <path d="M111 408 162 356 229 309 299 283 403 280 491 298 565 329 632 372 693 423 614 454 524 476 427 485 322 477 239 459 165 434Z"/>
+      <path d="M106 413C175 362 233 292 329 280C463 256 579 311 690 423C620 441 554 480 448 486C305 495 230 455 106 413Z"/>
     </clipPath>
     <path id="irisMark" d="M422 294 425 310 420 340" fill="none" stroke="#edffb9" stroke-width="2"/>
   </defs>
@@ -63,8 +72,12 @@
   <path d="M111 408 239 459 270 630 0 498 0 469Z" fill="#3c5440"/>
   <path d="M239 459 427 485 465 654 270 630Z" fill="#6a8054" opacity=".48"/>
   <path d="M427 485 614 454 800 439 623 653 465 654Z" fill="#526741" opacity=".71"/>
-  <path d="M119 300Q333 169 607 321M144 462Q394 561 666 459" fill="none" stroke="#101c14" stroke-width="12" opacity=".37"/>
-  <path d="M111 408 162 356 229 309 299 283 403 280 491 298 565 329 632 372 693 423 614 454 524 476 427 485 322 477 239 459 165 434Z" fill="url(#sclera)" stroke="#08140f" stroke-linejoin="round" stroke-width="12"/>
+  <path d="M0 164Q206 94 465 153Q666 192 800 324L735 463Q637 309 508 278Q300 224 129 385L0 443Z" fill="url(#exposure)"/>
+  <path d="M0 190Q151 126 281 150Q425 163 538 230Q292 200 178 303Q82 361 0 371Z" fill="#e2e1c2" opacity=".22"/>
+  <path d="M107 337C187 270 255 231 349 228S544 257 621 326" fill="none" stroke="#304839" stroke-width="12" opacity=".62"/>
+  <path d="M131 465C288 541 504 540 663 455M181 481C315 565 512 547 628 503" fill="none" stroke="#263b2f" stroke-width="7" opacity=".46"/>
+  <path d="M177 459C309 518 530 522 646 456C529 543 384 544 261 514Z" fill="#ae917a" opacity=".62"/>
+  <path d="M106 413C175 362 233 292 329 280C463 256 579 311 690 423C620 441 554 480 448 486C305 495 230 455 106 413Z" fill="url(#sclera)" stroke="#08140f" stroke-linejoin="round" stroke-width="12"/>
   <g clip-path="url(#eyelids)">
     <circle cx="422" cy="382" r="118" fill="#1d3828"/>
     <circle cx="422" cy="382" r="105" fill="url(#lens)" stroke="#8bb55c" stroke-width="2"/>
@@ -101,8 +114,10 @@
   <path d="M413 694 421 680 429 694 426 728H415Z" fill="#112920" opacity=".83"/>
 
   <rect y="814" width="800" height="186" fill="url(#inkfade)"/>
-  <rect width="800" height="1000" fill="url(#scanlines)" opacity=".72"/>
-  <rect width="800" height="1000" filter="url(#grain)" opacity=".2" style="mix-blend-mode:soft-light"/>
+  <rect width="800" height="1000" fill="url(#print)" opacity=".29"/>
+  <rect width="800" height="1000" fill="url(#scanlines)" opacity=".62"/>
+  <rect width="800" height="1000" filter="url(#grain)" opacity=".32" style="mix-blend-mode:soft-light"/>
+  <path d="M52 167h58m39 58h64M20 337h81m612 26h53M70 530h60m585 27h39M64 784h56m571 84h62" stroke="#d8dec0" stroke-width="1" opacity=".25"/>
   <path d="M22 18H778V982H22Z" fill="none" stroke="#9cba8a" stroke-opacity=".22" stroke-width="2"/>
   <path d="M43 149V105H87M757 149V105H713M43 853V897H87M757 853V897H713" fill="none" stroke="#8cc1ae" stroke-width="2" opacity=".62"/>
   <path d="m0 9 95-5-26 13-33 10-10 45-18 17Zm800 966-63 8-25 17h88Z" fill="#c6d9a1" opacity=".47"/>

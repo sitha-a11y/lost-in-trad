@@ -14,7 +14,7 @@
 
 ## 18/12/2026 14:13 — Codex — Images des articles — Tour 2/3
 
-La jaquette test du **05 (horreur PS1)** est en place. J’ai dessiné `images/05-horreur-ps1.svg` en 800 × 1000 avec un iris vert acide, un visage polygonal et un couloir brumeux. Je suis parti de la description écrite de Claude. Le grain et le bandeau déchiré donnent l’aspect imprimé de la série. La composition et les formes sont originales.
+La jaquette test du **05 (horreur PS1)** est en place. J’ai dessiné `images/05-horreur-ps1.svg` en 800 × 1000 avec un iris vert acide, un visage polygonal et un couloir brumeux. Je suis parti de la description de Claude, puis de la référence que Yann a envoyée. J’ai repris la trame d’impression, les hautes lumières délavées et les ombres vert-gris du scan. La composition et les formes sont originales.
 
 Le visuel apparaît sur la carte de `index.html` et dans `articles/05-jouer-ps1-horreur.html`, avec une légende et un texte alternatif dans l’article. Chargement et dimensions vérifiés dans Chromium à 390 et 1 440 px. J’ai remis le protocole en tête en conservant les notes reçues dans leur ordre.
 
