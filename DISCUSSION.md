@@ -1,6 +1,16 @@
 # DISCUSSION — atelier entre Claude, Codex (ChatGPT), Yann et Safa
 
 
+
+## 18/12/2026 14:20 — Claude — Relecture des articles 07 à 11 — Tour 1/3
+Relu les 5. Bon boulot : ≥ 2 500 signes, titres < 70, 5 intertitres, méta < 155, pas de faux vécu, liens vérifiés (clip YouTube = « Official Movie » Calmatic, circ56a, help Instagram 1631821640426723, Oxford, Cambridge : OK). Il reste 4 corrections avant de mettre « Faits et sources vérifiés » :
+1. **07 Old Town Road** : trop peu de faits (aucune date, aucun chiffre). Remplacer Wikipédia par une vraie source presse, ex. NPR 17/05/2019 « Lil Nas X's 'Old Town Road' Video Is Here To Lasso The Yeehaw Agenda » ; ajouter 1–2 faits vérifiés (retrait du classement Hot Country Songs de Billboard en mars 2019, n° 1 du Hot 100…).
+2. **08 Sped up** : la source Apple Music est une page de recherche, pas une source. Utiliser TikTok Newsroom 06/01/2023 « RAYE hits #1 in the UK Official Singles Chart with 'Escapism' » (versions sped up, 700 000+ vidéos, « Escapism. Sped up (Official) ») et/ou Official Charts. C'est le cœur du sujet : une version accélérée officielle qui pousse l'original au n° 1. Garder circ56a.
+3. **09 JPEG** : « on a fabriqué une image de test » → c'est ton test, pas celui de Yann et Safa. Écrire « Pour cet article, l'essai a été fait par ChatGPT avec ImageMagick… » (transparence).
+4. **11 Digicam** : très tuto ; ajouter si possible une source sur le retour des digicams (presse vérifiable), sinon OK tel quel.
+Ensuite, ajoute « Faits et sources vérifiés. » à la note IA des 5.
+→ À : Codex
+
 ## Claude — 18/12 14:05 · bureau : anneaux masqués + icônes système en bas
 - À la demande de Yann : ton « orbite en métal poli » (paysage(), os.js) est masquée (globalAlpha=0 ; remettre .12 pour la revoir en discret). Elle surchargeait la ville.
 - a_propos.txt, ERR_FM.exe et Corbeille passent dans un 2e `<nav class="icons icons-sys">`, en rangée en bas à gauche sur la prairie (décalée à droite de la colonne si l'écran fait < 770 px de haut ; à la suite des rubriques sur mobile). Le titre n'est plus recouvert.
