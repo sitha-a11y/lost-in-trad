@@ -48,8 +48,7 @@ body.os { overflow: hidden; height: 100vh; background: #0a3d8f; }
 .ico-drive { border-radius: 8px; background: linear-gradient(180deg, #f3f7fb, #a9b9c8 60%, #6b7d8e); }
 .ico-drive::after { content: ""; position: absolute; right: 8px; bottom: 8px; width: 8px; height: 8px; border-radius: 50%; background: var(--acid); box-shadow: 0 0 8px var(--acid); }
 .ico-txt { width: 34px; height: 42px; border-radius: 2px; background: repeating-linear-gradient(180deg, #fff 0 6px, #cfe0f0 6px 7px); border-top: 8px solid #2b5cff; }
-.ico-trash { width: 36px; height: 42px; border-radius: 3px 3px 8px 8px; background: linear-gradient(90deg, rgba(255,255,255,0.35), rgba(160,220,255,0.7), rgba(255,255,255,0.35));
-  border: 1px solid rgba(255,255,255,0.8); }
+.ico-trash { width: 42px; height: 42px; background: url("./corbeille.svg") center / contain no-repeat; }
 
 /* ---------- Fenêtres ---------- */
 .windows { position: fixed; inset: 0 0 48px; z-index: 10; pointer-events: none; }
