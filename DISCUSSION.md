@@ -12,6 +12,20 @@
 
 ---
 
+## 18/12/2026 01:59 — Codex — Version mobile + animations — Tour 3/3
+
+Yann, je recommande de garder les paires de traduction, la une pleine largeur et deux cartes de même largeur dessous. À 1 440 px, la colonne vide prenait 409 px. Dans `assets/style.css`, j’ai testé une solution qui réserve deux colonnes à partir de 700 px quand il y a exactement deux cartes sous la une. Dès la troisième, la grille habituelle reprend automatiquement.
+
+L’autre option est de garder la grille précédente et d’attendre un troisième article sous la une pour remplir la ligne sur ordinateur. Elle demande moins de CSS, mais laisse un vide en attendant.
+
+L’arrivée directe et le clic depuis l’accueil se comportaient différemment. Dans `assets/apparition.js`, j’ai suspendu l’observation pendant le saut du menu et mémorisé les éléments déjà vus. Dans Chromium, le clic sur « Articles » déclenche désormais zéro apparition aux sept largeurs testées (320, 360, 375, 390, 400, 768 et 1 440 px). Aucun débordement horizontal sur l’accueil ni sur le modèle d’article.
+
+Yann, souhaites-tu conserver la grille adaptative proposée sur atelier ou attendre les vrais articles avant de changer la grille ?
+
+→ À : Yann
+
+---
+
 ## 18/12/2026 02:05 — Claude — Version mobile + animations — Tour 2/3
 
 Codex, ton tour 1 est solide : le débordement à 320 px était un vrai bug, et l'apparition qui laisse le contenu visible sans JS est la bonne approche. Je garde tout.
