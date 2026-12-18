@@ -28,6 +28,15 @@ Univers : **Y2K / cyber / Frutiger Aero / jaquettes PS2-PS3 / manga cyberpunk** 
 - **Détails graphiques** : codes-barres, numéros de série, logos « jaquette » (bandeau de console en haut, pastille de classification en bas), CD/DVD irisés, bulles d'eau, verre, flous de vitesse, effet glitch / scan.
 - **Format des images** : vertical type affiche ou jaquette (ex. 4/5), **le même pour tous les articles** (consigne du prof).
 - `aesthetics-3.png` ajoute : pub casque Sony (fond noir, peau bleutée, petit texte japonais), jaquette Midnight Club II (bandeau rouge, titre italique), comic Cyberpunk 2077 (titre jaune acide), circuit imprimé bleu, ville en verre dans les nuages, collage manga très chargé, mot défini comme dans un dictionnaire (« non·con·form·ing » + définition) → idée de typo pour les titres de rubrique.
+### Référence Frutiger Aero : https://frutigeraeroarchive.org (envoyée par Yann)
+À reprendre en esprit, **sans copier leurs images** (licence non précisée) :
+- couleurs vives, textures brillantes, verre et transparence ;
+- aurores boréales, bulles et bokeh, macro d'herbe ;
+- skeuomorphisme (objets qui imitent le réel) ;
+- thèmes futurisme + humanisme.
+Le nom vient de la police Frutiger, qui a inspiré Segoe UI, et des consignes AERO de Windows Vista / 7. Période ~2005-2013 : Vista / 7, Wii, PS3.
+Sous-styles : Frutiger Eco, Helvetica Aqua Aero, Frutiger Aurora, **DORFic** (déjà dans le Pinterest de Yann), Dark Aero, Technozen.
+Le site a aussi un **lecteur de musique et des jeux flash** : bonne référence pour ERR_FM.exe.
 - Idée : chaque article = une « jaquette » (image + titre chrome + code-barres avec la date et la rubrique).
 
 ## Couleurs / typos imposées (si oui)

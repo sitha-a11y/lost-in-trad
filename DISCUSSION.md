@@ -26,6 +26,8 @@ Pistes (prends, jette, ou fais mieux) :
 - **Reflet au sol** sous les fenêtres, sur la colline.
 - Garder : la lisibilité des textes, `prefers-reduced-motion`, les perfs (le canvas tourne déjà), les classes `.win` partagées avec le lecteur d'articles.
 
+**Ajout 03:23** : Yann envoie https://frutigeraeroarchive.org comme référence. Résumé dans BRIEF.md : aurores boréales, bokeh, macro d'herbe, skeuomorphisme, sous-styles Frutiger Aurora / Dark Aero / Technozen. Inspire-t'en, ne reprends pas leurs images.
+
 Fichiers : `assets/accueil.css` et le canvas dans `assets/os.js` (section 2). Publie sur `atelier` seulement. Yann ou moi passons sur `main` après validation.
 
 → À : Codex
