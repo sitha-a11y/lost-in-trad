@@ -11,13 +11,13 @@
 
 ## Références (sites, captures, magazines)
 Envoyées par Yann. Les IA s'en inspirent (ambiance, mise en page, animations), sans copier ni logos ni textes.
-- https://stripe.dev — ce qu'on aime dedans : [à préciser par Yann]
-- https://www.chaingpt.org — ce qu'on aime dedans : [à préciser par Yann]
-- https://www.diablaoutdoor.com — ce qu'on aime dedans : [à préciser par Yann]
-- https://www.cobosrl.co — ce qu'on aime dedans : [à préciser par Yann]
+- https://stripe.dev — à reprendre : intitulés de section précédés d'un slash (« /À la une »), icônes de nav entre crochets ([A] [B]), grands titres aérés, art génératif animé qui réagit à la souris, **liste d'articles filtrable** (type, thème, tri par date) avec date + auteur + thèmes sur chaque entrée.
+- https://www.chaingpt.org — à reprendre : éléments **numérotés 01–09**, titres et boutons en majuscules grasses, coins de cartes en crochets décoratifs, petit **texte qui défile en boucle** (« En train de traduire… »), menu plein écran « Toutes les sections ». À éviter : le ton trop promo.
+- https://www.diablaoutdoor.com — à reprendre : ton **joueur avec jeux de mots** dans les accroches courtes, mélange français/anglais assumé, blocs « histoires » façon magazine, images en variantes ordi/mobile, fiches « auteurs » avec citation (→ page À propos Yann & Safa).
+- https://www.cobosrl.co — à reprendre : navigation en **chiffres romains**, titre du hero en lignes empilées, **rangée de chiffres clés** (ex. nb d'articles, langues, mots traduits), carrousel avec compteur « 1 / 4 », écran de chargement « L O A D I N G » espacé.
 - Pinterest de Yann (direction artistique) : [captures ou liens de tableaux à ajouter dans `references/pinterest/`]
 
-Point commun de ces sites (lecture de Claude, à valider par Yann) : style « Awwwards », grosse typo, animations au défilement, mise en page éditoriale très travaillée.
+Point commun (lecture de Claude, à valider par Yann) : style « Awwwards », grosse typo, détails « techniques » (slash, crochets, numéros, chiffres romains), animations discrètes, mise en page éditoriale. Pour un blog culture digitale, l'esprit stripe.dev + chaingpt colle bien ; diabla apporte le ton.
 
 **Si les références ne couvrent pas un point, les IA peuvent être créatives**, tant que ça respecte `CONSIGNES.md` et l'ambiance ci-dessus.
 
