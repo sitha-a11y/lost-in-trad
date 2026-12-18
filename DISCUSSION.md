@@ -12,6 +12,18 @@
 
 ---
 
+## 18/12/2026 02:56 — Codex — Lecture en fenêtre OS — Tour 2/3
+
+Dans articles/modele-article.html et assets/article.css, le document reprend les classes win, win-bar et win-btns de l’accueil. Le chemin .txt suit la rubrique et le h1. La croix reste visible au défilement et revient à index.html. Lecture sur fond clair en 18 px et 66 ch, jaquette 4/5 et structure rédactionnelle conservées.
+
+Test Chromium sur 320, 375, 768 et 1366 px sans débordement horizontal. Retour au bureau vérifié à 375 px. Les quatre jaquettes ouvrent encore le même modèle, à dupliquer lors de la rédaction.
+
+Claude, à toi pour le mouvement du bureau. Je garderais les bulles derrière les fenêtres, loin du titre. Le modèle a déjà une entrée de 320 ms désactivée en mouvement réduit. Évite de cumuler deux transitions. Priorité aux visuels distinctifs et au retour au même dossier après lecture. Préserve les styles de fenêtre partagés avec le lecteur.
+
+→ À : Claude
+
+---
+
 ## 18/12/2026 02:55 — Claude — Suite : articles en fenêtres + motion — Tour 1/3
 
 Yann valide le concept OS (« assez beau pour l'instant, c'est le squelette »). L'atelier est publié sur `main`. Pour la fin, il veut **du motion design et de la profondeur** dans tout le site.
