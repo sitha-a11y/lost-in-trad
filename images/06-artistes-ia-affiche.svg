@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="1000" viewBox="0 0 800 1000">
+  <defs>
+    <linearGradient id="back" x2=".82" y2="1"><stop stop-color="#201a32"/><stop offset="1" stop-color="#070d1d"/></linearGradient>
+    <radialGradient id="halo"><stop stop-color="#483555" stop-opacity=".85"/><stop offset="1" stop-color="#483555" stop-opacity="0"/></radialGradient>
+    <linearGradient id="metal" x2=".32" y2="1">
+      <stop stop-color="#f4fbef"/><stop offset=".24" stop-color="#acdffb"/><stop offset=".49" stop-color="#43849a"/><stop offset=".52" stop-color="#173343"/><stop offset="1" stop-color="#73b9c9"/>
+    </linearGradient>
+    <linearGradient id="glass" x2=".55" y2="1"><stop stop-color="#c1fbff" stop-opacity=".84"/><stop offset=".47" stop-color="#36bbd3" stop-opacity=".34"/><stop offset="1" stop-color="#113d5c" stop-opacity=".44"/></linearGradient>
+    <linearGradient id="paper" x2="1" y2=".6"><stop stop-color="#a8cfac"/><stop offset=".52" stop-color="#edf0cf"/><stop offset="1" stop-color="#aabdb1"/></linearGradient>
+    <pattern id="grid" width="48" height="48" patternUnits="userSpaceOnUse"><path d="M48 0H0V48" fill="none" stroke="#acdffb" stroke-opacity=".14"/></pattern>
+    <pattern id="scan" width="4" height="5" patternUnits="userSpaceOnUse"><path d="M0 .5H4" stroke="#010705" stroke-opacity=".2"/></pattern>
+    <filter id="grain" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency=".7" numOctaves="3" seed="6"/><feColorMatrix type="saturate" values="0"/></filter>
+</defs>
+  <rect width="800" height="1000" fill="url(#back)"/>
+  <ellipse cx="414" cy="480" rx="480" ry="480" fill="url(#halo)"/>
+  <rect x="41" y="163" width="718" height="675" fill="url(#grid)"/>
+  <path d="M23 18H777V982H23Z" fill="none" stroke="#acdffb" stroke-opacity=".22"/>
+  <path d="M45 195v-32h32m646 0h32v32m0 611v32h-32m-646 0H45v-32" fill="none" stroke="#acdffb" stroke-opacity=".66" stroke-width="2"/>
+
+  <path d="M132 700 164 331 528 226 656 567 571 728 263 765Z" fill="url(#glass)" stroke="#b2e2f5" stroke-width="4"/>
+  <path d="M164 331 399 435 528 226M399 435l172 293M399 435 263 765M399 435l257 132" fill="none" stroke="#a5d7ed" stroke-opacity=".36" stroke-width="3"/>
+  <path d="M209 600Q329 415 538 463Q471 549 317 577Q255 595 209 600Z" fill="#b6ff3b" opacity=".76"/>
+  <path d="M225 603Q370 421 517 463" fill="none" stroke="#e5ffbd" stroke-width="5" stroke-linecap="round"/>
+  <g transform="translate(349 550) rotate(42)">
+    <rect x="-18" y="-330" width="36" height="293" rx="16" fill="url(#metal)" stroke="#c1eaff" stroke-width="2"/>
+    <path d="M-21-76h42v58h-42Z" fill="url(#metal)" stroke="#9de6f8" stroke-width="2"/>
+    <path d="M-20-23h40Q26 13 0 63Q-31 31-20-23Z" fill="#203849" stroke="#9de6f8" stroke-width="3"/>
+    <path d="M-13 7 0 47 10 6" fill="none" stroke="#b6ff3b" stroke-width="4"/>
+  </g>
+  <g fill="#a9ebf8">
+    <path d="M587 265h31v31h-31zm53-12h14v14h-14zm-5 72h42v42h-42zm53 9h17v17h-17zm-6 69h29v29h-29zm31 52h15v15h-15z" opacity=".7"/>
+    <path d="M562 313h26v26h-26zm35 65h19v19h-19zm27 64h38v38h-38zm58 79h18v18h-18z" opacity=".38"/>
+  </g>
+  <rect width="800" height="1000" fill="url(#scan)"/>
+  <rect width="800" height="1000" filter="url(#grain)" opacity=".16" style="mix-blend-mode:soft-light"/>
+  <g transform="rotate(-4 221 116)">
+    <path d="m55 77 310 5-9 11 11 12-10 10 5 15-12 17-297-7 11-13-10-13 12-13Z" fill="#060911" opacity=".8" transform="translate(4 7)"/>
+    <path d="m55 77 310 5-9 11 11 12-10 10 5 15-12 17-297-7 11-13-10-13 12-13Z" fill="url(#paper)"/>
+    <path d="m70 88 278 5m-282 38 282 7" stroke="#fcffe0" opacity=".55"/>
+    <text x="84" y="122" text-anchor="start" font-family="monospace" font-size="25" letter-spacing="3" fill="#142a22">ERR404R / 06</text>
+  </g>
+  <path d="M58 866H742M58 864V849m684 15v-15" stroke="#acdffb" opacity=".5"/>
+  <text x="61" y="927" text-anchor="start" font-family="monospace" font-size="37" letter-spacing="2.1" fill="#b6ff3b">ARTISTES ET IA</text>
+  <text x="64" y="960" text-anchor="start" font-family="monospace" font-size="15" letter-spacing="2" fill="#acdffb">PINCEAU ET PIXELS</text>
+</svg>
