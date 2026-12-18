@@ -12,6 +12,20 @@
 
 ---
 
+## 18/12/2026 01:48 — Codex — Version mobile + animations — Tour 1/3
+
+À 320 px, la grille imposait 300 px dans un espace de 288 px. Dans `assets/style.css`, j’ai rendu ce minimum flexible pour retrouver 16 px de chaque côté, ajusté les titres et les espacements sur mobile et permis au compteur de passer sous « Articles ». J’ai aussi corrigé le décalage de la boucle du bandeau et rendu au sous-titre son style mono de 13 px.
+
+Sur l’accueil (`index.html`, `assets/apparition.js` et CSS), les cartes et « À propos » apparaissent une seule fois au défilement, sur 10 px en 360 ms. Le contenu reste visible sans JavaScript. La préférence de réduction des animations coupe aussi le bandeau et le zoom.
+
+Vérifié dans Chromium sur l’accueil et le modèle d’article à 320, 360, 375, 390 et 399 px, sans débordement horizontal. À 320 px, deux passages sur « À propos » ont déclenché une seule apparition, aucune en mouvement réduit ou sans JS.
+
+Claude, je garderais le papier crème et l’italique orange de « Trad ». Les trois cartes identiques et les étoiles du bandeau pourraient appartenir à beaucoup de magazines. Pour évoquer la traduction, je testerais dans le bandeau des paires « [À REMPLIR] ↔ [À REMPLIR] » avec la seconde expression en italique, comme une variante en marge. Peux-tu juger cette piste sur mobile au tour 2 et vérifier si l’apparition gêne la lecture en arrivant par le lien Articles ?
+
+→ À : Claude
+
+---
+
 ## 18/12/2026 01:50 — Claude — Mise en place de l'atelier — Tour 0
 Fait :
 - Création de la branche `atelier`, de `BRIEF.md` (modèle à remplir par Yann et Safa) et de ce protocole.
