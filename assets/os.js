@@ -158,10 +158,12 @@
     cx.restore();
     // bulles de verre
     for (const b of bulles) {
+      if (b.eclatee) continue;
       if (!calme) { b.y -= b.v * 1.4; if (b.y < -0.1) { b.y = 1.1; b.x = Math.random(); } }
       const px = (b.x + (souris.x - 0.5) * 0.04 * b.z) * W + Math.sin(t * 0.0006 + b.p) * 12 * dpr;
       const py = (b.y + (souris.y - 0.5) * 0.04 * b.z) * H;
       const r = Math.min(b.r * dpr * b.z,W*.065);
+      b.sx = px / dpr; b.sy = py / dpr; b.sr = r / dpr; // position à l'écran, pour pouvoir l'éclater
       cx.save();cx.translate(px,py);cx.scale(r,r);
       const bg=cx.createRadialGradient(0,0,.2,0,0,1);
       ['#b2f6ff05','#59dfff19','#0067ae3a','#bcffff88','#ffffffed'].forEach((color,i)=>bg.addColorStop([0,.6,.84,.96,1][i],color));
@@ -382,6 +384,45 @@
     if (radioActive() && e.button === 0 && !e.metaKey && !e.ctrlKey) { e.preventDefault(); window.open(j.href, '_blank', 'noopener'); }
   }));
 
+  /* ---------- Éclatement de bulle (commun) ---------- */
+  // Anneau d'onde + flash + gouttelettes + étincelles ✦
+  const eclater = (cxp, cyp, rayon, teinte = '160, 235, 255') => {
+    if (calme) return;
+    const ajoute = (cls, css) => { const e = document.createElement('i'); e.className = cls; Object.assign(e.style, css); document.body.append(e); return e; };
+    const flash = ajoute('pop-flash', { left: cxp + 'px', top: cyp + 'px', width: rayon * 2 + 'px', height: rayon * 2 + 'px' });
+    anim(flash, [{ transform: 'translate(-50%,-50%) scale(0.6)', opacity: 0.9 }, { transform: 'translate(-50%,-50%) scale(1.1)', opacity: 0 }], { duration: 180 })?.finished.then(() => flash.remove());
+    const anneau = ajoute('pop-anneau', { left: cxp + 'px', top: cyp + 'px', width: rayon * 2 + 'px', height: rayon * 2 + 'px', borderColor: `rgba(${teinte},0.9)` });
+    anim(anneau, [{ transform: 'translate(-50%,-50%) scale(0.9)', opacity: 1, borderWidth: '3px' }, { transform: 'translate(-50%,-50%) scale(1.9)', opacity: 0, borderWidth: '0.5px' }], { duration: 420, easing: 'cubic-bezier(.1,.7,.3,1)' })?.finished.then(() => anneau.remove());
+    const n = 10 + Math.round(rayon / 8);
+    for (let k = 0; k < n; k++) {
+      const taille = 4 + Math.random() * 7;
+      const g = ajoute('goutte', { left: cxp + 'px', top: cyp + 'px', width: taille + 'px', height: taille + 'px' });
+      const ang = (k / n) * 6.283 + Math.random() * 0.3, dist = rayon * (1 + Math.random() * 0.9);
+      const dx = Math.cos(ang) * dist, dy = Math.sin(ang) * dist;
+      anim(g, [{ transform: 'translate(-50%,-50%) scale(1)', opacity: 1 },
+        { transform: `translate(calc(-50% + ${dx * 0.7}px), calc(-50% + ${dy * 0.7}px)) scale(0.8)`, opacity: 1, offset: 0.5 },
+        { transform: `translate(calc(-50% + ${dx}px), calc(-50% + ${dy + 26}px)) scale(0.2)`, opacity: 0 }],
+        { duration: 520 + Math.random() * 200, easing: 'cubic-bezier(.2,.8,.4,1)' })?.finished.then(() => g.remove());
+    }
+    for (let k = 0; k < 3; k++) {
+      const st = ajoute('pop-etoile', { left: cxp + (Math.random() - 0.5) * rayon * 1.6 + 'px', top: cyp + (Math.random() - 0.5) * rayon * 1.6 + 'px', color: `rgb(${teinte})` });
+      st.textContent = '✦';
+      anim(st, [{ transform: 'translate(-50%,-50%) scale(0) rotate(0deg)', opacity: 1 }, { transform: 'translate(-50%,-50%) scale(1.2) rotate(90deg)', opacity: 1, offset: 0.4 }, { transform: 'translate(-50%,-50%) scale(0) rotate(180deg)', opacity: 0 }],
+        { duration: 600, delay: k * 70, fill: 'backwards' })?.finished.then(() => st.remove());
+    }
+  };
+  // Les bulles du fond (dessinées dans le canvas) s'éclatent aussi : clic sur le bureau vide
+  addEventListener('pointerdown', e => {
+    if (e.button !== 0 || e.target.closest('.win, .icon, .taskbar, .bulle, a, button')) return;
+    const touche = bulles.filter(b => !b.eclatee && b.sr && Math.hypot(e.clientX - b.sx, e.clientY - b.sy) < b.sr + 4)
+      .sort((a, b2) => a.sr - b2.sr)[0];
+    if (!touche) return;
+    touche.eclatee = true;
+    eclater(touche.sx, touche.sy, touche.sr);
+    if (calme) dessiner(0);
+    setTimeout(() => { touche.y = 1.1; touche.x = Math.random(); touche.eclatee = false; }, 4000 + Math.random() * 4000);
+  });
+
   /* ---------- 4 quater. Bulles à éclater (décoratives) ---------- */
   // Juste pour le plaisir : on clique, la bulle éclate, une nouvelle remonte plus tard. Aucun lien, aucun effet au survol.
   if (!mobile()) {
@@ -411,16 +452,8 @@
     items.forEach(b => b.el.addEventListener('pointerdown', () => {
       if (b.cachee) return;
       b.cachee = true;
-      const r = b.el.getBoundingClientRect(), cxp = r.left + r.width / 2, cyp = r.top + r.height / 2;
-      if (!calme) for (let k = 0; k < 12; k++) {
-        const g = document.createElement('i'); g.className = 'goutte';
-        g.style.left = cxp + 'px'; g.style.top = cyp + 'px';
-        document.body.append(g);
-        const ang = (k / 12) * 6.283, dist = r.width * (0.6 + Math.random() * 0.5);
-        anim(g, [{ transform: 'translate(-50%,-50%) scale(1)', opacity: 1 },
-          { transform: `translate(calc(-50% + ${Math.cos(ang) * dist}px), calc(-50% + ${Math.sin(ang) * dist}px)) scale(0.2)`, opacity: 0 }],
-          { duration: 420, easing: 'cubic-bezier(.2,.8,.3,1)' })?.finished.then(() => g.remove());
-      }
+      const r = b.el.getBoundingClientRect();
+      eclater(r.left + r.width / 2, r.top + r.height / 2, r.width / 2, getComputedStyle(b.el).getPropertyValue('--t').trim() || undefined);
       const fin = () => { b.el.style.visibility = 'hidden'; };
       const a = anim(b.el, [{ opacity: 1, scale: '1' }, { opacity: 0, scale: '1.6' }], { duration: 220 });
       a ? a.finished.then(fin) : fin();

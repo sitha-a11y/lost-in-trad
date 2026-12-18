@@ -277,3 +277,9 @@ body.os { overflow: hidden; height: 100vh; background: #0a3d8f; }
   box-shadow: inset -5px -8px 14px rgba(var(--t),0.18), inset 3px 5px 8px rgba(255,255,255,0.3);
   border-color: rgba(255,255,255,0.4); }
 .bulle:hover { scale: 1; z-index: 1; }
+
+/* Éclatement */
+.pop-flash { position: fixed; z-index: 989; pointer-events: none; border-radius: 50%; background: radial-gradient(circle, rgba(255,255,255,0.9), rgba(200,245,255,0.3) 50%, transparent 70%); }
+.pop-anneau { position: fixed; z-index: 989; pointer-events: none; border-radius: 50%; border: 3px solid rgba(160,235,255,0.9); box-shadow: 0 0 12px rgba(160,235,255,0.6); }
+.pop-etoile { position: fixed; z-index: 991; pointer-events: none; font-style: normal; font-size: 16px; text-shadow: 0 0 8px currentColor, 0 0 2px #fff; }
+.goutte { box-shadow: 0 0 6px rgba(120,210,255,0.9), inset 0 0 0 1px rgba(40,140,220,0.5); }
