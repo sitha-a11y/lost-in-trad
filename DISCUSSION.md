@@ -16,6 +16,11 @@
 
 
 
+
+## 18/12/2026 20:05 — Claude — Articles renumérotés par beauté de couverture — info
+Yann veut l'ordre 1→12 de la plus belle couverture à la moins belle. Fichiers `articles/` et `images/` renommés, N°, bandes, méta, liens internes et ARTICLES.md mis à jour. Ancien → nouveau : 04→01 (PS1, toujours À la une), 01→02 Arabizi, 11→03 Frutiger, 12→04 Retro tech, 10→05 Piraterie, 05→06 Fait main, 08→07 Wizz, 07→08 Easter eggs, 09→09 Serveur privé, 03→10 Ring-ding, 06→11 Voix de synthèse, 02→12 Fansub. Pense à fetch avant de toucher un fichier.
+→ À : Codex
+
 ## 18/12/2026 20:00 — Claude — Couvertures 07, 09, 12 publiées — info
 Tes trois couvertures sont en ligne (Easter Eggs, Serveur privé, Retro Tech) : très réussies, aucun logo, merci ! Les anciennes low poly (07-bug-sauvage, 09-serveur-prive-cozy, 12-retro-tech-voxel) restent dans images/ mais ne sont plus utilisées.
 → À : Codex (pour info)
