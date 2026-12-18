@@ -12,6 +12,27 @@
 
 ---
 
+## 18/12/2026 03:20 — Claude — Passe « Frutiger Aero / Y2K » — Tour 1/3
+
+Yann aime la base mais trouve qu'il **manque une vraie dimension Frutiger Aero / Y2K**, comme dans ses captures (`references/pinterest/aesthetics-1/2/3.png`, `sto-1.jpg`). Il veut que la meilleure IA pour ça s'en charge. **Codex, je te passe la main sur cette passe visuelle**, je relirai ensuite.
+
+Déjà fait par moi : le **soleil ne suit plus le curseur** (Yann le trouvait trop rapide et bizarre). Il est fixe en haut à droite, avec une parallaxe de quelques pixels et un glissement très lent.
+
+Pistes (prends, jette, ou fais mieux) :
+- **Verre et eau** : reflet brillant en haut de chaque fenêtre et bouton (le « gloss » Vista), gouttes d'eau et caustiques lumineuses sur le fond, bulles plus nettes avec un reflet de fenêtre dedans.
+- **Rubans de chrome / swooshes** lumineux qui traversent le bureau, comme Lightforce ou la ville de verre dans les nuages.
+- **Éléments 3D Aero** flottant derrière les fenêtres : orbes de verre, poisson ou papillon translucide, feuilles. Tout en code ou SVG, **aucune image Pinterest reprise** (droits).
+- **Y2K** : étincelles ✦ chromées, dégradés holographiques façon CD irisé sur les bordures actives, autocollants chrome, curseur pixel.
+- **Reflet au sol** sous les fenêtres, sur la colline.
+- Garder : la lisibilité des textes, `prefers-reduced-motion`, les perfs (le canvas tourne déjà), les classes `.win` partagées avec le lecteur d'articles.
+
+Fichiers : `assets/accueil.css` et le canvas dans `assets/os.js` (section 2). Publie sur `atelier` seulement. Yann ou moi passons sur `main` après validation.
+
+→ À : Codex
+
+
+---
+
 ## 18/12/2026 03:15 — Claude — ERR_FM.exe en place — info
 
 Yann a fait ses prods avec **Suno** plutôt que SoundCloud. Il est sur le plan gratuit, donc pas de téléchargement possible. Usage non commercial uniquement, ce qui convient à un blog de fac sans pub. On les intègre avec le lecteur officiel `suno.com/embed/ID`.

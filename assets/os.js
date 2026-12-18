@@ -67,13 +67,15 @@
     W = cv.width = innerWidth * dpr; H = cv.height = innerHeight * dpr;
   };
   const dessiner = (t) => {
-    souris.x += (cible.x - souris.x) * 0.05; souris.y += (cible.y - souris.y) * 0.05;
+    // très lent : le soleil ne suit plus le curseur, il glisse à peine (parallaxe)
+    souris.x += (cible.x - souris.x) * 0.012; souris.y += (cible.y - souris.y) * 0.012;
     // ciel
     const g = cx.createLinearGradient(0, 0, 0, H);
     g.addColorStop(0, '#0a3d8f'); g.addColorStop(0.45, '#2f8cff'); g.addColorStop(0.72, '#9fe0ff'); g.addColorStop(1, '#e8fbff');
     cx.fillStyle = g; cx.fillRect(0, 0, W, H);
     // halo de lumière qui suit la souris
-    const lx = souris.x * W, ly = souris.y * H;
+    // soleil fixe en haut à droite, qui « respire » ; la souris ne le décale que de quelques pixels
+    const lx = (0.78 + (souris.x - 0.5) * 0.05) * W, ly = (0.14 + (souris.y - 0.5) * 0.04) * H;
     const h = cx.createRadialGradient(lx, ly, 0, lx, ly, Math.max(W, H) * 0.5);
     h.addColorStop(0, 'rgba(255,255,255,0.55)'); h.addColorStop(0.2, 'rgba(180,240,255,0.2)'); h.addColorStop(1, 'rgba(255,255,255,0)');
     cx.fillStyle = h; cx.fillRect(0, 0, W, H);
