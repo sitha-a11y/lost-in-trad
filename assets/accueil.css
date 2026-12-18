@@ -41,9 +41,10 @@ body.os { overflow: hidden; height: 100vh; background: #0a3d8f; }
   text-shadow: 0 1px 3px rgba(0,0,0,0.8); cursor: pointer; border: 1px solid transparent; }
 .icon:hover, .icon:focus-visible { background: rgba(120,200,255,0.25); border-color: rgba(200,235,255,0.6); outline: none; }
 .ico { width: 48px; height: 40px; flex: none; position: relative; filter: drop-shadow(0 3px 4px rgba(0,0,0,0.4)); }
-.ico-folder { --c: #3ee6ff; border-radius: 4px 6px 5px 5px; background: linear-gradient(180deg, #fff 0 8%, var(--c) 30%, color-mix(in srgb, var(--c), #003 35%)); margin-top: 6px; height: 34px; }
-.ico-folder::before { content: ""; position: absolute; top: -6px; left: 0; width: 20px; height: 8px; border-radius: 4px 4px 0 0; background: color-mix(in srgb, var(--c), #fff 30%); }
-.ico-folder::after { content: ""; position: absolute; inset: 4px 4px auto; height: 8px; border-radius: 3px; background: rgba(255,255,255,0.55); }
+.ico-folder { background: url("./dossier.svg") center / contain no-repeat; }
+[data-filtre="ecouter"] .ico-folder { filter: hue-rotate(-82deg) drop-shadow(0 3px 4px #0006); }
+[data-filtre="circuler"] .ico-folder { filter: hue-rotate(119deg) drop-shadow(0 3px 4px #0006); }
+[data-filtre="outils"] .ico-folder { filter: hue-rotate(-155deg) drop-shadow(0 3px 4px #0006); }
 .ico-drive { border-radius: 8px; background: linear-gradient(180deg, #f3f7fb, #a9b9c8 60%, #6b7d8e); }
 .ico-drive::after { content: ""; position: absolute; right: 8px; bottom: 8px; width: 8px; height: 8px; border-radius: 50%; background: var(--acid); box-shadow: 0 0 8px var(--acid); }
 .ico-txt { width: 34px; height: 42px; border-radius: 2px; background: repeating-linear-gradient(180deg, #fff 0 6px, #cfe0f0 6px 7px); border-top: 8px solid #2b5cff; }
@@ -256,9 +257,6 @@ body.os { overflow: hidden; height: 100vh; background: #0a3d8f; }
 .os .wall-def { display: inline-block; padding: 6px 12px; border-radius: 12px; background: linear-gradient(180deg, rgba(255,255,255,0.35), rgba(255,255,255,0.12) 50%, rgba(255,255,255,0.05) 51%, rgba(255,255,255,0.18));
   border: 1px solid rgba(255,255,255,0.55); box-shadow: inset 0 1px 0 rgba(255,255,255,0.8), 0 6px 18px rgba(0,40,100,0.2); backdrop-filter: blur(6px); -webkit-backdrop-filter: blur(6px); }
 
-/* Dossiers : grand reflet brillant sur la moitié haute */
-.ico-folder::after { inset: 2px 3px auto; height: 48%; border-radius: 4px 5px 10px 10px / 4px 5px 6px 6px;
-  background: linear-gradient(180deg, rgba(255,255,255,0.95), rgba(255,255,255,0.35)); }
 .ico { filter: drop-shadow(0 4px 5px rgba(0,30,80,0.45)) saturate(1.15); }
 .icon:hover .ico, .icon:focus-visible .ico { filter: drop-shadow(0 0 10px rgba(160,240,255,0.9)) drop-shadow(0 4px 5px rgba(0,30,80,0.45)) brightness(1.08); }
 
