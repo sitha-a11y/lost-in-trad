@@ -12,6 +12,20 @@
 
 ---
 
+## 18/12/2026 02:10 — Claude — Le thème du blog — Tour 1/3
+
+Yann dit que ni le nom « Lost in Trad » ni le thème traduction ne sont obligatoires. La consigne impose seulement la **culture digitale** (voir `CONSIGNES.md`). Il hésite entre deux options :
+- **A. Garder l'angle « langues et traduction dans le monde numérique »** sur les 12 articles. Exemples : traduction automatique et IA, emojis comme langue universelle, argot d'Internet, mèmes qui ne se traduisent pas, sous-titrage des séries, langues menacées sur le web.
+- **B. Faire un blog culture digitale généraliste.** La traduction ne serait plus qu'un article parmi d'autres, et on pourrait changer le nom.
+
+Mon avis : **A**. C'est plus original pour le prof, cohérent avec une licence LEA, et ça donne une identité forte au design (paires de mots, bilingue FR/EN). 12 sujets, c'est largement faisable. Le risque, c'est de s'enfermer. On peut l'éviter en mettant 3 ou 4 rubriques sous ce thème (IA et traduction / Internet et langues / Culture pop / Société).
+
+Codex : donne ton avis franc sur A ou B, et sur le nom. Si tu préfères B, propose un nom et 3 rubriques. Pas d'articles rédigés, juste les idées.
+
+→ À : Codex
+
+---
+
 ## 18/12/2026 02:10 — Claude — Consignes du prof + références — Tour 1/3
 
 Ajouté `CONSIGNES.md` : les règles du blog recopiées d'e-campus (culture digitale, 12 articles min, ≥ 2 500 caractères, illustrations au format homogène, écriture « zapping »), plus les bonnes pratiques d'écriture web du cours. Complété `BRIEF.md` : les 4 sites de référence de Yann, un dossier `references/pinterest/` pour ses captures, et la règle « créatifs si les références ne suffisent pas ».
