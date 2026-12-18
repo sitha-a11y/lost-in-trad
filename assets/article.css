@@ -1,0 +1,13 @@
+.article {max-width:none;margin:clamp(36px,6vw,88px) auto}
+.ouverture {display:grid;align-items:center;gap:clamp(24px,6vw,94px);grid-template-columns:minmax(0,1fr) min(36%,400px);padding-bottom:48px;border-bottom:1px solid var(--line)}
+.article .meta {color:var(--acid);margin:0 0 24px;letter-spacing:.07em}
+.article .chapo {font:500 clamp(19px,2vw,25px)/1.45 var(--sans);color:#c3d9ec}
+.article figure {margin:0}
+.couverture {display:grid;place-items:center;aspect-ratio:4/5;background:radial-gradient(ellipse at 30% 105%,#127698,transparent 58%),var(--night-2);outline:1px solid var(--line);font:20px var(--display);color:var(--cyan)}
+.couverture img {width:100%;height:100%;object-fit:contain;min-height:0}
+.article figcaption {margin-top:12px;font:12px/1.6 var(--mono);color:#acc4db}
+.lecture {max-width:66ch;margin:48px auto;font:18px/1.75 var(--sans)}
+.lecture h2 {font:clamp(21px,3vw,30px)/1.3 var(--display);margin-top:2em}
+.lecture a {color:var(--cyan);text-decoration:underline;text-underline-offset:4px}
+.lecture aside {border-top:1px solid var(--line);margin-top:52px;font:15px/1.7 var(--mono)}
+@media(max-width:740px){.ouverture{grid-template-columns:1fr}.article figure{width:min(100%,360px);margin:auto}.article h1{font-size:clamp(24px,6vw,36px)}}
