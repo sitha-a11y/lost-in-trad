@@ -241,15 +241,14 @@
     bar.addEventListener('pointerdown', e => {
       if (mobile() || e.target.closest('button')) return;
       const dx = e.clientX - w.offsetLeft, dy = e.clientY - w.offsetTop;
-      bar.setPointerCapture(e.pointerId); bar.style.cursor = 'grabbing';
+      bar.setPointerCapture(e.pointerId); document.documentElement.classList.add('deplacement');
       const bouge = ev => {
         w.style.left = Math.min(innerWidth - 80, Math.max(-w.offsetWidth + 120, ev.clientX - dx)) + 'px';
         w.style.top = Math.min(innerHeight - 90, Math.max(0, ev.clientY - dy)) + 'px';
       };
-      const stop = () => { bar.removeEventListener('pointermove', bouge); bar.style.cursor = ''; };
+      const stop = () => { bar.removeEventListener('pointermove', bouge); document.documentElement.classList.remove('deplacement'); };
       bar.addEventListener('pointermove', bouge);
-      bar.addEventListener('pointerup', stop, { once: true });
-      bar.addEventListener('pointercancel', stop, { once: true });
+      bar.addEventListener('lostpointercapture', stop, { once: true });
     });
   });
   const placerTout = () => fenetres.filter(w => !w.hidden).forEach(placer);
