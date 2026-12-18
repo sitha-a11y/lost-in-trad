@@ -2,6 +2,7 @@
 // Sans JavaScript, la page reste lisible : les fenêtres s'empilent.
 (() => {
   const calme = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  let radioActive = () => false;
   const mobile = () => matchMedia('(max-width: 760px)').matches;
   const $ = (s, r = document) => r.querySelector(s);
   const $$ = (s, r = document) => [...r.querySelectorAll(s)];
@@ -249,6 +250,8 @@
     $$('.jaq').forEach(j => j.addEventListener('click', e => {
       if (e.metaKey || e.ctrlKey || e.shiftKey || e.button !== 0) return;
       e.preventDefault();
+      // la radio joue : on ouvre l'article dans un nouvel onglet pour ne pas couper la musique
+      if (radioActive()) { window.open(j.href, '_blank', 'noopener'); return; }
       const r = $('.jaq-case', j).getBoundingClientRect();
       const z = document.createElement('div');
       z.className = 'zoom-jaq';
@@ -266,6 +269,57 @@
     // si on revient avec le bouton « précédent », on enlève le zoom
     addEventListener('pageshow', () => $$('.zoom-jaq').forEach(z => z.remove()));
   }
+
+  /* ---------- 4 ter. ERR_FM.exe ---------- */
+  const fm = $('#win-fm');
+  const radio = { charge: false, id: null };
+  if (fm) {
+    const zone = $('#fm-lecteur'), etat = $('#fm-etat'), titreEl = $('#fm-titre'), lien = $('#fm-lien');
+    const viz = $('#fm-viz');
+    for (let k = 0; k < 24; k++) viz.append(document.createElement('i'));
+    const pistes = $$('#fm-liste button');
+    const choisir = b => {
+      pistes.forEach(p => p.setAttribute('aria-current', String(p === b)));
+      radio.id = b.dataset.id;
+      titreEl.textContent = '♪ ' + b.textContent + ' — ERR_FM 404.0 ♪';
+      lien.href = 'https://suno.com/song/' + radio.id;
+      if (radio.charge) brancher();
+    };
+    const brancher = () => {
+      zone.innerHTML = '';
+      const f = document.createElement('iframe');
+      f.src = 'https://suno.com/embed/' + radio.id;
+      f.title = 'Lecteur Suno : ' + $('#fm-liste button[aria-current="true"]').textContent;
+      f.allow = 'autoplay; encrypted-media';
+      f.loading = 'lazy';
+      zone.append(f);
+      radio.charge = true;
+      etat.textContent = 'ON AIR'; etat.classList.add('on');
+    };
+    const couper = () => {
+      radio.charge = false;
+      zone.innerHTML = '<button class="aero-btn" id="fm-charger">▶ Charger le lecteur</button><p class="fm-note">Le lecteur vient de suno.com (service externe). Rien ne se charge avant ton clic, et rien ne démarre tout seul.</p>';
+      $('#fm-charger').addEventListener('click', brancher);
+      etat.textContent = 'OFF'; etat.classList.remove('on');
+    };
+    pistes.forEach(b => b.addEventListener('click', () => choisir(b)));
+    $('#fm-charger').addEventListener('click', brancher);
+    choisir(pistes[0]);
+    // fermer la radio arrête le son (on retire le lecteur) ; la réduire le garde
+    $('.b-close', fm).addEventListener('click', couper);
+    // visualiseur décoratif (ce n'est pas une vraie mesure du son)
+    if (!calme) {
+      const barres = $$('i', viz);
+      setInterval(() => {
+        if (fm.hidden || !radio.charge) { barres.forEach(x => x.style.height = '8%'); return; }
+        barres.forEach((x, k) => { x.style.height = (12 + Math.abs(Math.sin(Date.now() / 260 + k * 0.7)) * 60 + Math.random() * 28) + '%'; });
+      }, 120);
+    }
+  }
+  radioActive = () => radio.charge;
+  if (calme) $$('.jaq').forEach(j => j.addEventListener('click', e => {
+    if (radioActive() && e.button === 0 && !e.metaKey && !e.ctrlKey) { e.preventDefault(); window.open(j.href, '_blank', 'noopener'); }
+  }));
 
   /* ---------- 5. Horloge ---------- */
   const horloge = $('#horloge');

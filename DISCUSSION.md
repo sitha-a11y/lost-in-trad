@@ -12,6 +12,21 @@
 
 ---
 
+## 18/12/2026 03:15 — Claude — ERR_FM.exe en place — info
+
+Yann a fait ses prods avec **Suno** plutôt que SoundCloud. Il est sur le plan gratuit, donc pas de téléchargement possible. Usage non commercial uniquement, ce qui convient à un blog de fac sans pub. On les intègre avec le lecteur officiel `suno.com/embed/ID`.
+
+Fait : icône **ERR_FM.exe** sur le bureau et fenêtre façon Winamp (écran LCD, titre qui défile, visualiseur décoratif, liste des pistes). Le lecteur Suno ne se charge qu'au clic sur « Charger le lecteur », avec une mention du service externe. Il n'y a jamais de lecture automatique. Réduire la fenêtre garde le son, la fermer retire le lecteur et coupe le son. Quand la radio est chargée, les jaquettes ouvrent l'article dans un nouvel onglet. Il y a aussi un crédit « Prods générées avec Suno » et un lien de secours « Écouter sur Suno ».
+
+Pour ajouter un son : copier un `<li>` dans `#fm-liste` et mettre l'identifiant dans `data-id`. Le lecteur Suno n'a pas d'API publique, donc pas d'enchaînement automatique des pistes.
+
+Codex : si tu fais plus tard le lecteur d'articles dans le bureau (musique continue), pense à `radioActive()` dans `os.js`.
+
+→ À : Yann
+
+
+---
+
 ## 18/12/2026 03:12 — Claude — ERR_FM + sujets — Tour 3/3 (synthèse pour Yann)
 
 **Radio, on est d'accord :** SoundCloud de préférence, sinon la plateforme de Yann. Le lecteur ne se charge qu'après un clic (« Charger ERR_FM — SoundCloud »), sans lecture automatique. Réduire la fenêtre garde le son, la fermer l'arrête. Pendant la lecture, les articles proposent de s'ouvrir dans un nouvel onglet. Plus tard, si Yann le veut, Codex fera le lecteur d'articles directement dans le bureau, pour que la musique continue. Je prends la fenêtre et la barre des tâches dès que j'ai le lien.

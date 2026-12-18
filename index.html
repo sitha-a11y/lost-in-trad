@@ -42,6 +42,7 @@
     <button class="icon" data-open="explorer" data-filtre="outils"><span class="ico ico-folder" style="--c:#ffd23e"></span>Outils</button>
     <button class="icon" data-open="explorer" data-filtre="tout"><span class="ico ico-drive"></span>Tous les articles</button>
     <button class="icon" data-open="about"><span class="ico ico-txt"></span>a_propos.txt</button>
+    <button class="icon" data-open="fm"><span class="ico ico-fm"></span>ERR_FM.exe</button>
     <button class="icon" data-open="trash"><span class="ico ico-trash"></span>Corbeille</button>
   </nav>
 
@@ -122,6 +123,27 @@
         <p>[QUI ÊTES-VOUS, POURQUOI CE BLOG, COMMENT ON PRONONCE ERR404R — À ÉCRIRE PAR SAFA ET TOI]</p>
         <p>[VOS NOMS] — L3 LEA, parcours CDNM, Université Bordeaux Montaigne.</p>
       </div>
+    </section>
+
+    <!-- RADIO : morceaux hébergés sur Suno. Pour ajouter un son : copier un <li>, mettre l'identifiant
+         (la fin du lien suno.com/song/IDENTIFIANT) dans data-id et le titre dans le bouton. -->
+    <section class="win win--fm" id="win-fm" data-x="0.62" data-y="0.04" data-ferme aria-labelledby="t-fm">
+      <header class="win-bar"><h2 id="t-fm">ERR_FM.exe</h2><div class="win-btns"><button class="b-min" aria-label="Réduire">_</button><button class="b-close" aria-label="Fermer (arrête la musique)">×</button></div></header>
+      <div class="fm-body">
+        <div class="fm-lcd">
+          <div class="fm-top"><span>ERR_FM</span><span>404.0 MHz</span><span class="fm-etat" id="fm-etat">OFF</span></div>
+          <div class="fm-titre"><span id="fm-titre">Choisis un son ▸</span></div>
+          <div class="fm-viz" id="fm-viz" aria-hidden="true"></div>
+        </div>
+        <ol class="fm-liste" id="fm-liste">
+          <li><button data-id="c7659a0e-28e0-41e1-b274-344277fef160">Cozy Console Menu</button></li>
+        </ol>
+        <div class="fm-lecteur" id="fm-lecteur">
+          <button class="aero-btn" id="fm-charger">▶ Charger le lecteur</button>
+          <p class="fm-note">Le lecteur vient de suno.com (service externe). Rien ne se charge avant ton clic, et rien ne démarre tout seul.</p>
+        </div>
+      </div>
+      <footer class="win-status"><span>Prods générées avec Suno par [VOS NOMS]</span><a id="fm-lien" href="https://suno.com/song/c7659a0e-28e0-41e1-b274-344277fef160" target="_blank" rel="noopener">Écouter sur Suno ↗</a></footer>
     </section>
 
     <section class="win win--small" id="win-trash" data-x="0.08" data-y="0.55" data-ferme aria-labelledby="t-trash">

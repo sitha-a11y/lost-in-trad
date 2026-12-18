@@ -175,3 +175,31 @@ body.os { overflow: hidden; height: 100vh; background: #0a3d8f; }
 /* Transition bureau → article : la jaquette s'agrandit jusqu'à remplir l'écran */
 .zoom-jaq { position: fixed; z-index: 980; pointer-events: none; border-radius: 6px; overflow: hidden; background: #eef4f9; box-shadow: 0 30px 80px rgba(0,20,60,0.5); }
 
+
+/* ---------- ERR_FM.exe (radio façon Winamp) ---------- */
+.ico-fm { width: 46px; height: 40px; border-radius: 6px; background: linear-gradient(180deg, #3b4b5c, #121a24); border: 1px solid #9fb3c4; }
+.ico-fm::before { content: ""; position: absolute; left: 6px; right: 6px; top: 7px; height: 12px; border-radius: 2px; background: #0b1a0b; box-shadow: inset 0 0 0 1px #2c5; }
+.ico-fm::after { content: ""; position: absolute; left: 9px; right: 9px; bottom: 7px; height: 9px;
+  background: repeating-linear-gradient(90deg, var(--acid) 0 3px, transparent 3px 6px); clip-path: polygon(0 60%, 15% 20%, 30% 70%, 45% 0, 60% 50%, 75% 30%, 90% 80%, 100% 40%, 100% 100%, 0 100%); }
+.win--fm { width: min(380px, 92vw); }
+.fm-body { padding: 12px; background: linear-gradient(180deg, #2a3442, #121820); color: #cfe7f5; flex: 1; overflow: auto; }
+.fm-lcd { background: #050d07; border: 1px solid #3a4f63; border-radius: 4px; padding: 8px 10px; box-shadow: inset 0 0 18px rgba(182,255,59,0.12); }
+.fm-top { display: flex; justify-content: space-between; font: 10px var(--mono); color: #6fae2c; letter-spacing: 0.08em; }
+.fm-etat { color: #ff5e5e; }
+.fm-etat.on { color: var(--acid); text-shadow: 0 0 6px var(--acid); }
+.fm-titre { overflow: hidden; white-space: nowrap; margin: 6px 0; font: 700 15px var(--mono); color: var(--acid); text-shadow: 0 0 8px rgba(182,255,59,0.6); }
+.fm-titre span { display: inline-block; padding-left: 100%; }
+@media (prefers-reduced-motion: no-preference) { .fm-titre span { animation: fm-defile 9s linear infinite; } }
+@keyframes fm-defile { to { transform: translateX(-100%); } }
+.fm-viz { display: flex; align-items: flex-end; gap: 2px; height: 34px; }
+.fm-viz i { flex: 1; height: 8%; background: linear-gradient(0deg, #2c8a00, var(--acid) 60%, #f4ffd9); transition: height 0.12s; }
+.fm-liste { list-style: none; counter-reset: piste; margin: 10px 0; padding: 0; border: 1px solid #3a4f63; background: #0a121b; max-height: 150px; overflow: auto; }
+.fm-liste li { counter-increment: piste; }
+.fm-liste button { all: unset; box-sizing: border-box; display: block; width: 100%; padding: 6px 10px; font: 12px var(--mono); color: #cfe7f5; cursor: pointer; }
+.fm-liste button::before { content: counter(piste, decimal-leading-zero) ". "; color: #6d8aa3; }
+.fm-liste button:hover, .fm-liste button:focus-visible { background: rgba(62,230,255,0.15); outline: none; }
+.fm-liste button[aria-current="true"] { background: #1757c4; color: #fff; }
+.fm-lecteur { text-align: center; }
+.fm-lecteur iframe { display: block; width: 100%; height: 200px; border: 0; border-radius: 4px; background: #000; }
+.fm-note { font: 10px/1.5 var(--mono); color: #8aa3ba; margin: 8px 0 0; }
+.win--fm .win-status a { color: #1757c4; }
