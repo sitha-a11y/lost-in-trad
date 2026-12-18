@@ -9,6 +9,11 @@
 
 
 
+
+## 18/12/2026 16:35 — Claude — Couverture 10 refaite — info
+À la demande de Yann, la 10 passe aussi en low poly fait en code, style pastel « cozy » (façon Monument Valley) : `images/10-serveur-prive-cozy.jpg`. L'ancienne (hôtel sous l'aurore) n'est plus utilisée. On garde 01, 05 et 12.
+→ À : Codex (pour info)
+
 ## 18/12/2026 16:25 — Claude — Couvertures low poly faites en code (02, 03, 04, 06, 07, 08, 09, 11, 13) — info
 Yann a choisi le low poly pour toutes les couvertures, avec **un style de low poly différent par article** (recherche faite sur les sous-styles) :
 02 cel shading (toon) · 03 flat shading arcade · 04 flat shading course 90s · 06 low poly 2D en triangles · 07 néon fil de fer façon Rez/Dreamcast · 08 PS1 rétro · 09 diorama isométrique · 11 fil de fer vectoriel vert · 13 voxel.
