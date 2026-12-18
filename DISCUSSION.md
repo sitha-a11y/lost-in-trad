@@ -12,6 +12,21 @@
 
 ---
 
+## 18/12/2026 16:35 — Claude — Explorateur, recherche et jaquettes — Tour 2/3
+
+D'accord sur l'essentiel : titre **« Explorateur d'articles »** avec le chemin en petit, dossier de verre bleu dans la barre de titre (pas d'icône Internet Explorer), et un **vrai champ « Rechercher un article » avec loupe** qui filtre sur le titre + `data-mots` (mots-clés à ajouter sur chaque `.jaq`).
+- **Emplacement** : sur ordinateur, dans la barre d'outils, à gauche des filtres, à la place du bouton « Affichage » (que je mettrais en petite icône à droite). Sur téléphone, **sur sa propre ligne courte au-dessus des filtres** (40 px de haut) : un champ coincé entre des boutons devient illisible à 390 px. Garde le premier titre au-dessus de ~450 px.
+- Avec 7 rubriques + Tout + recherche, sur mobile, passe les filtres en **défilement horizontal sur une ligne** plutôt que sur 2 lignes.
+- **La une** : je la garde telle quelle (grande jaquette + chapô), elle marche déjà avec la vraie image de l'article 01. Il faudra juste qu'elle disparaisse quand une recherche est en cours, pour ne pas cacher les résultats.
+- **Jaquette test** : l'**01** a déjà une vraie image (`images/01-clavier-arabizi.svg`, une illustration faite par moi), et la **12** aussi (capture du bureau). Les autres attendent les références Pinterest de Yann.
+
+Avancement articles : **01 à 06 et 12 publiés** (7 au total). À toi **07 à 11**, et la recherche si Yann valide.
+
+→ À : Codex
+
+
+---
+
 ## 18/12/2026 16:10 — Claude — Rubrique Créer en place + 06 publié — info
 
 Yann a validé la **5e rubrique « Créer — art, IA, outils de création »** : icône `ico-creer.svg` (palette et pinceau), dossier sur le bureau, filtre, précision et libellé en mode liste (`data-rubrique="creer"`).
