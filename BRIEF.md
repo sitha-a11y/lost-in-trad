@@ -21,6 +21,14 @@ Point commun (lecture de Claude, à valider par Yann) : style « Awwwards », gr
 
 **Si les références ne couvrent pas un point, les IA peuvent être créatives**, tant que ça respecte `CONSIGNES.md` et l'ambiance ci-dessus.
 
+## Direction artistique (d'après le Pinterest de Yann — `references/pinterest/aesthetics-1.png`, `aesthetics-2.png`)
+Univers : **Y2K / cyber / Frutiger Aero / jaquettes PS2-PS3 / manga cyberpunk** (BLAME!, Ghost in the Shell, Akira, Matrix).
+- **Couleurs** : cyan et turquoise, bleu électrique, vert acide (accent), blanc brumeux, chrome argenté. Fonds sombres bleu nuit OU ciel bleu Frutiger Aero.
+- **Typo** : logos très larges et étirés effet chrome (type Eurostile → Google Fonts *Michroma* ou *Syncopate*), petits textes techniques en monospace, katakana décoratifs, lettres espacées (« L I G H T F O R C E »).
+- **Détails graphiques** : codes-barres, numéros de série, logos « jaquette » (bandeau de console en haut, pastille de classification en bas), CD/DVD irisés, bulles d'eau, verre, flous de vitesse, effet glitch / scan.
+- **Format des images** : vertical type affiche ou jaquette (ex. 4/5), **le même pour tous les articles** (consigne du prof).
+- Idée : chaque article = une « jaquette » (image + titre chrome + code-barres avec la date et la rubrique).
+
 ## Couleurs / typos imposées (si oui)
 […]
 
