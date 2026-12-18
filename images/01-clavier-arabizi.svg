@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" width="800" height="1000">
+<defs>
+<linearGradient id="ciel" x2="0" y2="1"><stop stop-color="#0a3d8f"/><stop offset=".55" stop-color="#2f8cff"/><stop offset="1" stop-color="#9fe0ff"/></linearGradient>
+<linearGradient id="tel" x2=".3" y2="1"><stop stop-color="#e9f4ff"/><stop offset=".5" stop-color="#9fb7c9"/><stop offset="1" stop-color="#e9f4ff"/></linearGradient>
+<linearGradient id="ecran" x2="0" y2="1"><stop stop-color="#f6fbff"/><stop offset="1" stop-color="#dcebf8"/></linearGradient>
+<linearGradient id="bv" x2="0" y2="1"><stop stop-color="#e9ffc4"/><stop offset=".5" stop-color="#b6ff3b"/><stop offset=".52" stop-color="#8fd400"/><stop offset="1" stop-color="#c8ff5a"/></linearGradient>
+<linearGradient id="bb" x2="0" y2="1"><stop stop-color="#cfeaff"/><stop offset=".5" stop-color="#5fb6ff"/><stop offset=".52" stop-color="#2f86ea"/><stop offset="1" stop-color="#7cc4ff"/></linearGradient>
+<linearGradient id="bg" x2="0" y2="1"><stop stop-color="#ffffff"/><stop offset=".5" stop-color="#eef3f8"/><stop offset=".52" stop-color="#dde6ef"/><stop offset="1" stop-color="#f4f8fb"/></linearGradient>
+<linearGradient id="touche" x2="0" y2="1"><stop stop-color="#fff"/><stop offset="1" stop-color="#d6e2ee"/></linearGradient>
+<radialGradient id="halo" cx=".8" cy=".1" r=".6"><stop stop-color="#fff" stop-opacity=".8"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient>
+</defs>
+<rect width="800" height="1000" fill="url(#ciel)"/>
+<rect width="800" height="1000" fill="url(#halo)"/>
+<g fill="none" stroke="#fff" stroke-opacity=".35"><circle cx="110" cy="160" r="40"/><circle cx="690" cy="330" r="26"/><circle cx="90" cy="720" r="22"/><circle cx="720" cy="820" r="48"/></g>
+<text x="400" y="78" text-anchor="middle" font-family="Michroma, Arial Black, sans-serif" font-size="30" fill="#fff" letter-spacing="2">UNE PHRASE · TROIS CLAVIERS</text>
+<rect x="190" y="120" width="420" height="840" rx="56" fill="url(#tel)" stroke="#0b2a5c" stroke-width="6"/>
+<rect x="214" y="150" width="372" height="780" rx="30" fill="url(#ecran)" stroke="#7d98b2" stroke-width="2"/>
+<rect x="214" y="150" width="372" height="56" rx="30" fill="#1757c4"/><rect x="214" y="180" width="372" height="26" fill="#1757c4"/>
+<text x="400" y="186" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="20" fill="#fff">Messages</text>
+<g font-family="Arial, sans-serif">
+<path d="M250 236h300a20 20 0 0 1 20 20v54a20 20 0 0 1-20 20H262l-16 16v-16a20 20 0 0 1-16-20v-54a20 20 0 0 1 20-20z" fill="url(#bg)" stroke="#9fb3c4" stroke-width="2"/>
+<text x="400" y="294" text-anchor="middle" font-size="32" fill="#0b1a2e">واحد القهوة عافاك</text>
+<text x="252" y="228" font-family="Space Mono, monospace" font-size="15" fill="#0b2a5c">ALPHABET ARABE</text>
+<path d="M250 392h300a20 20 0 0 1 20 20v54a20 20 0 0 1-20 20H262l-16 16v-16a20 20 0 0 1-16-20v-54a20 20 0 0 1 20-20z" fill="url(#bv)" stroke="#5aa000" stroke-width="2"/>
+<text x="400" y="450" text-anchor="middle" font-size="30" font-weight="700" fill="#0b1a2e">wa<tspan fill="#c4007a">7</tspan>ed l<tspan fill="#c4007a">9</tspan>ahwa <tspan fill="#c4007a">3</tspan>afak</text>
+<text x="252" y="384" font-family="Space Mono, monospace" font-size="15" fill="#0b2a5c">ARABIZI</text>
+<path d="M250 548h300a20 20 0 0 1 20 20v54a20 20 0 0 1-20 20H262l-16 16v-16a20 20 0 0 1-16-20v-54a20 20 0 0 1 20-20z" fill="url(#bb)" stroke="#1757c4" stroke-width="2"/>
+<text x="400" y="606" text-anchor="middle" font-size="28" font-weight="700" fill="#fff">Un café, s'il te plaît</text>
+<text x="252" y="540" font-family="Space Mono, monospace" font-size="15" fill="#0b2a5c">FRANÇAIS</text>
+</g>
+<rect x="214" y="700" width="372" height="230" fill="#c9d6e3"/>
+<g font-family="Arial, sans-serif" font-size="20" font-weight="700" text-anchor="middle" fill="#0b1a2e">
+<g id="r1">
+<rect x="224" y="714" width="30" height="40" rx="6" fill="url(#touche)" stroke="#9fb3c4"/><text x="239" y="741">1</text>
+<rect x="260" y="714" width="30" height="40" rx="6" fill="url(#touche)" stroke="#9fb3c4"/><text x="275" y="741">2</text>
+<rect x="296" y="714" width="30" height="40" rx="6" fill="#ff5edb" stroke="#9a1a7c"/><text x="311" y="741" fill="#fff">3</text>
+<rect x="332" y="714" width="30" height="40" rx="6" fill="url(#touche)" stroke="#9fb3c4"/><text x="347" y="741">4</text>
+<rect x="368" y="714" width="30" height="40" rx="6" fill="url(#touche)" stroke="#9fb3c4"/><text x="383" y="741">5</text>
+<rect x="404" y="714" width="30" height="40" rx="6" fill="url(#touche)" stroke="#9fb3c4"/><text x="419" y="741">6</text>
+<rect x="440" y="714" width="30" height="40" rx="6" fill="#ff5edb" stroke="#9a1a7c"/><text x="455" y="741" fill="#fff">7</text>
+<rect x="476" y="714" width="30" height="40" rx="6" fill="url(#touche)" stroke="#9fb3c4"/><text x="491" y="741">8</text>
+<rect x="512" y="714" width="30" height="40" rx="6" fill="#ff5edb" stroke="#9a1a7c"/><text x="527" y="741" fill="#fff">9</text>
+<rect x="548" y="714" width="30" height="40" rx="6" fill="url(#touche)" stroke="#9fb3c4"/><text x="563" y="741">0</text>
+</g>
+<g fill="url(#touche)" stroke="#9fb3c4">
+<rect x="224" y="762" width="30" height="40" rx="6"/><rect x="260" y="762" width="30" height="40" rx="6"/><rect x="296" y="762" width="30" height="40" rx="6"/><rect x="332" y="762" width="30" height="40" rx="6"/><rect x="368" y="762" width="30" height="40" rx="6"/><rect x="404" y="762" width="30" height="40" rx="6"/><rect x="440" y="762" width="30" height="40" rx="6"/><rect x="476" y="762" width="30" height="40" rx="6"/><rect x="512" y="762" width="30" height="40" rx="6"/><rect x="548" y="762" width="30" height="40" rx="6"/>
+<rect x="242" y="810" width="30" height="40" rx="6"/><rect x="278" y="810" width="30" height="40" rx="6"/><rect x="314" y="810" width="30" height="40" rx="6"/><rect x="350" y="810" width="30" height="40" rx="6"/><rect x="386" y="810" width="30" height="40" rx="6"/><rect x="422" y="810" width="30" height="40" rx="6"/><rect x="458" y="810" width="30" height="40" rx="6"/><rect x="494" y="810" width="30" height="40" rx="6"/><rect x="530" y="810" width="30" height="40" rx="6"/>
+<rect x="296" y="860" width="210" height="40" rx="8"/>
+</g>
+<text x="239" y="789">a</text><text x="275" y="789">z</text><text x="311" y="789">e</text><text x="347" y="789">r</text><text x="383" y="789">t</text><text x="419" y="789">y</text><text x="455" y="789">u</text><text x="491" y="789">i</text><text x="527" y="789">o</text><text x="563" y="789">p</text>
+<text x="257" y="837">q</text><text x="293" y="837">s</text><text x="329" y="837">d</text><text x="365" y="837">f</text><text x="401" y="837">g</text><text x="437" y="837">h</text><text x="473" y="837">j</text><text x="509" y="837">k</text><text x="545" y="837">l</text>
+<text x="226" y="887" font-size="16">ع</text><text x="550" y="887" font-size="15">FR/ع</text>
+</g>
+<g font-family="Space Mono, monospace" font-size="22" fill="#fff">
+<text x="40" y="400">3 = ع</text><text x="40" y="440">7 = ح</text><text x="40" y="480">9 = ق</text>
+</g>
+<rect x="590" y="960" width="190" height="28" rx="6" fill="#0b2a5c" fill-opacity=".7"/>
+<text x="685" y="980" text-anchor="middle" font-family="Space Mono, monospace" font-size="15" fill="#fff">ILLUSTRATION</text>
+</svg>

@@ -48,3 +48,4 @@ body.reader {
 
 .note-ia { margin-top: 18px; font: 12px var(--mono); color: #5d7a96; }
 body.reader { background-attachment: fixed; }
+.couverture img { display: block; width: 100%; height: 100%; object-fit: cover; }
