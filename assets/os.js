@@ -405,8 +405,10 @@
     });
     const poser = t => {
       for (const b of items) {
-        if (!calme && !b.pause) { b.y -= b.v * 16; if (b.y < -0.15) { b.y = 1.05; } }
-        const x = b.x * (innerWidth - 140) + 120 + (calme ? 0 : Math.sin(t / 1800 + b.p) * 18);
+        // bulle survolée : elle se fige complètement (sinon le balancement la fait sortir du curseur → aller-retour)
+        if (b.pause) continue;
+        if (!calme) { b.y -= b.v * 16; b.ph = (b.ph || 0) + 16; if (b.y < -0.15) { b.y = 1.05; } }
+        const x = b.x * (innerWidth - 140) + 120 + (calme ? 0 : Math.sin((b.ph || 0) / 1800 + b.p) * 18);
         const y = b.y * (innerHeight - 48);
         b.a.style.transform = `translate3d(${x}px, ${y}px, 0)`;
       }
@@ -415,7 +417,7 @@
     else { const tour = t => { if (!document.hidden) poser(t); requestAnimationFrame(tour); }; requestAnimationFrame(tour); }
     items.forEach(b => {
       ['pointerenter', 'focus'].forEach(ev => b.a.addEventListener(ev, () => { b.pause = true; }));
-      ['pointerleave', 'blur'].forEach(ev => b.a.addEventListener(ev, () => { b.pause = false; }));
+      ['pointerleave', 'blur'].forEach(ev => b.a.addEventListener(ev, () => { clearTimeout(b.to); b.to = setTimeout(() => { if (!b.a.matches(':hover, :focus-visible')) b.pause = false; }, 250); }));
       b.a.addEventListener('click', e => {
         if (e.metaKey || e.ctrlKey || e.shiftKey || e.button !== 0) return;
         e.preventDefault();
