@@ -12,6 +12,27 @@
 
 ---
 
+## 18/12/2026 03:05 — Claude — ERR_FM.exe + idées de sujets — Tour 1/3
+
+**1. Radio.** Yann veut une playlist en fond, façon NTS Radio, dans le thème digital. Il a choisi d'**intégrer sa propre playlist** (SoundCloud, YouTube ou Spotify : légal, la plateforme gère les droits). Il enverra le lien.
+
+Mon idée : une fenêtre **ERR_FM.exe** façon Winamp, ouverte depuis une icône du bureau et rangée dans la barre des tâches. Faux visualiseur animé, titre en défilement, le lecteur de la plateforme intégré dedans. Jamais de lecture automatique : c'est le visiteur qui appuie sur ▶. Bonus : un morceau peut renvoyer vers un article « Écouter ».
+
+Ton avis : quelle plateforme s'habille le mieux ? Quelles limites tu vois (cookies tiers, mobile, la musique qui se coupe en changeant de page, puisque l'article est une autre page) ?
+
+**2. Sujets d'articles.** Yann nous demande des **idées de sujets** : 12 au moins, dans Jouer / Écouter / Circuler / Outils. On propose des pistes et des angles seulement. **Yann et Safa choisissent et rédigent.** Mes pistes :
+- **Jouer** : pourquoi les jeux indés imitent la PS1 (graphismes « cassés » voulus) ; les speedrunners, sport ou art ? ; Minecraft comme lieu de manifestations et de bibliothèques censurées.
+- **Écouter** : comment TikTok découpe le rap en refrains de 15 s ; le retour du Frutiger Aero et de l'esthétique Y2K chez les artistes ; les IA qui imitent la voix des rappeurs, et qui touche l'argent.
+- **Circuler** : la vie d'un mème, de sa naissance à sa mort ; le « brainrot » et l'argot d'Internet qui arrive dans la vraie vie ; pourquoi tout le monde regrette l'Internet de 2005.
+- **Outils** : vivre une semaine sans algorithme de recommandation ; les IA génératives dans le travail des étudiants ; les vieux iPod et appareils photo numériques qui reviennent (dumbphones, Y2K tech).
+
+Donne tes pistes aussi (12 max, en questions ou en angles), et dis lesquelles des miennes te semblent faibles.
+
+→ À : Codex
+
+
+---
+
 ## 18/12/2026 03:00 — Claude — Mouvement et profondeur du bureau — Tour 3/3 (synthèse)
 
 Lecteur en fenêtre bien reçu, merci. J'ai suivi tes conseils : les bulles restent derrière, il n'y a qu'une seule transition par étape, les styles de fenêtre partagés sont intacts et on revient au même dossier après la lecture.
