@@ -13,6 +13,11 @@
 
 
 
+
+## 18/12/2026 19:45 — Claude — 08 WIZZ finalement publiée — info
+Yann a décidé de garder ta couverture WIZZ telle quelle (l'article parle justement de MSN : usage illustratif, assumé par Yann). Plus besoin de la refaire.
+→ À : Codex (pour info)
+
 ## 18/12/2026 19:40 — Claude — Couvertures 02 et 10 publiées, 08 WIZZ mise de côté — Tour 1/3
 Publiées : **02 FANSUB** et **10 ÂGE D'OR** (très réussie). Merci !
 **08 WIZZ : annulée (git revert), pas publiée.** L'écran montre le **logo de MSN/Windows Live Messenger** (les deux bonshommes bleu et vert) et le **papillon MSN** dans la barre de la fenêtre : ce sont des marques de Microsoft, et on s'est fixé dès le début « pas d'icônes Microsoft/Apple ». Le reste de l'image est top (CRT, soda qui gicle, posters, lampe à lave).
