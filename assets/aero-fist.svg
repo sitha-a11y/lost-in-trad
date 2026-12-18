@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 64 64">
+  <defs>
+    <linearGradient id="glass" x2=".2" y2="1">
+      <stop stop-color="#fff"/>
+      <stop offset=".18" stop-color="#009aff"/>
+      <stop offset=".47" stop-color="#78ffff"/>
+      <stop offset=".61" stop-color="#018ce1"/>
+      <stop offset=".81" stop-color="#41fff0"/>
+      <stop offset="1" stop-color="#0581ed"/>
+    </linearGradient>
+    <path id="hand" d="M24 58Q24 53 18 49L8 37Q4 30 12 26L12 20C12 12 21 11 24 16C25 8 35 8 37 15C41 9 49 12 49 19C54 15 59 20 58 26L55 41Q54 46 48 51L46 58Z"/>
+  </defs>
+  <g stroke-linejoin="round">
+    <use href="#hand" fill="none" stroke="#fff" stroke-width="5"/>
+    <use href="#hand" fill="url(#glass)" stroke="#002d85" stroke-width="3"/>
+    <use href="#hand" fill="none" stroke="#38dfff"/>
+  </g>
+  <g stroke-linecap="round" fill="none">
+<path d="M12 26Q15 23 19 26L30 33Q31 40 22 39L17 36M24 16L24 28M37 15L36 31Q35 35 30 33M49 19L47 33Q42 40 36 33M47 33Q49 39 55 35" stroke="#034895" stroke-width="2.5"/>
+<path d="M15 22Q15 16 20 17M27 21Q26 13 32 14M40 23Q40 15 45 16M51 27Q52 21 55 23M12 31Q13 27 17 29L24 34M30 46Q37 50 45 44" stroke="white" stroke-width="2.4"/>
+<path d="M10 34L17 43M51 41L45 50" stroke="#adff13" stroke-width="2.4"/>
+</g></svg>
