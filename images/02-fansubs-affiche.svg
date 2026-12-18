@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="1000" viewBox="0 0 800 1000">
+  <defs>
+    <linearGradient id="back" x2=".82" y2="1"><stop stop-color="#13132e"/><stop offset="1" stop-color="#070d1d"/></linearGradient>
+    <radialGradient id="halo"><stop stop-color="#223b58" stop-opacity=".85"/><stop offset="1" stop-color="#223b58" stop-opacity="0"/></radialGradient>
+    <linearGradient id="metal" x2=".32" y2="1">
+      <stop stop-color="#f4fbef"/><stop offset=".24" stop-color="#90e9f4"/><stop offset=".49" stop-color="#43849a"/><stop offset=".52" stop-color="#173343"/><stop offset="1" stop-color="#73b9c9"/>
+    </linearGradient>
+    <linearGradient id="glass" x2=".55" y2="1"><stop stop-color="#c1fbff" stop-opacity=".84"/><stop offset=".47" stop-color="#36bbd3" stop-opacity=".34"/><stop offset="1" stop-color="#113d5c" stop-opacity=".44"/></linearGradient>
+    <linearGradient id="paper" x2="1" y2=".6"><stop stop-color="#a8cfac"/><stop offset=".52" stop-color="#edf0cf"/><stop offset="1" stop-color="#aabdb1"/></linearGradient>
+    <pattern id="grid" width="48" height="48" patternUnits="userSpaceOnUse"><path d="M48 0H0V48" fill="none" stroke="#90e9f4" stroke-opacity=".14"/></pattern>
+    <pattern id="scan" width="4" height="5" patternUnits="userSpaceOnUse"><path d="M0 .5H4" stroke="#010705" stroke-opacity=".2"/></pattern>
+    <filter id="grain" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency=".7" numOctaves="3" seed="2"/><feColorMatrix type="saturate" values="0"/></filter>
+</defs>
+  <rect width="800" height="1000" fill="url(#back)"/>
+  <ellipse cx="414" cy="480" rx="480" ry="480" fill="url(#halo)"/>
+  <rect x="41" y="163" width="718" height="675" fill="url(#grid)"/>
+  <path d="M23 18H777V982H23Z" fill="none" stroke="#90e9f4" stroke-opacity=".22"/>
+  <path d="M45 195v-32h32m646 0h32v32m0 611v32h-32m-646 0H45v-32" fill="none" stroke="#90e9f4" stroke-opacity=".66" stroke-width="2"/>
+  <g transform="translate(97 231)">
+      <rect x="0" y="0" width="606" height="216" rx="14" fill="#10132b" stroke="#b6ff3b" stroke-width="3"/>
+      <circle cx="451" cy="69" r="44" fill="#b6ff3b" opacity=".73"/>
+      <path d="M4 139 138 43 227 131 315 74 357 108 419 62 602 141V164H4Z" fill="#375068"/>
+      <path d="M4 157 100 121 187 150 266 107 342 150 487 119 602 142V174H4Z" fill="#161c39"/>
+      <path d="M276 148v-43l18-26 15 26v43m33 0v-30l15-19 14 19v30" fill="#101623"/>
+      <rect x="84" y="157" width="438" height="44" rx="4" fill="#090d1c" stroke="#b6ff3b" stroke-opacity=".37"/>
+      <text x="303" y="185" text-anchor="middle" font-family="monospace" font-size="21" letter-spacing="0.4" fill="#f1f8eb">Attends-moi, Ren-kun.</text>
+    </g><g transform="translate(97 530)">
+      <rect x="0" y="0" width="606" height="216" rx="14" fill="#10132b" stroke="#90e9f4" stroke-width="3"/>
+      <circle cx="451" cy="69" r="44" fill="#90e9f4" opacity=".73"/>
+      <path d="M4 139 138 43 227 131 315 74 357 108 419 62 602 141V164H4Z" fill="#375068"/>
+      <path d="M4 157 100 121 187 150 266 107 342 150 487 119 602 142V174H4Z" fill="#161c39"/>
+      <path d="M276 148v-43l18-26 15 26v43m33 0v-30l15-19 14 19v30" fill="#101623"/>
+      <rect x="84" y="157" width="438" height="44" rx="4" fill="#090d1c" stroke="#90e9f4" stroke-opacity=".37"/>
+      <text x="303" y="185" text-anchor="middle" font-family="monospace" font-size="21" letter-spacing="0.4" fill="#f1f8eb">Attends-moi, Ren.</text>
+    </g><text x="98" y="211" text-anchor="start" font-family="monospace" font-size="20" letter-spacing="2" fill="#b6ff3b">A / FAN</text><text x="98" y="511" text-anchor="start" font-family="monospace" font-size="20" letter-spacing="2" fill="#90e9f4">B / AUTRE TRADUCTION</text>
+  <rect width="800" height="1000" fill="url(#scan)"/>
+  <rect width="800" height="1000" filter="url(#grain)" opacity=".16" style="mix-blend-mode:soft-light"/>
+  <g transform="rotate(-4 221 116)">
+    <path d="m55 77 310 5-9 11 11 12-10 10 5 15-12 17-297-7 11-13-10-13 12-13Z" fill="#060911" opacity=".8" transform="translate(4 7)"/>
+    <path d="m55 77 310 5-9 11 11 12-10 10 5 15-12 17-297-7 11-13-10-13 12-13Z" fill="url(#paper)"/>
+    <path d="m70 88 278 5m-282 38 282 7" stroke="#fcffe0" opacity=".55"/>
+    <text x="84" y="122" text-anchor="start" font-family="monospace" font-size="25" letter-spacing="3" fill="#142a22">ERR404R / 02</text>
+  </g>
+  <path d="M58 866H742M58 864V849m684 15v-15" stroke="#90e9f4" opacity=".5"/>
+  <text x="61" y="927" text-anchor="start" font-family="monospace" font-size="37" letter-spacing="2.1" fill="#b6ff3b">FANSUBS</text>
+  <text x="64" y="960" text-anchor="start" font-family="monospace" font-size="15" letter-spacing="2" fill="#90e9f4">UNE SCÈNE, DEUX SOUS-TITRES</text>
+</svg>

@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="1000" viewBox="0 0 800 1000">
+  <defs>
+    <linearGradient id="back" x2=".82" y2="1"><stop stop-color="#082129"/><stop offset="1" stop-color="#070d1d"/></linearGradient>
+    <radialGradient id="halo"><stop stop-color="#195356" stop-opacity=".85"/><stop offset="1" stop-color="#195356" stop-opacity="0"/></radialGradient>
+    <linearGradient id="metal" x2=".32" y2="1">
+      <stop stop-color="#f4fbef"/><stop offset=".24" stop-color="#85e5ef"/><stop offset=".49" stop-color="#43849a"/><stop offset=".52" stop-color="#173343"/><stop offset="1" stop-color="#73b9c9"/>
+    </linearGradient>
+    <linearGradient id="glass" x2=".55" y2="1"><stop stop-color="#c1fbff" stop-opacity=".84"/><stop offset=".47" stop-color="#36bbd3" stop-opacity=".34"/><stop offset="1" stop-color="#113d5c" stop-opacity=".44"/></linearGradient>
+    <linearGradient id="paper" x2="1" y2=".6"><stop stop-color="#a8cfac"/><stop offset=".52" stop-color="#edf0cf"/><stop offset="1" stop-color="#aabdb1"/></linearGradient>
+    <pattern id="grid" width="48" height="48" patternUnits="userSpaceOnUse"><path d="M48 0H0V48" fill="none" stroke="#85e5ef" stroke-opacity=".14"/></pattern>
+    <pattern id="scan" width="4" height="5" patternUnits="userSpaceOnUse"><path d="M0 .5H4" stroke="#010705" stroke-opacity=".2"/></pattern>
+    <filter id="grain" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency=".7" numOctaves="3" seed="3"/><feColorMatrix type="saturate" values="0"/></filter>
+</defs>
+  <rect width="800" height="1000" fill="url(#back)"/>
+  <ellipse cx="414" cy="480" rx="480" ry="480" fill="url(#halo)"/>
+  <rect x="41" y="163" width="718" height="675" fill="url(#grid)"/>
+  <path d="M23 18H777V982H23Z" fill="none" stroke="#85e5ef" stroke-opacity=".22"/>
+  <path d="M45 195v-32h32m646 0h32v32m0 611v32h-32m-646 0H45v-32" fill="none" stroke="#85e5ef" stroke-opacity=".66" stroke-width="2"/>
+
+  <circle cx="270" cy="489" r="208" fill="none" stroke="#a8fcff" stroke-opacity=".30" stroke-width="2" stroke-dasharray="2 11"/>
+  <circle cx="532" cy="489" r="207" fill="none" stroke="#b6ff3b" stroke-opacity=".26"/>
+  <path d="M94 559H705" stroke="#a4ebf6" stroke-opacity=".34"/>
+  <polyline points="76.0,560.0 80.3,568.0 84.6,571.7 89.0,569.1 93.3,561.5 97.6,552.9 101.9,547.9 106.2,549.4 110.6,556.8 114.9,566.3 119.2,572.8 123.5,572.5 127.8,565.2 132.2,554.6 136.5,546.3 140.8,545.2 145.1,552.2 149.4,564.1 153.8,574.6 158.1,577.6 162.4,570.9 166.7,557.6 171.0,544.7 175.4,539.5 179.7,545.5 184.0,560.0 188.3,575.6 192.6,583.5 197.0,578.7 201.3,563.1 205.6,544.8 209.9,533.7 214.2,536.7 218.6,552.9 222.9,574.1 227.2,588.7 231.5,588.1 235.8,571.7 240.2,547.9 244.5,529.6 248.8,527.2 253.1,543.0 257.4,569.0 261.8,591.3 266.1,597.2 270.4,582.8 274.7,555.0 279.0,528.9 283.4,519.0 287.7,531.3 292.0,560.0 296.3,589.7 300.6,604.0 305.0,594.5 309.3,565.7 313.6,532.9 317.9,514.0 322.2,520.0 326.6,548.1 330.9,583.4 335.2,606.7 339.5,604.8 343.8,578.4 348.2,541.4 352.5,514.0 356.8,511.3 361.1,535.2 365.4,572.9 369.8,604.0 374.1,611.4 378.4,590.9 382.7,553.4 387.0,519.3 391.4,507.2 395.7,523.7 400.0,560.0 404.3,596.3 408.6,612.8 413.0,600.7 417.3,566.6 421.6,529.1 425.9,508.6 430.2,516.0 434.6,547.1 438.9,584.8 443.2,608.7 447.5,606.0 451.8,578.6 456.2,541.6 460.5,515.2 464.8,513.3 469.1,536.6 473.4,571.9 477.8,600.0 482.1,606.0 486.4,587.1 490.7,554.3 495.0,525.5 499.4,516.0 503.7,530.3 508.0,560.0 512.3,588.7 516.6,601.0 521.0,591.1 525.3,565.0 529.6,537.2 533.9,522.8 538.2,528.7 542.6,551.0 546.9,577.0 551.2,592.8 555.5,590.4 559.8,572.1 564.2,548.3 568.5,531.9 572.8,531.3 577.1,545.9 581.4,567.1 585.8,583.3 590.1,586.3 594.4,575.2 598.7,556.9 603.0,541.3 607.4,536.5 611.7,544.4 616.0,560.0 620.3,574.5 624.6,580.5 629.0,575.3 633.3,562.4 637.6,549.1 641.9,542.4 646.2,545.4 650.6,555.9 654.9,567.8 659.2,574.8 663.5,573.7 667.8,565.4 672.2,554.8 676.5,547.5 680.8,547.2 685.1,553.7 689.4,563.2 693.8,570.6 698.1,572.1 702.4,567.1 706.7,558.5 711.0,550.9 715.4,548.3 719.7,552.0 724.0,560.0" fill="none" stroke="#9de8ef" stroke-width="3" opacity=".63"/>
+  <g transform="translate(145 252) rotate(-8 103 184)">
+    <path d="M38 182v36a69 69 0 0 0 138 0v-36M107 290v63m-62 0h124" fill="none" stroke="url(#metal)" stroke-width="15" stroke-linecap="round"/>
+    <rect x="62" y="38" width="90" height="223" rx="45" fill="url(#metal)" stroke="#d3fbfa" stroke-width="3"/>
+    <path d="M81 86h52m-61 20h70m-70 20h70m-70 20h70m-61 20h52" stroke="#17465b" stroke-width="6" stroke-linecap="round"/>
+    <path d="M80 198v28" stroke="#c9fcf8" stroke-opacity=".55" stroke-width="5" stroke-linecap="round"/>
+  </g>
+  <g transform="translate(406 322) rotate(8 128 142)">
+    <rect width="255" height="284" rx="26" fill="url(#glass)" stroke="#a4e7ef" stroke-width="3"/>
+    <rect x="17" y="23" width="221" height="191" rx="12" fill="#0b192c" stroke="#54a8bb"/>
+    <circle cx="57" cy="72" r="17" fill="#b6ff3b"/>
+    <path d="M86 67h108m-108 14h69M40 118h147m-147 30h115m-115 30h135" fill="none" stroke="#94ddeb" stroke-width="6" stroke-linecap="round"/>
+    <path d="m110 229 31 16-31 16Z" fill="#c6f7fa"/>
+  </g>
+  <text x="238" y="705" text-anchor="middle" font-family="monospace" font-size="23" letter-spacing="2" fill="#9de8ef">STUDIO</text>
+  <text x="560" y="705" text-anchor="middle" font-family="monospace" font-size="23" letter-spacing="2" fill="#b6ff3b">FILE AUTO</text>
+
+  <rect width="800" height="1000" fill="url(#scan)"/>
+  <rect width="800" height="1000" filter="url(#grain)" opacity=".16" style="mix-blend-mode:soft-light"/>
+  <g transform="rotate(-4 221 116)">
+    <path d="m55 77 310 5-9 11 11 12-10 10 5 15-12 17-297-7 11-13-10-13 12-13Z" fill="#060911" opacity=".8" transform="translate(4 7)"/>
+    <path d="m55 77 310 5-9 11 11 12-10 10 5 15-12 17-297-7 11-13-10-13 12-13Z" fill="url(#paper)"/>
+    <path d="m70 88 278 5m-282 38 282 7" stroke="#fcffe0" opacity=".55"/>
+    <text x="84" y="122" text-anchor="start" font-family="monospace" font-size="25" letter-spacing="3" fill="#142a22">ERR404R / 03</text>
+  </g>
+  <path d="M58 866H742M58 864V849m684 15v-15" stroke="#85e5ef" opacity=".5"/>
+  <text x="61" y="927" text-anchor="start" font-family="monospace" font-size="37" letter-spacing="2.1" fill="#b6ff3b">RADIO HUMAINE</text>
+  <text x="64" y="960" text-anchor="start" font-family="monospace" font-size="15" letter-spacing="2" fill="#85e5ef">DEUX FAÇONS DE CHOISIR</text>
+</svg>

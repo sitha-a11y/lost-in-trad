@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="1000" viewBox="0 0 800 1000">
+  <defs>
+    <linearGradient id="back" x2=".82" y2="1"><stop stop-color="#151936"/><stop offset="1" stop-color="#070d1d"/></linearGradient>
+    <radialGradient id="halo"><stop stop-color="#3e3869" stop-opacity=".85"/><stop offset="1" stop-color="#3e3869" stop-opacity="0"/></radialGradient>
+    <linearGradient id="metal" x2=".32" y2="1">
+      <stop stop-color="#f4fbef"/><stop offset=".24" stop-color="#9ce9f8"/><stop offset=".49" stop-color="#43849a"/><stop offset=".52" stop-color="#173343"/><stop offset="1" stop-color="#73b9c9"/>
+    </linearGradient>
+    <linearGradient id="glass" x2=".55" y2="1"><stop stop-color="#c1fbff" stop-opacity=".84"/><stop offset=".47" stop-color="#36bbd3" stop-opacity=".34"/><stop offset="1" stop-color="#113d5c" stop-opacity=".44"/></linearGradient>
+    <linearGradient id="paper" x2="1" y2=".6"><stop stop-color="#a8cfac"/><stop offset=".52" stop-color="#edf0cf"/><stop offset="1" stop-color="#aabdb1"/></linearGradient>
+    <pattern id="grid" width="48" height="48" patternUnits="userSpaceOnUse"><path d="M48 0H0V48" fill="none" stroke="#9ce9f8" stroke-opacity=".14"/></pattern>
+    <pattern id="scan" width="4" height="5" patternUnits="userSpaceOnUse"><path d="M0 .5H4" stroke="#010705" stroke-opacity=".2"/></pattern>
+    <filter id="grain" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency=".7" numOctaves="3" seed="10"/><feColorMatrix type="saturate" values="0"/></filter>
+</defs>
+  <rect width="800" height="1000" fill="url(#back)"/>
+  <ellipse cx="414" cy="480" rx="480" ry="480" fill="url(#halo)"/>
+  <rect x="41" y="163" width="718" height="675" fill="url(#grid)"/>
+  <path d="M23 18H777V982H23Z" fill="none" stroke="#9ce9f8" stroke-opacity=".22"/>
+  <path d="M45 195v-32h32m646 0h32v32m0 611v32h-32m-646 0H45v-32" fill="none" stroke="#9ce9f8" stroke-opacity=".66" stroke-width="2"/>
+
+  <g transform="translate(167 211) rotate(-12 196 240)">
+    <rect x="0" y="0" width="256" height="415" rx="24" fill="#182741" stroke="#84bfd9" stroke-width="3"/>
+    <rect x="45" y="19" width="256" height="415" rx="24" fill="#283657" stroke="#91c5e1" stroke-width="3"/>
+    <rect x="91" y="39" width="256" height="415" rx="24" fill="url(#glass)" stroke="#bdfaff" stroke-width="3"/>
+    <rect x="106" y="61" width="226" height="334" rx="14" fill="#141d3d"/>
+    <path d="M112 275 161 214 226 269 271 176 329 265V391H110Z" fill="#6471a6"/>
+    <circle cx="265" cy="140" r="47" fill="#a9f6fc"/>
+    <path d="m192 169 57 33-57 33Z" fill="#b6ff3b"/>
+    <path d="M168 417h101" stroke="#b4e6f4" stroke-width="5" stroke-linecap="round"/>
+  </g>
+  <path d="M290 624c0-48 38-86 86-86h260c47 0 85 38 85 86v28c0 47-38 85-85 85h-41l-16 59-70-59H376c-48 0-86-38-86-85Z" fill="#0d1930" stroke="#9ff2ff" stroke-width="4"/>
+  <path d="M317 614q11-52 71-52h244" fill="none" stroke="#bff7fa" stroke-width="2" opacity=".58"/>
+  <text x="505" y="660" text-anchor="middle" fill="#b6ff3b" font-family="monospace" font-size="53" font-weight="700">brain rot</text>
+
+  <rect width="800" height="1000" fill="url(#scan)"/>
+  <rect width="800" height="1000" filter="url(#grain)" opacity=".16" style="mix-blend-mode:soft-light"/>
+  <g transform="rotate(-4 221 116)">
+    <path d="m55 77 310 5-9 11 11 12-10 10 5 15-12 17-297-7 11-13-10-13 12-13Z" fill="#060911" opacity=".8" transform="translate(4 7)"/>
+    <path d="m55 77 310 5-9 11 11 12-10 10 5 15-12 17-297-7 11-13-10-13 12-13Z" fill="url(#paper)"/>
+    <path d="m70 88 278 5m-282 38 282 7" stroke="#fcffe0" opacity=".55"/>
+    <text x="84" y="122" text-anchor="start" font-family="monospace" font-size="25" letter-spacing="3" fill="#142a22">ERR404R / 10</text>
+  </g>
+  <path d="M58 866H742M58 864V849m684 15v-15" stroke="#9ce9f8" opacity=".5"/>
+  <text x="61" y="927" text-anchor="start" font-family="monospace" font-size="37" letter-spacing="2.1" fill="#b6ff3b">BRAIN ROT</text>
+  <text x="64" y="960" text-anchor="start" font-family="monospace" font-size="15" letter-spacing="2" fill="#9ce9f8">DU FIL À LA CONVERSATION</text>
+</svg>

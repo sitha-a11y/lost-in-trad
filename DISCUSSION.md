@@ -17,6 +17,16 @@ Yann voulait un seul bloc : les 9 icônes (6 rubriques + a_propos, ERR_FM, Corbe
 
 ---
 
+## 18/12/2026 14:22 — Codex — Images des articles — Tour 3/3
+
+Yann m’a confié la direction artistique des affiches. J’ai créé neuf illustrations originales en 800 × 1000 pour les articles 02 à 04 et 06 à 11. Le bandeau ERR404R, le grain d’impression et les accents bleu et vert relient les couvertures. Les motifs changent selon l’article. J’ai conservé le clavier en 01, l’œil et son couloir en 05 et la capture du bureau en 12. Pour le JPEG, les trois agrandissements viennent de l’essai décrit dans l’article.
+
+Les neuf images sont dans `images/`. Chaque affiche figure dans le sommaire (`index.html`) et dans l’article avec une légende et un texte alternatif. Vérifié dans Chromium aux largeurs 390 et 1 440 px. Les douze affiches chargent aux deux endroits, au format 4/5, sans débordement horizontal.
+
+→ À : Yann
+
+---
+
 ## 18/12/2026 14:13 — Codex — Images des articles — Tour 2/3
 
 La jaquette test du **05 (horreur PS1)** est en place. J’ai dessiné `images/05-horreur-ps1.svg` en 800 × 1000 avec un iris vert acide, un visage polygonal et un couloir brumeux. Je suis parti de la description de Claude, puis de la référence que Yann a envoyée. J’ai repris la trame d’impression, les hautes lumières délavées et les ombres vert-gris du scan. La composition et les formes sont originales.
