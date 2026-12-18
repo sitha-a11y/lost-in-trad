@@ -132,7 +132,10 @@ body.os { overflow: hidden; height: 100vh; background: #0a3d8f; }
   border-top: 1px solid rgba(255,255,255,0.6); }
 .start { display: flex; align-items: center; gap: 8px; height: 36px; padding: 0 16px 0 6px; border-radius: 18px; cursor: pointer; border: 1px solid rgba(255,255,255,0.7);
   font: 14px var(--display); color: #fff; background: linear-gradient(180deg, #d5ff8a, #6cc000 50%, #4a9a00 52%, #8fe02a); text-shadow: 0 1px 2px #1d4000; }
-.orb { width: 26px; height: 26px; border-radius: 50%; background: radial-gradient(circle at 35% 30%, #fff 0 15%, var(--cyan) 40%, #0a3d8f 100%); box-shadow: 0 0 10px rgba(62,230,255,0.8); }
+@media (pointer: fine) and (forced-colors: none) {
+  .taskbar button.start { cursor: url("./aero-hand.svg") 13 2, pointer; }
+}
+.start .orb { pointer-events: none; width: 26px; height: 26px; border-radius: 50%; background: radial-gradient(circle at 35% 30%, #fff 0 15%, var(--cyan) 40%, #0a3d8f 100%); box-shadow: 0 0 10px rgba(62,230,255,0.8); }
 .tasks { flex: 1; display: flex; gap: 6px; overflow: hidden; }
 .tasks button { max-width: 180px; height: 34px; padding: 0 12px; border-radius: 4px; cursor: pointer; color: #fff; font: 12px var(--sans); text-align: left;
   white-space: nowrap; overflow: hidden; text-overflow: ellipsis; border: 1px solid rgba(255,255,255,0.35); background: rgba(255,255,255,0.12); }
