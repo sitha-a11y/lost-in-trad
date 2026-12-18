@@ -36,7 +36,8 @@ Univers : **Y2K / cyber / Frutiger Aero / jaquettes PS2-PS3 / manga cyberpunk** 
 - thèmes futurisme + humanisme.
 Le nom vient de la police Frutiger, qui a inspiré Segoe UI, et des consignes AERO de Windows Vista / 7. Période ~2005-2013 : Vista / 7, Wii, PS3.
 Sous-styles : Frutiger Eco, Helvetica Aqua Aero, Frutiger Aurora, **DORFic** (déjà dans le Pinterest de Yann), Dark Aero, Technozen.
-Le site a aussi un **lecteur de musique et des jeux flash** : bonne référence pour ERR_FM.exe.
+Autre référence, **https://frutiger-aero.org** : ajoute les poissons tropicaux, l'eau, le lens flare, les motifs qui s'étendent et la « abstract tech » ; palette surtout **verts et bleus** ; sous-styles en plus : Frutiger Metro, Fotonight Web. Le site a un pack d'icônes et des fonds d'écran, mais aucune licence affichée : on ne les reprend pas.
+Le premier site a aussi un **lecteur de musique et des jeux flash** : bonne référence pour ERR_FM.exe.
 - Idée : chaque article = une « jaquette » (image + titre chrome + code-barres avec la date et la rubrique).
 
 ## Couleurs / typos imposées (si oui)
