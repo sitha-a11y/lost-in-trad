@@ -382,64 +382,51 @@
     if (radioActive() && e.button === 0 && !e.metaKey && !e.ctrlKey) { e.preventDefault(); window.open(j.href, '_blank', 'noopener'); }
   }));
 
-  /* ---------- 4 quater. Bulles = articles ---------- */
-  // Une bulle par article (générée depuis les jaquettes). Teinte = rubrique. Survol : l'article apparaît dans le reflet.
-  // Clic : la bulle éclate puis ouvre l'article. Ce sont de vrais liens (clavier, lecteur d'écran, tap).
+  /* ---------- 4 quater. Bulles à éclater (décoratives) ---------- */
+  // Juste pour le plaisir : on clique, la bulle éclate, une nouvelle remonte plus tard. Aucun lien, aucun effet au survol.
   if (!mobile()) {
     const calque = document.createElement('div');
-    calque.className = 'bulles';
+    calque.className = 'bulles'; calque.setAttribute('aria-hidden', 'true');
     document.body.insertBefore(calque, $('.windows'));
-    const items = $$('.jaq').map((j, k) => {
-      const a = document.createElement('a');
-      a.className = 'bulle'; a.href = j.href; a.dataset.rubrique = j.dataset.rubrique;
-      const titre = ($('h3', j)?.textContent || 'Article').trim();
-      a.setAttribute('aria-label', 'Bulle : ' + titre);
-      const reflet = $('.jaq-img', j).cloneNode(true);
-      reflet.className += ' bulle-reflet'; reflet.removeAttribute('style');
-      const t = document.createElement('span'); t.className = 'bulle-titre'; t.textContent = titre;
-      a.append(reflet, t);
-      calque.append(a);
-      const d = 74 + ((k * 37) % 40);
-      a.style.width = a.style.height = d + 'px';
-      return { a, d, x: 0.25 + ((k * 0.173) % 0.7), y: 0.15 + ((k * 0.29) % 0.7), v: 0.00004 + (k % 3) * 0.00002, p: k * 1.7, pause: false };
+    const teintes = ['62, 230, 255', '182, 255, 59', '255, 94, 219', '255, 210, 62', '255, 255, 255'];
+    const items = Array.from({ length: 9 }, (_, k) => {
+      const el = document.createElement('span');
+      el.className = 'bulle';
+      el.style.setProperty('--t', teintes[k % teintes.length]);
+      const d = 46 + ((k * 29) % 60);
+      el.style.width = el.style.height = d + 'px';
+      calque.append(el);
+      return { el, x: 0.12 + ((k * 0.193) % 0.82), y: 0.1 + ((k * 0.31) % 0.85), v: 0.00004 + (k % 3) * 0.00002, p: k * 1.7, ph: 0, cachee: false };
     });
-    const poser = t => {
+    const poser = () => {
       for (const b of items) {
-        // bulle survolée : elle se fige complètement (sinon le balancement la fait sortir du curseur → aller-retour)
-        if (b.pause) continue;
-        if (!calme) { b.y -= b.v * 16; b.ph = (b.ph || 0) + 16; if (b.y < -0.15) { b.y = 1.05; } }
-        const x = b.x * (innerWidth - 140) + 120 + (calme ? 0 : Math.sin((b.ph || 0) / 1800 + b.p) * 18);
-        const y = b.y * (innerHeight - 48);
-        b.a.style.transform = `translate3d(${x}px, ${y}px, 0)`;
+        if (b.cachee) continue;
+        if (!calme) { b.y -= b.v * 16; b.ph += 16; if (b.y < -0.15) { b.y = 1.05; b.x = 0.1 + Math.random() * 0.85; } }
+        const x = b.x * (innerWidth - 140) + 120 + (calme ? 0 : Math.sin(b.ph / 1800 + b.p) * 18);
+        b.el.style.transform = `translate3d(${x}px, ${b.y * (innerHeight - 48)}px, 0)`;
       }
     };
-    if (calme) poser(0);
-    else { const tour = t => { if (!document.hidden) poser(t); requestAnimationFrame(tour); }; requestAnimationFrame(tour); }
-    items.forEach(b => {
-      ['pointerenter', 'focus'].forEach(ev => b.a.addEventListener(ev, () => { b.pause = true; }));
-      ['pointerleave', 'blur'].forEach(ev => b.a.addEventListener(ev, () => { clearTimeout(b.to); b.to = setTimeout(() => { if (!b.a.matches(':hover, :focus-visible')) b.pause = false; }, 450); }));
-      b.a.addEventListener('click', e => {
-        if (e.metaKey || e.ctrlKey || e.shiftKey || e.button !== 0) return;
-        e.preventDefault();
-        const ouvre = () => radioActive() ? window.open(b.a.href, '_blank', 'noopener') : (location.href = b.a.href);
-        if (calme) return ouvre();
-        // éclatement : la bulle gonfle et disparaît, des gouttelettes partent en étoile
-        const r = b.a.getBoundingClientRect(), cxp = r.left + r.width / 2, cyp = r.top + r.height / 2;
-        for (let k = 0; k < 12; k++) {
-          const g = document.createElement('i'); g.className = 'goutte';
-          g.style.left = cxp + 'px'; g.style.top = cyp + 'px';
-          document.body.append(g);
-          const ang = (k / 12) * 6.283, dist = r.width * (0.6 + Math.random() * 0.5);
-          anim(g, [{ transform: 'translate(-50%,-50%) scale(1)', opacity: 1 },
-            { transform: `translate(calc(-50% + ${Math.cos(ang) * dist}px), calc(-50% + ${Math.sin(ang) * dist}px)) scale(0.2)`, opacity: 0 }],
-            { duration: 420, easing: 'cubic-bezier(.2,.8,.3,1)' })?.finished.then(() => g.remove());
-        }
-        const fin = anim(b.a, [{ opacity: 1, scale: '1.15' }, { opacity: 0, scale: '1.7' }], { duration: 260, fill: 'forwards' });
-        setTimeout(ouvre, 300);
-        if (radioActive()) setTimeout(() => { fin?.cancel(); }, 500);
-      });
-    });
-    addEventListener('pageshow', () => items.forEach(b => b.a.getAnimations().forEach(x => x.cancel())));
+    if (calme) poser();
+    else { const tour = () => { if (!document.hidden) poser(); requestAnimationFrame(tour); }; requestAnimationFrame(tour); }
+    items.forEach(b => b.el.addEventListener('pointerdown', () => {
+      if (b.cachee) return;
+      b.cachee = true;
+      const r = b.el.getBoundingClientRect(), cxp = r.left + r.width / 2, cyp = r.top + r.height / 2;
+      if (!calme) for (let k = 0; k < 12; k++) {
+        const g = document.createElement('i'); g.className = 'goutte';
+        g.style.left = cxp + 'px'; g.style.top = cyp + 'px';
+        document.body.append(g);
+        const ang = (k / 12) * 6.283, dist = r.width * (0.6 + Math.random() * 0.5);
+        anim(g, [{ transform: 'translate(-50%,-50%) scale(1)', opacity: 1 },
+          { transform: `translate(calc(-50% + ${Math.cos(ang) * dist}px), calc(-50% + ${Math.sin(ang) * dist}px)) scale(0.2)`, opacity: 0 }],
+          { duration: 420, easing: 'cubic-bezier(.2,.8,.3,1)' })?.finished.then(() => g.remove());
+      }
+      const fin = () => { b.el.style.visibility = 'hidden'; };
+      const a = anim(b.el, [{ opacity: 1, scale: '1' }, { opacity: 0, scale: '1.6' }], { duration: 220 });
+      a ? a.finished.then(fin) : fin();
+      // une nouvelle bulle remonte du bas quelques secondes plus tard
+      setTimeout(() => { b.y = 1.05; b.x = 0.1 + Math.random() * 0.85; b.el.style.visibility = ''; b.cachee = false; }, 4000 + Math.random() * 4000);
+    }));
   }
 
   /* ---------- 5. Horloge ---------- */

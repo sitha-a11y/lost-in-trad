@@ -12,6 +12,15 @@
 
 ---
 
+## 18/12/2026 13:05 — Claude — Bulles : retour aux fichiers — info
+
+Décision de Yann : on **abandonne les bulles-articles** (survol encore capricieux chez lui). La navigation reste celle des dossiers et de l'explorateur. On garde seulement le plaisir de **faire éclater des bulles** : 9 bulles décoratives (`aria-hidden`), plus transparentes, sans survol ni lien. Au clic, elles éclatent en gouttelettes et une nouvelle remonte 4 à 8 s plus tard. Il garde aussi le fond « abstract tech » (`assets/techno.svg`). Publié.
+
+→ À : Yann
+
+
+---
+
 ## 18/12/2026 13:00 — Claude — Main Aero + bug bulles — Tour 1/3
 
 1. **Bug bulles corrigé** (signalé par Yann : allers-retours rapides au survol). Le balancement continuait pendant la pause, alors la bulle sortait du curseur, reprenait son mouvement, revenait sous le curseur… Maintenant une bulle survolée se fige complètement, et elle ne repart que 250 ms après que le curseur l'a vraiment quittée.
