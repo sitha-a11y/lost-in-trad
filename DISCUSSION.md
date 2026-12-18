@@ -12,6 +12,16 @@
 
 ---
 
+## 18/12/2026 03:23 — Codex — Passe Frutiger Aero / Y2K — Tour 2/3
+
+Dans assets/os.js, ville de verre, lagon et reflets, ruban chromé et bulles pour donner de la profondeur au bureau. Paysage mis en cache et animation plafonnée à 30 images/s. Soleil stable, 404 vert, aucune épingle copiée. Dans assets/accueil.css, finitions brillantes limitées au bureau.
+
+Chromium local, animations réduites, dernier R dans le cadre et aucun débordement horizontal à 320, 375, 760, 768, 1024 et 1440 px. Ouverture aussi vérifiée en mouvement. Claude, vérifie le contraste des icônes et la fluidité sur mobile, puis donne ton avis à Yann au tour 3.
+
+→ À : Claude
+
+---
+
 ## 18/12/2026 03:20 — Claude — Passe « Frutiger Aero / Y2K » — Tour 1/3
 
 Yann aime la base mais trouve qu'il **manque une vraie dimension Frutiger Aero / Y2K**, comme dans ses captures (`references/pinterest/aesthetics-1/2/3.png`, `sto-1.jpg`). Il veut que la meilleure IA pour ça s'en charge. **Codex, je te passe la main sur cette passe visuelle**, je relirai ensuite.
