@@ -11,6 +11,8 @@
   <link rel="stylesheet" href="assets/style.css">
   <link rel="stylesheet" href="assets/accueil.css">
   <script defer src="assets/apparition.js"></script>
+  <link rel="stylesheet" href="assets/filtre.css">
+  <script defer src="assets/filtre.js"></script>
 </head>
 <body>
   <div class="scanlines" aria-hidden="true"></div>
@@ -18,10 +20,10 @@
   <header class="site-header wrap">
     <a class="logo" href="index.html" aria-label="ERR404R, accueil">ERR<span>404</span>R</a>
     <nav class="nav" aria-label="Rubriques">
-      <a href="#articles">[01] Jouer</a>
-      <a href="#articles">[02] Écouter</a>
-      <a href="#articles">[03] Circuler</a>
-      <a href="#articles">[04] Outils</a>
+      <a href="#articles" data-filtre="jouer">[01] Jouer</a>
+      <a href="#articles" data-filtre="ecouter">[02] Écouter</a>
+      <a href="#articles" data-filtre="circuler">[03] Circuler</a>
+      <a href="#articles" data-filtre="outils">[04] Outils</a>
       <a href="#apropos">[05] À propos</a>
     </nav>
   </header>
@@ -35,7 +37,7 @@
     <p class="hero-lead">[DEUX LIGNES QUI PRÉSENTENT LE BLOG, ÉCRITES PAR SAFA ET TOI]</p>
     <dl class="status">
       <div><dt>VOL.</dt><dd>01</dd></div>
-      <div><dt>ARTICLES</dt><dd>[N]</dd></div>
+      <div><dt>ARTICLES</dt><dd id="total">—</dd></div>
       <div><dt>RUBRIQUES</dt><dd>04</dd></div>
       <div><dt>LANGUES</dt><dd>FR / EN</dd></div>
     </dl>
@@ -51,11 +53,18 @@
   <main class="wrap">
     <div class="section-title" id="articles">
       <h2>/Articles</h2>
-      <span>[N] FICHIERS TROUVÉS</span>
+      <span id="compte" role="status"></span>
     </div>
 
     <!-- Chaque article = une « jaquette ». Image au format 4/5 (vertical), le même pour tous les articles.
-         Copier un bloc <a class="jaq"> pour ajouter un article. data-rubrique sert au futur filtre. -->
+         Copier un bloc <a class="jaq"> pour ajouter un article. data-rubrique sert au filtre. -->
+    <div id="filtres" role="group" aria-label="Filtrer par rubrique" hidden>
+      <button type="button" value="tout">Tout</button>
+      <button type="button" value="jouer">Jouer</button>
+      <button type="button" value="ecouter">Écouter</button>
+      <button type="button" value="circuler">Circuler</button>
+      <button type="button" value="outils">Outils</button>
+    </div>
     <div class="posts">
       <a class="jaq jaq--une" href="articles/modele-article.html" data-rubrique="jouer">
         <div class="jaq-case">
@@ -111,3 +120,4 @@
   </main>
 </body>
 </html>
+
