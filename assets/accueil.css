@@ -368,3 +368,7 @@ body.os { overflow: hidden; height: 100vh; background: #0a3d8f; }
 .ico-creer { width: 52px; height: 52px; margin: 0; border: 0; border-radius: 0; background: url("./ico-creer.svg") center / contain no-repeat; }
 .ico-creer::before, .ico-creer::after { content: none; }
 .posts--liste .jaq[data-rubrique="creer"]::after { content: "Créer · art, IA, outils de création"; }
+/* Les jaquettes sont des liens : sans ça, le survol (a:hover = vert acide dans style.css) rendait le chapô illisible */
+.jaq, .jaq:hover, .jaq:focus-visible { color: #0b1a2e; }
+.avec-une .chapo:not(:empty) { color: #2f4a66; }
+.avec-une .jaq:first-child:hover h3, .avec-une .jaq:first-child:focus-visible h3 { color: #1757c4; }
