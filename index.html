@@ -8,9 +8,9 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Michroma&family=Inter:wght@400;500;600;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="assets/style.css?v=1510">
-  <link rel="stylesheet" href="assets/accueil.css?v=1510">
-  <script defer src="assets/os.js?v=1510"></script>
+  <link rel="stylesheet" href="assets/style.css?v=1525">
+  <link rel="stylesheet" href="assets/accueil.css?v=1525">
+  <script defer src="assets/os.js?v=1525"></script>
 </head>
 <body class="os">
 
@@ -220,10 +220,20 @@
       <footer class="win-status"><span>Prods générées avec Suno par Yann</span><a id="fm-lien" href="https://suno.com/song/c7659a0e-28e0-41e1-b274-344277fef160" target="_blank" rel="noopener">Écouter sur Suno ↗</a></footer>
     </section>
 
-    <section class="win win--small" id="win-trash" data-x="0.08" data-y="0.55" data-ferme aria-labelledby="t-trash">
+    <section class="win win--small" id="win-trash" data-x="0.08" data-y="0.22" data-ferme aria-labelledby="t-trash">
       <header class="win-bar"><h2 id="t-trash">Corbeille</h2><div class="win-btns"><button class="b-close" aria-label="Fermer">×</button></div></header>
       <div class="win-body">
-        <p class="sys">[UNE BLAGUE OU UN « ARTICLE RATÉ » CACHÉ ICI — À ÉCRIRE PAR SAFA ET TOI]</p>
+        <p class="sys">&gt; 6 élément(s) supprimé(s) · 0 regret</p>
+        <ul class="corbeille">
+          <li><b>Lost_in_Trad.lnk</b><span>Ancien nom du blog. Remplacé par ERR404R, plus de bug, plus de style.</span></li>
+          <li><b>Digicam_2006_vs_Instagram.txt</b><span>Trop tuto, pas assez d'actu. Remplacé par l'article sur l'IA et le piratage.</span></li>
+          <li><b>Old_Town_Road_TikTok.txt</b><span>Parti au galop. Remplacé par l'article sur la musique IA.</span></li>
+          <li><b>Sped_up_credits.txt</b><span>Trop rapide pour nous. Remplacé par les easter eggs.</span></li>
+          <li><b>Speedrun.txt</b><span>Abandonné en 0,4 seconde. Record du monde non homologué.</span></li>
+          <li><b>Retrouver_un_vieux_site.txt</b><span>Erreur 404 : article introuvable. Logique.</span></li>
+        </ul>
+        <button class="vider" type="button" id="vider">Vider la corbeille</button>
+        <p class="sys vider-msg" id="vider-msg" hidden>ERR404R : impossible de vider la corbeille. Les nostalgiques ne jettent rien.</p>
       </div>
     </section>
   </main>
@@ -236,5 +246,8 @@
   </footer>
 
   <canvas class="trail" id="trail" aria-hidden="true"></canvas>
+<script>
+  (function(){var b=document.getElementById('vider'),m=document.getElementById('vider-msg');if(b&&m)b.addEventListener('click',function(){m.hidden=false;});})();
+</script>
 </body>
 </html>
