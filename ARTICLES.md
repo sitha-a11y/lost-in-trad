@@ -12,6 +12,7 @@ Le cours demande au moins 12 articles illustrés, chacun avec un titre, un chap�
 - Pour chaque jaquette 4/5, noter l’URL d’origine, l’auteur, la licence ou l’autorisation et le crédit. Prévoir une légende et un texte alternatif adaptés à l’image.
 
 ## Ordre de rédaction
+**Décision de Yann (18/12) : 5e rubrique « Créer » (art à l'ère du numérique). Le speedrun (6) et « retrouver un site » (12) sont remplacés par deux sujets Créer, écrits par Claude.**
 **Décision de Yann (18/12) : la radio humaine NTS contre la radio automatique remplace le *sped up* dans le premier lot.** Le *sped up* passe en n° 8.
 1 → 4 d'abord (un par rubrique, pour tester les formats), puis le reste.
 
@@ -22,12 +23,12 @@ Le cours demande au moins 12 articles illustrés, chacun avec un titre, un chap�
 | 3 | Écouter | Une heure de radio humaine contre une radio automatique | Une émission NTS comparée à une radio générée depuis le même titre | Presse sur les radios en ligne, page de NTS | Vos captures |
 | 4 | Jouer | Que reste-t-il de The Crew quand les serveurs ferment ? | Distinguer ce que le joueur a acheté, ce qui dépendait du serveur et ce qu’il peut encore lancer après la fermeture | Annonce de l’éditeur, presse jeu vidéo et une source sur la préservation des jeux | Chronologie originale ou image de kit presse dont la réutilisation est autorisée |
 | 5 | Jouer | Pourquoi des jeux récents imitent les défauts de la PS1 | Les graphismes « ratés » voulus, avec un jeu indé précis | Interviews de développeurs, presse jeu vidéo | Capture du jeu |
-| 6 | Jouer | Qui décide de ce qui est une triche en speedrun ? | Un bug admis dans une catégorie, refusé dans une autre | Règlements publics des communautés, article de presse en appui | Capture d'un classement |
+| 6 | Créer | Les artistes face à l'IA générative | Procès, outils de protection des images, ce qui change concrètement pour les illustrateurs | Décisions de justice, outils universitaires (Glaze), textes européens | Visuel fait par ERR404R |
 | 7 | Écouter | Que reste-t-il d’un couplet de rap dans un son TikTok ? | Choisir un titre différent du n° 3 et situer les quinze secondes virales dans le morceau. Comparer les paroles et le contexte avant et après l’extrait, sans reprendre les questions de vitesse ou de rémunération | Morceau officiel, page du son et entretien ou article sur sa circulation | Frise originale du couplet montrant où se situe l’extrait |
 | 8 | Écouter | Qui signe les versions accélérées d’un même morceau ? | Pour un morceau précis, comparer les crédits visibles de l’original, de la version accélérée officielle et d’une version ralentie si elle est identifiable. Réserver la question de la rémunération aux cas documentés | Fiches de publication du label ou des plateformes et enquête de presse sur les versions accélérées | Trois cartes de vitesse dessinées par vous, sans pochettes reprises |
 | 9 | Circuler | Que perd un mème quand on le recompresse cinq fois ? | Repartir d’un mème fabriqué par vous, garder le même recadrage et refaire la compression cinq fois. Observer la lisibilité et les détails qui disparaissent | Documentation sur la compression et article sur la circulation des mèmes | Votre montage des versions 0, 1 et 5 |
 | 10 | Circuler | Comment un mot de brainrot sort-il de son mème ? | Suivre un seul mot entre un exemple public en ligne et un usage hors ligne observé par le binôme. Décrire ce cas sans en tirer une tendance générale | Exemple daté, dictionnaire ou article sur le mot choisi | Illustration typographique originale du mot |
 | 11 | Outils | Ressortir un appareil photo de 2006 pour poster sur Insta | Même soirée, deux appareils, comparaison après compression | Presse tendance « digicam » | **Vos propres photos** |
-| 12 | Outils | Peut-on retrouver un ancien site sans connaître son nom ? | Partir d’une capture dont Yann ou Safa connaît l’origine. Tester les indices visuels et textuels pour retrouver une URL, puis chercher cette adresse dans les archives | Documentation de la Wayback Machine et journal des recherches | Schéma original du parcours de recherche |
+| 12 | Créer | Frutiger Aero : quand le design de Vista devient une esthétique culte | D'un style d'entreprise des années 2005-2013 à une esthétique de fans, jusqu'au design de ce blog | Archives et sites de fans, presse design | Visuel fait par ERR404R |
 
 Les sujets restent modifiables : gardez, échangez ou remplacez.

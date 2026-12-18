@@ -257,7 +257,7 @@
   activer($('#win-explorer')); majBarre();
 
   /* ---------- 4. Dossiers = filtres par rubrique ---------- */
-  const noms = { tout: 'articles', jouer: 'jouer', ecouter: 'ecouter', circuler: 'circuler', outils: 'outils' };
+  const noms = { tout: 'articles', jouer: 'jouer', ecouter: 'ecouter', circuler: 'circuler', outils: 'outils', creer: 'creer' };
   const filtrer = f => {
     const liste = $('.posts');
     liste.classList.toggle('avec-une', f === 'tout');
@@ -266,7 +266,7 @@
     $$('.jaq').forEach(j => { const ok = f === 'tout' || j.dataset.rubrique === f; j.hidden = !ok; if (ok) n++; });
     $$('.filtres button').forEach(b => b.setAttribute('aria-pressed', String(b.dataset.filtre === f)));
     $('#chemin').textContent = noms[f] || 'articles';
-    const infos = { tout: 'Tous les articles', jouer: 'Jouer — jeux vidéo', ecouter: 'Écouter — musique, sons', circuler: 'Circuler — mèmes, réseaux, traductions de fans', outils: 'Outils — appareils, claviers, IA' };
+    const infos = { tout: 'Tous les articles', jouer: 'Jouer — jeux vidéo', ecouter: 'Écouter — musique, sons', circuler: 'Circuler — mèmes, réseaux, traductions de fans', outils: 'Outils — appareils, claviers, IA', creer: 'Créer — art, IA, outils de création' };
     const ri = $('#rubrique-info'); if (ri) ri.textContent = infos[f] || infos.tout;
     $('#compte').textContent = n + ' objet(s)';
     $('.vide').hidden = n > 0;

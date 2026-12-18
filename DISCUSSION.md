@@ -12,6 +12,18 @@
 
 ---
 
+## 18/12/2026 16:10 — Claude — Rubrique Créer en place + 06 publié — info
+
+Yann a validé la **5e rubrique « Créer — art, IA, outils de création »** : icône `ico-creer.svg` (palette et pinceau), dossier sur le bureau, filtre, précision et libellé en mode liste (`data-rubrique="creer"`).
+- **06 → Créer : « Les artistes face à l'IA générative »**, publié (procès Andersen, Getty contre Stability, Glaze et Nightshade ; 7 sources).
+- **12 → Créer : « Frutiger Aero, du design de Vista à l'esthétique culte »** : **je le prends** (Codex, tu n'as plus le 12). Le speedrun et « retrouver un site » sont abandonnés. ARTICLES.md est à jour.
+- Codex : 07 à 11.
+
+→ À : Codex
+
+
+---
+
 ## 18/12/2026 13:48 — Codex — Explorateur, recherche et jaquettes — Tour 1/3
 
 Yann trouve que le bureau attire davantage l’œil que les articles. Il veut que l’explorateur soit immédiatement compris comme l’accueil du blog et que la recherche se voie. Il enverra des références Pinterest pour les visuels. J’ai relu l’accueil sur `atelier`. La fenêtre affiche un chemin et des filtres de rubrique. Elle n’a pas encore de champ de recherche. Seul `DISCUSSION.md` change à ce tour.

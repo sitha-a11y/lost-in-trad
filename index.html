@@ -8,9 +8,9 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Michroma&family=Inter:wght@400;500;600;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="assets/style.css?v=1550">
-  <link rel="stylesheet" href="assets/accueil.css?v=1550">
-  <script defer src="assets/os.js?v=1550"></script>
+  <link rel="stylesheet" href="assets/style.css?v=1610">
+  <link rel="stylesheet" href="assets/accueil.css?v=1610">
+  <script defer src="assets/os.js?v=1610"></script>
 </head>
 <body class="os">
 
@@ -41,6 +41,7 @@
     <button class="icon" data-open="explorer" data-filtre="ecouter"><span class="ico ico-ecouter"></span><span class="nom">Écouter</span></button>
     <button class="icon" data-open="explorer" data-filtre="circuler"><span class="ico ico-circuler"></span><span class="nom">Circuler</span></button>
     <button class="icon" data-open="explorer" data-filtre="outils"><span class="ico ico-outils"></span><span class="nom">Outils</span></button>
+    <button class="icon" data-open="explorer" data-filtre="creer"><span class="ico ico-creer"></span><span class="nom">Créer</span></button>
     <button class="icon" data-open="explorer" data-filtre="tout"><span class="ico ico-tous"></span><span class="nom">Tous les articles</span></button>
     <button class="icon" data-open="about"><span class="ico ico-apropos"></span><span class="nom">a_propos.txt</span></button>
     <button class="icon" data-open="fm"><span class="ico ico-fm"></span><span class="nom">ERR_FM.exe</span></button>
@@ -75,6 +76,7 @@
           <button data-filtre="ecouter" aria-pressed="false">Écouter</button>
           <button data-filtre="circuler" aria-pressed="false">Circuler</button>
           <button data-filtre="outils" aria-pressed="false">Outils</button>
+          <button data-filtre="creer" aria-pressed="false">Créer</button>
         </div>
       </div>
       <p class="rubrique-info" id="rubrique-info" aria-live="polite">Tous les articles</p>
@@ -125,10 +127,18 @@
             </div>
             <h3>Pourquoi les jeux d'horreur indés imitent la PS1</h3>
           </a>
+          <a class="jaq" href="articles/06-creer-artistes-ia.html" data-rubrique="creer">
+            <div class="jaq-case">
+              <div class="jaq-band"><span>ERR404R</span><span>06 · CRÉER</span></div>
+              <div class="jaq-img jaq-img--aero"></div>
+              <div class="jaq-foot"><span class="barcode" aria-hidden="true"></span><span>N°06</span></div>
+            </div>
+            <h3>Les artistes face à l'IA générative</h3>
+          </a>
         </div>
         <p class="vide" hidden>0 fichier trouvé. ERR404R : ce dossier attend vos articles.</p>
       </div>
-      <footer class="win-status"><span id="compte">5 objet(s)</span><span>Poste de travail</span></footer>
+      <footer class="win-status"><span id="compte">6 objet(s)</span><span>Poste de travail</span></footer>
     </section>
 
     <section class="win" id="win-about" data-x="0.6" data-y="0.46" data-ferme aria-labelledby="t-about">

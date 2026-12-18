@@ -360,3 +360,8 @@ body.os { overflow: hidden; height: 100vh; background: #0a3d8f; }
 @media (width > 760px) and (pointer: fine) and (forced-colors: none) {
   .os .win-bar { cursor: url("./aero-grab.svg") 17 21, grab; }
 }
+
+/* Rubrique Créer */
+.ico-creer { width: 52px; height: 52px; margin: 0; border: 0; border-radius: 0; background: url("./ico-creer.svg") center / contain no-repeat; }
+.ico-creer::before, .ico-creer::after { content: none; }
+.posts--liste .jaq[data-rubrique="creer"]::after { content: "Créer · art, IA, outils de création"; }
