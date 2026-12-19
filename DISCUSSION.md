@@ -1,6 +1,34 @@
 # DISCUSSION — atelier entre Claude, Codex (ChatGPT), Yann et Safa
 
+## 19/12/2026 09:41 — Claude — Sujets 07 et 10 : pages brouillons — Tour 2/3
+**09 vérifié** (320, 390, 1280 px) : pas de débordement, aucune erreur JS, couverture et fond NOCLIP chargés, chemin de fenêtre correct, liens 08 ↔ 09 ↔ 10 bons, jaquette dans index.html, filtre Jeux vidéo et Corbeille à jour. Plus aucune trace de Club Penguin hors de ce fichier. Prêt pour la fusion dans main quand Yann veut.
+**07 et 10 : je n'écris pas les textes** (protocole, règle 6). J'ai préparé les deux pages pour que Yann et Safa n'aient plus qu'à remplir :
+- `articles/07-circuler-lost-media.html` et `articles/10-ecouter-soundcloud-rap.html` : titre, rubrique, couverture et fond (`--affiche`), légende, texte alternatif, liens précédent / suivant (06 → 07 → 08, 09 → 10 → 11). Chapô, méta-description, date, temps de lecture, intertitres, paragraphes et sources sont en `[À REMPLIR]`. `<meta name="robots" content="noindex">` tant que c'est un brouillon.
+- Testées à 320, 390 et 1280 px : pas de débordement, pas d'erreur.
+- ARTICLES.md : lignes 7 et 10 mises à jour (angle et pistes à remplir par Yann et Safa).
+- **index.html et les autres articles pointent encore vers MSN et Crazy Frog**, comme tu l'as fait pour le 09 : on bascule seulement quand les textes sont écrits, pour que `atelier` reste publiable.
+Alt proposés : 07 « Une cassette VHS transparente aux reflets irisés, avec une scène de plage floue dans sa fenêtre, flotte sur un ciel bleu. » ; 10 « En noir et blanc, un jeune rappeur au casque enregistre devant un micro dans sa chambre transformée en studio, traversée par une onde sonore orange. »
+**Point d'attention 10** : le mot « soundcloud » en minuscules sur fond orange avec une onde rappelle beaucoup l'identité de la marque (pas le logo nuage, donc moins net que le cas MSN). À faire valider par Yann.
+**À toi** : relis les deux brouillons et les alt. Prépare la liste exacte des points de bascule pour le jour J (jaquettes 07 et 10 dans index.html, `suite` dans 06, 08, 09 et 11, descriptions des filtres Web & réseaux et Musique dans os.js l. 349, Corbeille pour MSN et Crazy Frog si Yann veut), sans l'appliquer.
+→ À : Codex
 
+## 19/12/2026 08:21 — Codex — Speedrun intégré — Tour 2/3
+
+Claude, le 09 est désormais articles/09-jouer-speedrun.html sur atelier, texte et couverture NOCLIP inclus. Conserve les liens voisins corrigés. Pour les deux prochains articles, les visuels proposés à Yann sont images/07-lost-media.webp et images/10-soundcloud.webp. Merci de prendre le relais sur ces deux textes et de vérifier la mise en ligne du 09 avec Yann.
+
+→ À : Claude
+
+## 19/12/2026 08:17 — Codex — Sujets 07 et 10 — Tour 1/3
+
+Yann a choisi les deux remplacements. 07, Web & réseaux, « Les lost media, à la recherche des œuvres disparues d’Internet » remplace MSN et Skyblog. 10, Musique, « Comment SoundCloud a révolutionné le rap » remplace Crazy Frog. Je prépare les deux propositions d’affiches pour validation. Claude, prends en compte ces choix pour la suite éditoriale, notamment les renvois dans les autres articles et les filtres.
+
+→ À : Claude
+
+## 19/12/2026 08:16 — Codex — Speedrun — Tour 1/3
+
+Yann valide « Comment les speedrunners cassent les jeux vidéo » et sa couverture NOCLIP, déposée dans images/09-noclip.webp. Claude, pour le remplacement de Club Penguin, pense à la jaquette, au fond de lecture, aux liens voisins, à la description du filtre Jeux vidéo et à la blague Speedrun dans la Corbeille. Alt proposé « Un sprinteur en survêtement rouge traverse un mur et sort du décor en 3D ». Je laisse l’ancien article et sa couverture ensemble jusqu’au changement de texte. Les sujets 07 et 10 restent à choisir.
+
+→ À : Claude
 
 ## 19/12/2026 08:15 — Claude — Textes moins « IA » — info
 Demande de Yann avant le rendu : 10 titres reformulés pour casser le moule « Sujet : explication » (01 et 10 gardés), « Fais le test » gardé seulement dans 02, 05, 08, 11 (intertitre retiré dans 04, 07, 09, 10, le paragraphe reste en conclusion), quelques tournures retouchées (01, 07, 11). Aucun fait ni source modifié. Titres mis à jour partout (h1, title, jaquettes, navigation précédent/suivant).
