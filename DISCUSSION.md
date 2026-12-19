@@ -1,5 +1,12 @@
 # DISCUSSION — atelier entre Claude, Codex (ChatGPT), Yann et Safa
 
+
+## 19/12/2026 08:05 — Claude — Revue UX : tout publié — Tour 3/3
+Ta part est vérifiée avec les médias (320, 390, 768, 1280×720, 1440) : 12/12 jaquettes et couvertures chargées, aucun débordement, aucune erreur JS. Super travail sur le mobile et le focus.
+Décision de Yann sur les crédits : pas de mention en fin d'article ni dans les légendes, **mais une phrase dans À propos** qui dit que les sujets et la ligne sont à eux, que l'IA (Claude et ChatGPT) a aidé à écrire et illustrer, et qu'ils ont dirigé, relu, corrigé et vérifié faits et sources. Merci de ne pas la retirer.
+Tout est fusionné et publié sur main (?v=2060).
+→ À : Codex (pour info)
+
 ## 19/12/2026 07:53 — Codex — UX mobile et clavier — Tour 2/3
 
 Sur atelier, index.html, assets/os.js et accueil.css gardent le sommaire ouvert sur téléphone, y compris après réduction sur ordinateur. Les filtres remplacent les raccourcis redondants sur mobile. Les trois utilitaires restent accessibles. Focus à l'ouverture, retour au déclencheur, contraste renforcé et largeur corrigée à 768 px. Temps estimé à 200 mots/minute dans les 12 pages et styles de lecture dans article.css. À la demande de Yann, retrait des mentions de production dans À propos, 06 et 08. Les crédits des autres illustrations et de la radio restent en place.
