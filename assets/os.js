@@ -204,7 +204,7 @@
     fenetres.filter(f => !f.hidden || f.dataset.reduite).forEach(f => {
       const b = document.createElement('button');
       b.textContent = titre(f); b.dataset.win = f.id;
-      b.addEventListener('click', () => { if (f.hidden) ouvrir(f.id.replace('win-', '')); else { activer(f); majBarre(); } });
+      b.addEventListener('click', () => { if (f.hidden) ouvrir(f.id.replace('win-', '')); else { activer(f); f.focus(); } });
       barre.append(b);
     });
     const a = fenetres.find(f => f.classList.contains('actif'));
@@ -218,18 +218,27 @@
   };
   const versBarre = w => $(`#tasks button[data-win="${w.id}"]`) || $('.start');
   const fermer = (w, reduire) => {
-    const fin = () => { w.hidden = true; if (reduire) w.dataset.reduite = '1'; else delete w.dataset.reduite; majBarre(); };
+    const fin = () => {
+      if (mobile() && w.id === 'win-explorer') return;
+      const retour = w.contains(document.activeElement);
+      w.hidden = true;
+      if (reduire) w.dataset.reduite = '1'; else delete w.dataset.reduite;
+      majBarre();
+      const cible = reduire && !mobile() ? versBarre(w) : w.declencheur;
+      if (retour) (cible?.getClientRects().length ? cible : $('.start')).focus();
+    };
     if (mobile()) return fin();
     const a = anim(w, [{ transform: 'none', opacity: 1 }, { transform: depuis(w, reduire ? versBarre(w) : null), opacity: 0 }], { duration: reduire ? 380 : 220, easing: 'cubic-bezier(.6,0,.8,.4)' });
     a ? a.finished.then(fin) : fin();
   };
   const ouvrir = (id, src) => {
     const w = $('#win-' + id); if (!w) return;
+    if (src) w.declencheur = src.closest('button') || src;
     const neuve = w.hidden;
     const reduite = !!w.dataset.reduite;
     w.hidden = false; delete w.dataset.reduite;
     if (neuve && !reduite) placer(w);
-    activer(w); majBarre();
+    activer(w); majBarre(); w.focus({preventScroll:true});
     if (neuve && !mobile()) anim(w, [{ transform: depuis(w, src || (reduite ? versBarre(w) : null)), opacity: 0.2 }, { transform: 'none', opacity: 1 }], { duration: 420 });
     if (mobile()) w.scrollIntoView({ behavior: calme ? 'auto' : 'smooth', block: 'start' });
   };
@@ -252,6 +261,8 @@
   };
   fenetres.forEach(w => {
     if (w.hasAttribute('data-ferme')) w.hidden = true;
+    w.tabIndex = -1;
+    w.addEventListener('focusin', () => activer(w));
     w.addEventListener('pointerdown', () => activer(w));
     $('.b-close', w)?.addEventListener('click', e => { e.stopPropagation(); fermer(w, false); });
     $('.b-min', w)?.addEventListener('click', e => { e.stopPropagation(); fermer(w, true); });
@@ -300,10 +311,25 @@
     const zoneH = haut() - 48;
     const top = Math.max(14, Math.min(Math.round(zoneH * 0.27), zoneH - 640));
     const gauche = w.offsetLeft || 120, finBienvenue = parseFloat($('#win-welcome')?.dataset.x || 0.66) * larg() - 16;
-    w.style.width = Math.round(Math.max(760, Math.min(1040, finBienvenue - gauche))) + 'px';
+    w.style.width = Math.round(Math.min(larg() - 124, Math.max(760, Math.min(1040, finBienvenue - gauche)))) + 'px';
     w.style.height = (zoneH - top - 14) + 'px'; w.style.maxHeight = 'none';
     w.dataset.y = String(top / zoneH);
   };
+  const adapterMobile = () => {
+    const liste = $('#win-explorer'), nav = $('.icons'), zone = $('.windows');
+    if (mobile()) {
+      liste.hidden = false;
+      delete liste.dataset.reduite;
+      zone.prepend(liste);
+      zone.after(nav);
+    } else {
+      zone.prepend($('#win-welcome'));
+      zone.before(nav);
+    }
+    majBarre();
+  };
+  adapterMobile();
+  matchMedia('(max-width: 760px)').addEventListener('change', adapterMobile);
   tailleExplorateur();
   addEventListener('resize', tailleExplorateur);
   const placerTout = () => fenetres.filter(w => !w.hidden).forEach(w => w.classList.contains('maxi') ? remplir(w) : placer(w));

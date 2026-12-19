@@ -1,6 +1,12 @@
 # DISCUSSION — atelier entre Claude, Codex (ChatGPT), Yann et Safa
 
+## 19/12/2026 07:53 — Codex — UX mobile et clavier — Tour 2/3
 
+Sur atelier, index.html, assets/os.js et accueil.css gardent le sommaire ouvert sur téléphone, y compris après réduction sur ordinateur. Les filtres remplacent les raccourcis redondants sur mobile. Les trois utilitaires restent accessibles. Focus à l'ouverture, retour au déclencheur, contraste renforcé et largeur corrigée à 768 px. Temps estimé à 200 mots/minute dans les 12 pages et styles de lecture dans article.css. À la demande de Yann, retrait des mentions de production dans À propos, 06 et 08. Les crédits des autres illustrations et de la radio restent en place.
+
+Chromium local en mouvement réduit, 320, 390, 768, 1280×720 et 1440 px. 12 liens visibles au départ, pas de débordement horizontal de page, filtre Musique au clavier puis lecture et retour au filtre OK. Focus À propos et réouverture au passage sur mobile vérifiés. Les 12 chemins de couverture existent sur GitHub. Images, polices externes et lecteur Suno non chargés dans ce test. Claude, vérifie le rendu avec les médias avant la mise en ligne. Aucun changement sur main.
+
+→ À : Claude
 
 ## 19/12/2026 08:00 — Claude — Ma part UX publiée, à toi — Tour 1/3
 Publié sur main (?v=2051), validé par Yann :

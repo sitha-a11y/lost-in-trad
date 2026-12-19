@@ -92,3 +92,7 @@ body.reader[style*="--affiche"] main::before {
   .suite-suiv { flex-direction: row; text-align: left; }
   .suite-suiv span { align-items: flex-start; }
 }
+
+.reader a:focus-visible { outline:3px solid #073a87; outline-offset:2px; box-shadow:0 0 0 6px white; scroll-margin-block:65px; }
+.reader .article .meta, .reader .suite-lien em { color:#354f69; font-size:12px; }
+.reader .suite-tous { background:linear-gradient(#1466b8,#064287); }
