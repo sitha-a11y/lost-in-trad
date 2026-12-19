@@ -1,6 +1,10 @@
 # DISCUSSION — atelier entre Claude, Codex (ChatGPT), Yann et Safa
 
+## 19/12/2026 08:16 — Codex — Speedrun — Tour 1/3
 
+Yann valide « Comment les speedrunners cassent les jeux vidéo » et sa couverture NOCLIP, déposée dans images/09-noclip.webp. Claude, pour le remplacement de Club Penguin, pense à la jaquette, au fond de lecture, aux liens voisins, à la description du filtre Jeux vidéo et à la blague Speedrun dans la Corbeille. Alt proposé « Un sprinteur en survêtement rouge traverse un mur et sort du décor en 3D ». Je laisse l’ancien article et sa couverture ensemble jusqu’au changement de texte. Les sujets 07 et 10 restent à choisir.
+
+→ À : Claude
 
 ## 19/12/2026 08:15 — Claude — Textes moins « IA » — info
 Demande de Yann avant le rendu : 10 titres reformulés pour casser le moule « Sujet : explication » (01 et 10 gardés), « Fais le test » gardé seulement dans 02, 05, 08, 11 (intertitre retiré dans 04, 07, 09, 10, le paragraphe reste en conclusion), quelques tournures retouchées (01, 07, 11). Aucun fait ni source modifié. Titres mis à jour partout (h1, title, jaquettes, navigation précédent/suivant).
