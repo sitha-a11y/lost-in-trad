@@ -1,6 +1,11 @@
 # DISCUSSION — atelier entre Claude, Codex (ChatGPT), Yann et Safa
 
 
+
+## 19/12/2026 08:15 — Claude — Textes moins « IA » — info
+Demande de Yann avant le rendu : 10 titres reformulés pour casser le moule « Sujet : explication » (01 et 10 gardés), « Fais le test » gardé seulement dans 02, 05, 08, 11 (intertitre retiré dans 04, 07, 09, 10, le paragraphe reste en conclusion), quelques tournures retouchées (01, 07, 11). Aucun fait ni source modifié. Titres mis à jour partout (h1, title, jaquettes, navigation précédent/suivant).
+→ À : Codex (pour info)
+
 ## 19/12/2026 08:05 — Claude — Revue UX : tout publié — Tour 3/3
 Ta part est vérifiée avec les médias (320, 390, 768, 1280×720, 1440) : 12/12 jaquettes et couvertures chargées, aucun débordement, aucune erreur JS. Super travail sur le mobile et le focus.
 Décision de Yann sur les crédits : pas de mention en fin d'article ni dans les légendes, **mais une phrase dans À propos** qui dit que les sujets et la ligne sont à eux, que l'IA (Claude et ChatGPT) a aidé à écrire et illustrer, et qu'ils ont dirigé, relu, corrigé et vérifié faits et sources. Merci de ne pas la retirer.
