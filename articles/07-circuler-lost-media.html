@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!-- BROUILLON : page pas encore reliée au bureau (index.html garde l'ancien 07).
+       Retirer la ligne robots ci-dessous le jour où l'article est publié. -->
+  <meta name="robots" content="noindex">
+  <title>Les lost media, à la recherche des œuvres disparues d’Internet — ERR404R</title>
+  <link rel="stylesheet" href="../assets/style.css?v=2070">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Michroma&family=Inter:wght@400;500;600&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/accueil.css?v=2070">
+  <link rel="stylesheet" href="../assets/article.css?v=2070">
+  <meta name="description" content="[À REMPLIR : résumé de l'article, 155 caractères maximum]">
+</head>
+<body class="reader" style="--affiche:url('../images/07-lost-media.webp')">
+  <div class="win actif">
+    <header class="win-bar">
+      <span class="filename">C:\ERR404R\[Rubrique]\[Titre].txt</span>
+      <div class="win-btns">
+        <a class="b-close" href="../index.html" aria-label="Fermer et revenir au bureau">×</a>
+      </div>
+    </header>
+    <main id="haut">
+      <!-- Texte à écrire par Yann et Safa : au moins 2 500 caractères espaces compris,
+           paragraphes courts, 3 intertitres environ, sources vérifiées.
+           Temps de lecture : nombre de mots du corps ÷ 200, arrondi. -->
+      <article class="article">
+        <header class="ouverture">
+          <div>
+            <p class="meta">07 / <span id="rubrique">Web &amp; réseaux</span> · [À REMPLIR : date] · Yann &amp; Safa · [À REMPLIR] min de lecture</p>
+            <h1>Les lost media, à la recherche des œuvres disparues d’Internet</h1>
+            <p class="chapo">[À REMPLIR : chapô de deux à trois lignes, avec l'information essentielle.]</p>
+          </div>
+          <figure>
+            <div class="couverture">
+              <img src="../images/07-lost-media.webp" alt="Une cassette VHS transparente aux reflets irisés, avec une scène de plage floue dans sa fenêtre, flotte sur un ciel bleu." width="800" height="1000">
+            </div>
+            <figcaption>LOST MEDIA — visuel généré avec ChatGPT pour ERR404R.</figcaption>
+          </figure>
+        </header>
+        <div class="lecture">
+          <p>[À REMPLIR : accroche, le fait principal et son contexte.]</p>
+          <h2>[À REMPLIR : premier intertitre]</h2>
+          <p>[À REMPLIR : un exemple concret et daté.]</p>
+          <h2>[À REMPLIR : deuxième intertitre]</h2>
+          <p>[À REMPLIR : explication, avec la source.]</p>
+          <h2>[À REMPLIR : troisième intertitre]</h2>
+          <p>[À REMPLIR : ce que ça change pour le lecteur, conclusion.]</p>
+          <aside aria-label="Sources">
+            <h2>Sources</h2>
+            <ul>
+              <li>[À REMPLIR : <a href="#">source directe — auteur, titre, date</a>]</li>
+              <li>[À REMPLIR : <a href="#">regard indépendant — média, titre, date</a>]</li>
+            </ul>
+          </aside>
+        </div>
+      </article>
+      <nav class="suite" aria-label="Continuer la lecture">
+        <a class="suite-lien suite-prec" href="06-creer-artistes-ia.html" rel="prev">
+          <img src="../images/06-fait-main.webp" alt="" width="64" height="80" loading="lazy">
+          <span><small>← Article précédent</small><strong>Comment les artistes se défendent contre l'IA</strong><em>06 · Art &amp; design</em></span>
+        </a>
+        <a class="suite-tous" href="../index.html">Tous les articles</a>
+        <a class="suite-lien suite-suiv" href="08-jouer-easter-eggs.html" rel="next">
+          <img src="../images/08-easter-eggs.webp" alt="" width="64" height="80" loading="lazy">
+          <span><small>Article suivant →</small><strong>De l'Atari à GTA 6, les secrets cachés dans les jeux</strong><em>08 · Jeux vidéo</em></span>
+        </a>
+      </nav>
+      <footer class="win-status">
+        <a href="../index.html">← Bureau</a>
+        <a href="#haut">Haut de page ↑</a>
+      </footer>
+    </main>
+  </div>
+  <script>
+    const path = ["C:", "ERR404R", document.querySelector("#rubrique").textContent, document.querySelector("h1").textContent + ".txt"].join(String.fromCharCode(92));
+    const label = document.querySelector(".filename");
+    label.title = label.textContent = path;
+  </script>
+</body>
+</html>
