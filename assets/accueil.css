@@ -420,3 +420,8 @@ html[class*="redim-"] iframe { pointer-events: none; }
 /* Bande des jaquettes : les noms de rubrique longs tiennent sur une ligne */
 .jaq-band span:last-child { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; min-width: 0; }
 .jaq-band { font-size: 9px; letter-spacing: 0.03em; }
+/* Titre de l'explorateur lisible ; le chemin passe en second */
+#t-explorer .chemin-court { font-weight: 400; opacity: .85; }
+@media (max-width: 760px) { #t-explorer .chemin-court { display: none; } }
+/* Annonce radio, visible avant le clic */
+.radio-note { margin: 0; padding: 7px 12px; font: 600 12px/1.4 var(--sans); color: #0b3a17; background: linear-gradient(90deg, #d9ffb8, #f1ffe3); border-bottom: 1px solid #9fd77a; }

@@ -282,7 +282,7 @@
         if (mobile() || w.classList.contains('maxi')) return;
         e.preventDefault(); e.stopPropagation(); activer(w);
         const x0 = e.clientX, y0 = e.clientY, l0 = w.offsetWidth, h0 = w.offsetHeight;
-        p.setPointerCapture(e.pointerId); document.documentElement.classList.add('redim-' + sens);
+        p.setPointerCapture(e.pointerId); document.documentElement.classList.add('redim-' + sens); w.dataset.redim = '1';
         const bouge = ev => {
           if (sens.includes('d')) w.style.width = Math.max(300, Math.min(larg() - w.offsetLeft - 4, l0 + ev.clientX - x0)) + 'px';
           if (sens.includes('b')) { w.style.height = Math.max(200, Math.min(haut() - 48 - w.offsetTop - 4, h0 + ev.clientY - y0)) + 'px'; w.style.maxHeight = 'none'; }
@@ -293,6 +293,19 @@
       });
     });
   });
+  // Au premier affichage sur ordinateur, l'explorateur prend la place libre à droite des dossiers
+  const tailleExplorateur = () => {
+    const w = $('#win-explorer'); if (!w || w.classList.contains('maxi') || w.dataset.redim) return;
+    if (mobile()) { Object.assign(w.style, { width: '', height: '', maxHeight: '' }); return; }
+    const zoneH = haut() - 48;
+    const top = Math.max(14, Math.min(Math.round(zoneH * 0.27), zoneH - 640));
+    const gauche = w.offsetLeft || 120, finBienvenue = parseFloat($('#win-welcome')?.dataset.x || 0.66) * larg() - 16;
+    w.style.width = Math.round(Math.max(760, Math.min(1040, finBienvenue - gauche))) + 'px';
+    w.style.height = (zoneH - top - 14) + 'px'; w.style.maxHeight = 'none';
+    w.dataset.y = String(top / zoneH);
+  };
+  tailleExplorateur();
+  addEventListener('resize', tailleExplorateur);
   const placerTout = () => fenetres.filter(w => !w.hidden).forEach(w => w.classList.contains('maxi') ? remplir(w) : placer(w));
   placerTout(); addEventListener('resize', placerTout);
   activer($('#win-explorer')); majBarre();
@@ -439,6 +452,10 @@
       lien.href = 'https://suno.com/song/' + radio.id;
       if (radio.charge) brancher();
     };
+    const majRadio = () => {
+      const n = $('#radio-note'); if (n) n.hidden = !radio.charge;
+      $$('.jaq').forEach(a => radio.charge ? a.setAttribute('title', 'S\'ouvre dans un nouvel onglet (la radio continue ici)') : a.removeAttribute('title'));
+    };
     const brancher = () => {
       zone.innerHTML = '';
       const f = document.createElement('iframe');
@@ -449,9 +466,11 @@
       zone.append(f);
       radio.charge = true;
       etat.textContent = 'ON AIR'; etat.classList.add('on');
+      majRadio();
     };
     const couper = () => {
       radio.charge = false;
+      setTimeout(majRadio);
       zone.innerHTML = '<button class="aero-btn" id="fm-charger">▶ Charger le lecteur</button><p class="fm-note">Le lecteur vient de suno.com (service externe). Rien ne se charge avant ton clic, et rien ne démarre tout seul.</p>';
       $('#fm-charger').addEventListener('click', brancher);
       etat.textContent = 'OFF'; etat.classList.remove('on');
