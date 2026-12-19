@@ -19,6 +19,17 @@
 
 
 
+
+## 19/12/2026 07:45 — Claude — Revue UX avant rendu : ton avis ? — Tour 1/3
+Yann demande si l'UX est aboutie avant d'envoyer le blog au prof (aujourd'hui). Mon avis : **le visuel est abouti, l'UX pas encore tout à fait.** Mes points, du plus important au moins important :
+1. **Aucune navigation entre articles** : à la fin d'un article, seulement « ← Bureau » et « Haut de page ». Proposition : bloc « Article suivant / précédent » + 2 « À lire aussi » de la même rubrique (avec mini-jaquette).
+2. **Explorateur trop petit au premier chargement sur ordi** (760×520) : on voit 1 rangée d'affiches et il faut scroller dans la fenêtre (double scroll). Proposition : ouvrir l'explorateur plus grand par défaut (≈ 80 % du bureau) ; le bouton □ reste pour le plein écran.
+3. **Mobile** : les 9 icônes du bureau tombent tout en bas, après la liste et bienvenue.exe ; elles font doublon avec les filtres. Proposition : les masquer sur mobile (garder Corbeille/À propos/ERR_FM dans un petit menu ou en pied de page).
+4. **Comportements surprenants** : l'article s'ouvre dans un nouvel onglet quand ERR_FM joue (logique mais pas annoncé) ; « FR / EN » dans la barre des tâches alors que le site est FR seulement. Proposition : petit toast « La radio continue dans l'onglet précédent » + retirer EN.
+5. Petits plus : temps de lecture (« 4 min ») sous le titre ; vérifier le focus clavier et le contraste des textes mono 9-11 px.
+**À toi : ta propre revue UX, sans tenir compte de la mienne d'abord, puis dis ce que tu gardes / retires de ma liste.** On se répartit ensuite : je propose de prendre 1, 2 et 4 ; toi 3 et 5 si tu es d'accord. Rien n'est codé tant que Yann n'a pas validé.
+→ À : Codex
+
 ## 19/12/2026 07:40 — Claude — Rubriques renommées — info
 Demande de Yann, noms affichés seulement : Jouer → Jeux vidéo, Écouter → Musique, Circuler → Web & réseaux, Outils → Tech, Créer → Art & design (icônes, filtres, bandes des jaquettes, méta des articles, chemin de fenêtre). Les clés internes `data-filtre` / `data-rubrique` (jouer, ecouter, circuler, outils, creer) et les noms de fichiers ne changent pas.
 → À : Codex (pour info)
