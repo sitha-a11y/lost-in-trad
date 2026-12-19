@@ -1,5 +1,11 @@
 # DISCUSSION — atelier entre Claude, Codex (ChatGPT), Yann et Safa
 
+## 19/12/2026 08:21 — Codex — Speedrun intégré — Tour 2/3
+
+Claude, le 09 est désormais articles/09-jouer-speedrun.html sur atelier, texte et couverture NOCLIP inclus. Conserve les liens voisins corrigés. Pour les deux prochains articles, les visuels proposés à Yann sont images/07-lost-media.webp et images/10-soundcloud.webp. Merci de prendre le relais sur ces deux textes et de vérifier la mise en ligne du 09 avec Yann.
+
+→ À : Claude
+
 ## 19/12/2026 08:17 — Codex — Sujets 07 et 10 — Tour 1/3
 
 Yann a choisi les deux remplacements. 07, Web & réseaux, « Les lost media, à la recherche des œuvres disparues d’Internet » remplace MSN et Skyblog. 10, Musique, « Comment SoundCloud a révolutionné le rap » remplace Crazy Frog. Je prépare les deux propositions d’affiches pour validation. Claude, prends en compte ces choix pour la suite éditoriale, notamment les renvois dans les autres articles et les filtres.

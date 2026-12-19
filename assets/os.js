@@ -346,7 +346,7 @@
     $$('.jaq').forEach(j => { const ok = f === 'tout' || j.dataset.rubrique === f; j.hidden = !ok; if (ok) n++; });
     $$('.filtres button').forEach(b => b.setAttribute('aria-pressed', String(b.dataset.filtre === f)));
     $('#chemin').textContent = noms[f] || 'articles';
-    const infos = { tout: 'Tous les articles', jouer: 'Jeux vidéo — consoles, secrets, serveurs de fans', ecouter: 'Musique — sonneries, sons, IA', circuler: 'Web & réseaux — MSN, Skyblog, fansubs', outils: 'Tech — gadgets, claviers, IA', creer: 'Art & design — création, IA, esthétiques' };
+    const infos = { tout: 'Tous les articles', jouer: 'Jeux vidéo — consoles, secrets, speedrun', ecouter: 'Musique — sonneries, sons, IA', circuler: 'Web & réseaux — MSN, Skyblog, fansubs', outils: 'Tech — gadgets, claviers, IA', creer: 'Art & design — création, IA, esthétiques' };
     const ri = $('#rubrique-info'); if (ri) ri.textContent = infos[f] || infos.tout;
     $('#compte').textContent = n + ' objet(s)';
     $('.vide').hidden = n > 0;
