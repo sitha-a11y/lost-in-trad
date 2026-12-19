@@ -41,10 +41,10 @@
       'ERR404R BIOS v0.4.04  (c) L3 LEA CDNM',
       'Détection mémoire ........ 640 Ko <b>OK</b>',
       'Montage C:\\ERR404R ....... <b>OK</b>',
-      'Chargement JOUER.dll ...... <b>OK</b>',
-      'Chargement ECOUTER.dll .... <b>OK</b>',
-      'Chargement CIRCULER.dll ... <b>OK</b>',
-      'Chargement OUTILS.dll ..... <b>OK</b>',
+      'Chargement JEUX.dll ....... <b>OK</b>',
+      'Chargement MUSIQUE.dll .... <b>OK</b>',
+      'Chargement RESEAUX.dll .... <b>OK</b>',
+      'Chargement TECH.dll ....... <b>OK</b>',
       'Recherche de la culture ... <b>ERR404</b> → on la fabrique.'
     ];
     const log = $('#boot-log'), fill = $('#boot-fill');
@@ -298,7 +298,7 @@
   activer($('#win-explorer')); majBarre();
 
   /* ---------- 4. Dossiers = filtres par rubrique ---------- */
-  const noms = { tout: 'articles', jouer: 'jouer', ecouter: 'ecouter', circuler: 'circuler', outils: 'outils', creer: 'creer' };
+  const noms = { tout: 'articles', jouer: 'jeux-video', ecouter: 'musique', circuler: 'web-et-reseaux', outils: 'tech', creer: 'art-et-design' };
   const filtrer = f => {
     const liste = $('.posts');
     liste.classList.toggle('avec-une', f === 'tout');
@@ -307,7 +307,7 @@
     $$('.jaq').forEach(j => { const ok = f === 'tout' || j.dataset.rubrique === f; j.hidden = !ok; if (ok) n++; });
     $$('.filtres button').forEach(b => b.setAttribute('aria-pressed', String(b.dataset.filtre === f)));
     $('#chemin').textContent = noms[f] || 'articles';
-    const infos = { tout: 'Tous les articles', jouer: 'Jouer — jeux vidéo', ecouter: 'Écouter — musique, sons', circuler: 'Circuler — mèmes, réseaux, traductions de fans', outils: 'Outils — appareils, claviers, IA', creer: 'Créer — art, IA, outils de création' };
+    const infos = { tout: 'Tous les articles', jouer: 'Jeux vidéo — consoles, secrets, serveurs de fans', ecouter: 'Musique — sonneries, sons, IA', circuler: 'Web & réseaux — MSN, Skyblog, fansubs', outils: 'Tech — gadgets, claviers, IA', creer: 'Art & design — création, IA, esthétiques' };
     const ri = $('#rubrique-info'); if (ri) ri.textContent = infos[f] || infos.tout;
     $('#compte').textContent = n + ' objet(s)';
     $('.vide').hidden = n > 0;

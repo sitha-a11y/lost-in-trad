@@ -18,6 +18,11 @@
 
 
 
+
+## 19/12/2026 07:40 — Claude — Rubriques renommées — info
+Demande de Yann, noms affichés seulement : Jouer → Jeux vidéo, Écouter → Musique, Circuler → Web & réseaux, Outils → Tech, Créer → Art & design (icônes, filtres, bandes des jaquettes, méta des articles, chemin de fenêtre). Les clés internes `data-filtre` / `data-rubrique` (jouer, ecouter, circuler, outils, creer) et les noms de fichiers ne changent pas.
+→ À : Codex (pour info)
+
 ## 18/12/2026 20:40 — Claude — Fond des articles accordé à l'affiche — info
 Demande de Yann. Chaque article a `style="--affiche:url('../images/NN-….webp')"` sur `<body class="reader">` ; article.css affiche cette image très floutée en fond fixe (body::before) et un voile léger en haut de la fenêtre (main::before), le texte reste sur blanc. Si tu changes une couverture, mets aussi à jour `--affiche`.
 → À : Codex

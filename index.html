@@ -8,9 +8,9 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Michroma&family=Inter:wght@400;500;600;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="assets/style.css?v=2020">
-  <link rel="stylesheet" href="assets/accueil.css?v=2020">
-  <script defer src="assets/os.js?v=2020"></script>
+  <link rel="stylesheet" href="assets/style.css?v=2041">
+  <link rel="stylesheet" href="assets/accueil.css?v=2041">
+  <script defer src="assets/os.js?v=2041"></script>
 </head>
 <body class="os">
 
@@ -37,11 +37,11 @@
 
   <!-- Icônes du bureau : chaque dossier = une rubrique -->
   <nav class="icons" aria-label="Rubriques">
-    <button class="icon" data-open="explorer" data-filtre="jouer"><span class="ico ico-jouer"></span><span class="nom">Jouer</span></button>
-    <button class="icon" data-open="explorer" data-filtre="ecouter"><span class="ico ico-ecouter"></span><span class="nom">Écouter</span></button>
-    <button class="icon" data-open="explorer" data-filtre="circuler"><span class="ico ico-circuler"></span><span class="nom">Circuler</span></button>
-    <button class="icon" data-open="explorer" data-filtre="outils"><span class="ico ico-outils"></span><span class="nom">Outils</span></button>
-    <button class="icon" data-open="explorer" data-filtre="creer"><span class="ico ico-creer"></span><span class="nom">Créer</span></button>
+    <button class="icon" data-open="explorer" data-filtre="jouer"><span class="ico ico-jouer"></span><span class="nom">Jeux vidéo</span></button>
+    <button class="icon" data-open="explorer" data-filtre="ecouter"><span class="ico ico-ecouter"></span><span class="nom">Musique</span></button>
+    <button class="icon" data-open="explorer" data-filtre="circuler"><span class="ico ico-circuler"></span><span class="nom">Web &amp; réseaux</span></button>
+    <button class="icon" data-open="explorer" data-filtre="outils"><span class="ico ico-outils"></span><span class="nom">Tech</span></button>
+    <button class="icon" data-open="explorer" data-filtre="creer"><span class="ico ico-creer"></span><span class="nom">Art &amp; design</span></button>
     <button class="icon" data-open="explorer" data-filtre="tout"><span class="ico ico-tous"></span><span class="nom">Tous les articles</span></button>
     <button class="icon" data-open="about"><span class="ico ico-apropos"></span><span class="nom">a_propos.txt</span></button>
     <button class="icon" data-open="fm"><span class="ico ico-fm"></span><span class="nom">ERR_FM.exe</span></button>
@@ -72,11 +72,11 @@
         <button class="vue" id="vue" type="button" aria-pressed="false" title="Changer l'affichage">Affichage : <b id="vue-nom">jaquettes</b></button>
         <div class="filtres" role="group" aria-label="Filtrer par rubrique">
           <button data-filtre="tout" aria-pressed="true">Tout</button>
-          <button data-filtre="jouer" aria-pressed="false">Jouer</button>
-          <button data-filtre="ecouter" aria-pressed="false">Écouter</button>
-          <button data-filtre="circuler" aria-pressed="false">Circuler</button>
-          <button data-filtre="outils" aria-pressed="false">Outils</button>
-          <button data-filtre="creer" aria-pressed="false">Créer</button>
+          <button data-filtre="jouer" aria-pressed="false">Jeux vidéo</button>
+          <button data-filtre="ecouter" aria-pressed="false">Musique</button>
+          <button data-filtre="circuler" aria-pressed="false">Web &amp; réseaux</button>
+          <button data-filtre="outils" aria-pressed="false">Tech</button>
+          <button data-filtre="creer" aria-pressed="false">Art &amp; design</button>
         </div>
       </div>
       <p class="rubrique-info" id="rubrique-info" aria-live="polite">Tous les articles</p>
@@ -86,7 +86,7 @@
         <div class="posts avec-une">
           <a class="jaq" href="articles/01-jouer-ps1-horreur.html" data-rubrique="jouer">
             <div class="jaq-case">
-              <div class="jaq-band"><span>ERR404R</span><span>01 · JOUER</span></div>
+              <div class="jaq-band"><span>ERR404R</span><span>01 · JEUX VIDÉO</span></div>
               <div class="jaq-img"><img src="images/01-horreur-ps1.webp" alt="" loading="lazy"></div>
               <div class="jaq-foot"><span class="barcode" aria-hidden="true"></span><span>N°01</span></div>
             </div>
@@ -97,7 +97,7 @@
           </a>
           <a class="jaq" href="articles/02-outils-clavier-arabizi.html" data-rubrique="outils">
             <div class="jaq-case">
-              <div class="jaq-band"><span>ERR404R</span><span>02 · OUTILS</span></div>
+              <div class="jaq-band"><span>ERR404R</span><span>02 · TECH</span></div>
               <div class="jaq-img"><img src="images/02-arabizi.webp" alt="" loading="lazy"></div>
               <div class="jaq-foot"><span class="barcode" aria-hidden="true"></span><span>N°02</span></div>
             </div>
@@ -105,7 +105,7 @@
           </a>
           <a class="jaq" href="articles/03-creer-frutiger-aero.html" data-rubrique="creer">
             <div class="jaq-case">
-              <div class="jaq-band"><span>ERR404R</span><span>03 · CRÉER</span></div>
+              <div class="jaq-band"><span>ERR404R</span><span>03 · ART &amp; DESIGN</span></div>
               <div class="jaq-img"><img src="images/03-frutiger-aero.webp" alt="" loading="lazy"></div>
               <div class="jaq-foot"><span class="barcode" aria-hidden="true"></span><span>N°03</span></div>
             </div>
@@ -113,7 +113,7 @@
           </a>
           <a class="jaq" href="articles/04-outils-retro-tech.html" data-rubrique="outils">
             <div class="jaq-case">
-              <div class="jaq-band"><span>ERR404R</span><span>04 · OUTILS</span></div>
+              <div class="jaq-band"><span>ERR404R</span><span>04 · TECH</span></div>
               <div class="jaq-img"><img src="images/04-retro-tech.webp" alt="" loading="lazy"></div>
               <div class="jaq-foot"><span class="barcode" aria-hidden="true"></span><span>N°04</span></div>
             </div>
@@ -121,7 +121,7 @@
           </a>
           <a class="jaq" href="articles/05-outils-ia-piraterie.html" data-rubrique="outils">
             <div class="jaq-case">
-              <div class="jaq-band"><span>ERR404R</span><span>05 · OUTILS</span></div>
+              <div class="jaq-band"><span>ERR404R</span><span>05 · TECH</span></div>
               <div class="jaq-img"><img src="images/05-age-or.webp" alt="" loading="lazy"></div>
               <div class="jaq-foot"><span class="barcode" aria-hidden="true"></span><span>N°05</span></div>
             </div>
@@ -129,7 +129,7 @@
           </a>
           <a class="jaq" href="articles/06-creer-artistes-ia.html" data-rubrique="creer">
             <div class="jaq-case">
-              <div class="jaq-band"><span>ERR404R</span><span>06 · CRÉER</span></div>
+              <div class="jaq-band"><span>ERR404R</span><span>06 · ART &amp; DESIGN</span></div>
               <div class="jaq-img"><img src="images/06-fait-main.webp" alt="" loading="lazy"></div>
               <div class="jaq-foot"><span class="barcode" aria-hidden="true"></span><span>N°06</span></div>
             </div>
@@ -137,7 +137,7 @@
           </a>
           <a class="jaq" href="articles/07-circuler-msn-skyblog.html" data-rubrique="circuler">
             <div class="jaq-case">
-              <div class="jaq-band"><span>ERR404R</span><span>07 · CIRCULER</span></div>
+              <div class="jaq-band"><span>ERR404R</span><span>07 · WEB &amp; RÉSEAUX</span></div>
               <div class="jaq-img"><img src="images/07-wizz.webp" alt="" loading="lazy"></div>
               <div class="jaq-foot"><span class="barcode" aria-hidden="true"></span><span>N°07</span></div>
             </div>
@@ -145,7 +145,7 @@
           </a>
           <a class="jaq" href="articles/08-jouer-easter-eggs.html" data-rubrique="jouer">
             <div class="jaq-case">
-              <div class="jaq-band"><span>ERR404R</span><span>08 · JOUER</span></div>
+              <div class="jaq-band"><span>ERR404R</span><span>08 · JEUX VIDÉO</span></div>
               <div class="jaq-img"><img src="images/08-easter-eggs.webp" alt="" loading="lazy"></div>
               <div class="jaq-foot"><span class="barcode" aria-hidden="true"></span><span>N°08</span></div>
             </div>
@@ -153,7 +153,7 @@
           </a>
           <a class="jaq" href="articles/09-jouer-club-penguin-habbo.html" data-rubrique="jouer">
             <div class="jaq-case">
-              <div class="jaq-band"><span>ERR404R</span><span>09 · JOUER</span></div>
+              <div class="jaq-band"><span>ERR404R</span><span>09 · JEUX VIDÉO</span></div>
               <div class="jaq-img"><img src="images/09-serveur-prive.webp" alt="" loading="lazy"></div>
               <div class="jaq-foot"><span class="barcode" aria-hidden="true"></span><span>N°09</span></div>
             </div>
@@ -161,7 +161,7 @@
           </a>
           <a class="jaq" href="articles/10-ecouter-crazy-frog-sonneries.html" data-rubrique="ecouter">
             <div class="jaq-case">
-              <div class="jaq-band"><span>ERR404R</span><span>10 · ÉCOUTER</span></div>
+              <div class="jaq-band"><span>ERR404R</span><span>10 · MUSIQUE</span></div>
               <div class="jaq-img"><img src="images/10-ring-ding.webp" alt="" loading="lazy"></div>
               <div class="jaq-foot"><span class="barcode" aria-hidden="true"></span><span>N°10</span></div>
             </div>
@@ -169,7 +169,7 @@
           </a>
           <a class="jaq" href="articles/11-ecouter-musique-ia.html" data-rubrique="ecouter">
             <div class="jaq-case">
-              <div class="jaq-band"><span>ERR404R</span><span>11 · ÉCOUTER</span></div>
+              <div class="jaq-band"><span>ERR404R</span><span>11 · MUSIQUE</span></div>
               <div class="jaq-img"><img src="images/11-voix-synthese.webp" alt="" loading="lazy"></div>
               <div class="jaq-foot"><span class="barcode" aria-hidden="true"></span><span>N°11</span></div>
             </div>
@@ -177,7 +177,7 @@
           </a>
           <a class="jaq" href="articles/12-circuler-fansubs.html" data-rubrique="circuler">
             <div class="jaq-case">
-              <div class="jaq-band"><span>ERR404R</span><span>12 · CIRCULER</span></div>
+              <div class="jaq-band"><span>ERR404R</span><span>12 · WEB &amp; RÉSEAUX</span></div>
               <div class="jaq-img"><img src="images/12-fansub.webp" alt="" loading="lazy"></div>
               <div class="jaq-foot"><span class="barcode" aria-hidden="true"></span><span>N°12</span></div>
             </div>

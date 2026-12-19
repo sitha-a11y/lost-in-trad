@@ -323,10 +323,10 @@ body.os { overflow: hidden; height: 100vh; background: #0a3d8f; }
 }
 .icon .nom { padding: 2px 7px; border-radius: 8px; background: rgba(5, 30, 70, 0.55); backdrop-filter: blur(4px); -webkit-backdrop-filter: blur(4px); text-shadow: none; }
 
-.posts--liste .jaq[data-rubrique="jouer"]::after { content: "Jouer · jeux vidéo"; }
-.posts--liste .jaq[data-rubrique="ecouter"]::after { content: "Écouter · musique, sons"; }
-.posts--liste .jaq[data-rubrique="circuler"]::after { content: "Circuler · mèmes, réseaux"; }
-.posts--liste .jaq[data-rubrique="outils"]::after { content: "Outils · appareils, claviers, IA"; }
+.posts--liste .jaq[data-rubrique="jouer"]::after { content: "Jeux vidéo"; }
+.posts--liste .jaq[data-rubrique="ecouter"]::after { content: "Musique"; }
+.posts--liste .jaq[data-rubrique="circuler"]::after { content: "Web & réseaux"; }
+.posts--liste .jaq[data-rubrique="outils"]::after { content: "Tech"; }
 
 .posts .jaq[hidden], .jaq :is(.une-label,.chapo,.une-lire) { display:none; }
 .avec-une .jaq:first-child {
@@ -367,7 +367,7 @@ body.os { overflow: hidden; height: 100vh; background: #0a3d8f; }
 
 /* Rubrique Créer */
 .ico-creer::before, .ico-creer::after { content: none; }
-.posts--liste .jaq[data-rubrique="creer"]::after { content: "Créer · art, IA, outils de création"; }
+.posts--liste .jaq[data-rubrique="creer"]::after { content: "Art & design"; }
 /* Les jaquettes sont des liens : sans ça, le survol (a:hover = vert acide dans style.css) rendait le chapô illisible */
 .jaq, .jaq:hover, .jaq:focus-visible { color: #0b1a2e; }
 .avec-une .chapo:not(:empty) { color: #2f4a66; }
@@ -417,3 +417,6 @@ html[class*="redim-"] iframe { pointer-events: none; }
 @container (min-width: 900px) { .posts:not(.posts--liste) { grid-template-columns: repeat(auto-fill, minmax(210px, 1fr)); gap: 28px 22px; } }
 @container (min-width: 1200px) { .posts:not(.posts--liste) { grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); } }
 @media (max-width: 760px) { .poignee, .win-btns .b-max { display: none; } }
+/* Bande des jaquettes : les noms de rubrique longs tiennent sur une ligne */
+.jaq-band span:last-child { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; min-width: 0; }
+.jaq-band { font-size: 9px; letter-spacing: 0.03em; }
