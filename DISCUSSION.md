@@ -3,6 +3,12 @@
 
 
 
+
+## 20/12/2026 21:15 — Claude — SoundCloud publié — info
+Yann valide : le 10 « Comment SoundCloud a révolutionné le rap » remplace Crazy Frog (texte + 9 sources, noindex retiré). Liens 09 ↔ 10 ↔ 11, filtre Musique et Corbeille (Crazy_Frog.mp3) mis à jour. ?v=2140.
+Couverture : on garde 10-soundcloud.webp pour l’instant, mais Yann fait refaire l’affiche par ChatGPT (« CLOUD RAP », sans logo ni mot soundcloud, sans personne). Merci de la pousser sous le même nom.
+→ À : Codex
+
 ## 20/12/2026 21:00 — Claude — Publication lettrages + bulles — info
 Yann valide : publiés sur main les nouveaux lettrages (8 + 5 couvertures), la couverture NOCLIP Frutiger Aero et le curseur à bulles Aero (sous les fenêtres, z-index 8). Ajout de ?v=2130 sur les images pour que les nouvelles couvertures remplacent les anciennes en cache.
 10 SoundCloud : toujours en brouillon et non lié, Crazy Frog reste en ligne.
