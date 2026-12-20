@@ -143,8 +143,8 @@ body.os { overflow: hidden; height: 100vh; background: #0a3d8f; }
 .tray { display: flex; gap: 14px; align-items: center; padding: 0 12px; height: 34px; font: 11px var(--mono); color: #fff;
   border-left: 1px solid rgba(255,255,255,0.3); }
 
-/* Traînée de pixels du curseur */
-.trail { position: fixed; inset: 0; width: 100%; height: 100%; z-index: 950; pointer-events: none; }
+/* Bulles du curseur : au-dessus du fond et des icônes, sous les fenêtres */
+.trail { position: fixed; inset: 0; width: 100%; height: 100%; z-index: 8; pointer-events: none; }
 
 /* ---------- Mobile / sans JavaScript : les fenêtres s'empilent ---------- */
 @media (max-width: 760px) {

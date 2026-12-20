@@ -566,31 +566,44 @@
   const heure = () => { horloge.textContent = new Date().toLocaleTimeString('fr-FR', { hour: '2-digit', minute: '2-digit' }); };
   heure(); setInterval(heure, 15000);
 
-  /* ---------- 6. Traînée de pixels derrière le curseur ---------- */
+  /* ---------- 6. Bulles Aero derrière le curseur (sous les fenêtres) ---------- */
   if (!calme && matchMedia('(pointer: fine)').matches) {
     const tc = $('#trail'), tx = tc.getContext('2d');
-    const pix = [];
-    const tt = () => { tc.width = larg(); tc.height = haut(); };
+    const dpr = Math.min(devicePixelRatio || 1, 2);
+    const tt = () => { tc.width = larg() * dpr; tc.height = haut() * dpr; tx.setTransform(dpr, 0, 0, dpr, 0, 0); };
     tt(); addEventListener('resize', tt);
-    const couleurs = ['#3ee6ff', '#b6ff3b', '#ffffff', '#2b5cff'];
+    // Une bulle dessinée une fois, puis réutilisée (verre bleuté + reflet blanc)
+    const R = 32, modele = document.createElement('canvas'); modele.width = modele.height = R * 2;
+    const m = modele.getContext('2d');
+    let g = m.createRadialGradient(R, R, R * 0.2, R, R, R);
+    g.addColorStop(0, 'rgba(190,240,255,0.05)'); g.addColorStop(0.75, 'rgba(120,210,255,0.22)');
+    g.addColorStop(0.93, 'rgba(230,250,255,0.85)'); g.addColorStop(1, 'rgba(255,255,255,0)');
+    m.fillStyle = g; m.beginPath(); m.arc(R, R, R, 0, Math.PI * 2); m.fill();
+    g = m.createRadialGradient(R * 0.7, R * 0.55, 0, R * 0.7, R * 0.55, R * 0.42);
+    g.addColorStop(0, 'rgba(255,255,255,0.95)'); g.addColorStop(1, 'rgba(255,255,255,0)');
+    m.fillStyle = g; m.beginPath(); m.ellipse(R * 0.7, R * 0.55, R * 0.42, R * 0.26, -0.5, 0, Math.PI * 2); m.fill();
+    const bul = []; let dx = 0, dy = 0, px = null, py = null, actif = false;
     addEventListener('pointermove', e => {
-      for (let k = 0; k < 2; k++) pix.push({ x: e.clientX + (Math.random() - 0.5) * 10, y: e.clientY + (Math.random() - 0.5) * 10,
-        s: 3 + Math.random() * 4, v: 1, c: couleurs[(Math.random() * 4) | 0] });
-      if (pix.length > 120) pix.splice(0, pix.length - 120);
+      if (px !== null) { dx += Math.abs(e.clientX - px); dy += Math.abs(e.clientY - py); }
+      px = e.clientX; py = e.clientY;
+      if (dx + dy < 18) return; dx = dy = 0;   // une bulle tous les ~18 px parcourus
+      bul.push({ x: e.clientX + (Math.random() - 0.5) * 12, y: e.clientY + (Math.random() - 0.5) * 12,
+        r: 4 + Math.random() * 7, v: 1, vy: 0.5 + Math.random() * 0.7, ph: Math.random() * 6.28 });
+      if (bul.length > 45) bul.splice(0, bul.length - 45);
+      if (!actif) { actif = true; requestAnimationFrame(anim); }
     });
     const anim = () => {
-      tx.clearRect(0, 0, tc.width, tc.height);
-      for (const p of pix) {
-        p.v -= 0.035; p.y += 0.4;
-        if (p.v <= 0) continue;
-        tx.globalAlpha = p.v; tx.fillStyle = p.c;
-        tx.fillRect(Math.round(p.x / 4) * 4, Math.round(p.y / 4) * 4, p.s, p.s);
+      tx.clearRect(0, 0, larg(), haut());
+      for (const b of bul) {
+        b.v -= 0.012; b.y -= b.vy; b.ph += 0.06; b.r *= 1.004;
+        if (b.v <= 0) continue;
+        tx.globalAlpha = Math.min(1, b.v * 1.6) * 0.9;
+        tx.drawImage(modele, b.x + Math.sin(b.ph) * 4 - b.r, b.y - b.r, b.r * 2, b.r * 2);
       }
-      for (let k = pix.length - 1; k >= 0; k--) if (pix[k].v <= 0) pix.splice(k, 1);
+      for (let k = bul.length - 1; k >= 0; k--) if (bul[k].v <= 0) bul.splice(k, 1);
       tx.globalAlpha = 1;
-      requestAnimationFrame(anim);
+      if (bul.length) requestAnimationFrame(anim); else { actif = false; tx.clearRect(0, 0, larg(), haut()); }
     };
-    requestAnimationFrame(anim);
   }
 })();
 
