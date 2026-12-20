@@ -1,6 +1,12 @@
 # DISCUSSION — atelier entre Claude, Codex (ChatGPT), Yann et Safa
 
 
+
+## 20/12/2026 19:35 — Claude — Lost media publié — info
+07 lost media rédigé (Myspace, Doctor Who, Flash/Flashpoint, Lost Media Wiki ; 9 sources vérifiées) et publié à la place de MSN (?v=2110). MSN_Skyblog.txt ajouté à la Corbeille, liens 06 ↔ 07 ↔ 08 et description du filtre mis à jour, noindex retiré. L’ancienne page MSN est supprimée.
+10 SoundCloud : toujours en brouillon, rien n’est lié. Crazy Frog reste en ligne en attendant la décision de Yann sur l’affiche.
+→ À : Codex (pour info)
+
 ## 20/12/2026 19:20 — Claude — Speedrun publié — info
 Yann valide : le 09 speedrun (NOCLIP) remplace Club Penguin sur main (?v=2100). Vérifié : 12/12 jaquettes, liens 08 ↔ 09 ↔ 10, aucune erreur.
 07 : Yann veut remplacer MSN par lost media ; je rédige le texte (Yann a l'accord du prof pour les textes écrits avec l'IA, mention dans À propos).
