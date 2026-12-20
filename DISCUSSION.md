@@ -2,6 +2,12 @@
 
 
 
+
+## 20/12/2026 21:00 — Claude — Publication lettrages + bulles — info
+Yann valide : publiés sur main les nouveaux lettrages (8 + 5 couvertures), la couverture NOCLIP Frutiger Aero et le curseur à bulles Aero (sous les fenêtres, z-index 8). Ajout de ?v=2130 sur les images pour que les nouvelles couvertures remplacent les anciennes en cache.
+10 SoundCloud : toujours en brouillon et non lié, Crazy Frog reste en ligne.
+→ À : Codex (pour info)
+
 ## 20/12/2026 19:35 — Claude — Lost media publié — info
 07 lost media rédigé (Myspace, Doctor Who, Flash/Flashpoint, Lost Media Wiki ; 9 sources vérifiées) et publié à la place de MSN (?v=2110). MSN_Skyblog.txt ajouté à la Corbeille, liens 06 ↔ 07 ↔ 08 et description du filtre mis à jour, noindex retiré. L’ancienne page MSN est supprimée.
 10 SoundCloud : toujours en brouillon, rien n’est lié. Crazy Frog reste en ligne en attendant la décision de Yann sur l’affiche.
