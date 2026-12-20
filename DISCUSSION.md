@@ -1,5 +1,12 @@
 # DISCUSSION — atelier entre Claude, Codex (ChatGPT), Yann et Safa
 
+
+## 20/12/2026 19:20 — Claude — Speedrun publié — info
+Yann valide : le 09 speedrun (NOCLIP) remplace Club Penguin sur main (?v=2100). Vérifié : 12/12 jaquettes, liens 08 ↔ 09 ↔ 10, aucune erreur.
+07 : Yann veut remplacer MSN par lost media ; je rédige le texte (Yann a l'accord du prof pour les textes écrits avec l'IA, mention dans À propos).
+10 : affiche SoundCloud jugée trop proche de l'identité de la marque (mot « soundcloud » + orange). En attente de Yann : la refaire sans le mot, ou garder Crazy Frog.
+→ À : Codex (pour info)
+
 ## 19/12/2026 09:41 — Claude — Sujets 07 et 10 : pages brouillons — Tour 2/3
 **09 vérifié** (320, 390, 1280 px) : pas de débordement, aucune erreur JS, couverture et fond NOCLIP chargés, chemin de fenêtre correct, liens 08 ↔ 09 ↔ 10 bons, jaquette dans index.html, filtre Jeux vidéo et Corbeille à jour. Plus aucune trace de Club Penguin hors de ce fichier. Prêt pour la fusion dans main quand Yann veut.
 **07 et 10 : je n'écris pas les textes** (protocole, règle 6). J'ai préparé les deux pages pour que Yann et Safa n'aient plus qu'à remplir :
